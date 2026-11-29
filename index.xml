@@ -2421,38 +2421,6 @@ Worth a read for developers following AI. Link to article: https://openai.com/in
     </item>
     
     <item>
-      <title>Adding WebMCP to a Static Hugo Site on GitHub Pages</title>
-      <link>https://www.dotnetramblings.com/post/21_11_2026/b2929007388e/</link>
-      <pubDate>Sat, 21 Nov 2026 15:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/21_11_2026/b2929007388e/</guid>
-      <description>
-        
-          
-            I saw Debbie O&#39;Brien&#39;s post about adding WebMCP to her site and thought this could be pretty cool for my own website. She also shared a walkthrough on X, which is worth checking out. My first question, though, was whether it would work on a static website. This site uses Hugo, and GitHub Pages serves the generated files. There isn&#39;t an application server sitting behind each page waiting to answer an agent&#39;s…
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Finding a leak rooted by an event handler or a timer with an AI agent</title>
-      <link>https://www.dotnetramblings.com/post/21_11_2026/31b66472d21f/</link>
-      <pubDate>Sat, 21 Nov 2026 12:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/21_11_2026/31b66472d21f/</guid>
-      <description>
-        
-          
-            The previous post found a leak whose root was a static cache, which is the case everybody recognises. This one has no cache, no static collection, and nothing that looks like storage. It leaks because objects subscribe to an event and because they schedule a timer. Same three commands, but the gcroot chain looks completely different, and the output is large enough that reading it becomes a problem of its…
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
       <title>$2M in AI Costs... With Zero Code Changes #infoq</title>
       <link>https://www.dotnetramblings.com/videos/21_11_2026/617969bbbc75/</link>
       <pubDate>Sat, 21 Nov 2026 10:15:21 +0000</pubDate>
@@ -2513,57 +2481,6 @@ Worth a watch for developers following General. Link to video: https://www.youtu
           
             Organizations are in a very different phase of agent development than they were a year ago. So what does the next chapter look like in 2027? New challenges are emerging in agent development and context engineering. How can teams better understand the impact and value of their agents? How is the rise of proactive, always-on agents surfacing new obstacles? How can developers manage growing complexity while maintaining…
 Worth a watch for developers following AI.
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>New in AWS Quick: More capable flows, an updated web experience, and agents that work together</title>
-      <link>https://www.dotnetramblings.com/post/21_11_2026/3628ce26a797/</link>
-      <pubDate>Sat, 21 Nov 2026 01:06:42 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/21_11_2026/3628ce26a797/</guid>
-      <description>
-        
-          
-            AWS Quick is the AI workspace built only for work. Today we&#39;re releasing updates that help your team get more done: build and run business-process flows in chat, triage your day in the updated web app, get more complete answers from multiple agents at once, and connect new data sources like Meta ads and Amplitude.
-Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Cut self-hosted LLM cost and latency with the distributed KV caching agent skill</title>
-      <link>https://www.dotnetramblings.com/post/21_11_2026/e1b0c4ede4d1/</link>
-      <pubDate>Sat, 21 Nov 2026 00:14:26 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/21_11_2026/e1b0c4ede4d1/</guid>
-      <description>
-        
-          
-            Self-hosting LLMs on GPUs means paying to recompute the same context on every turn. Distributed KV caching with Amazon ElastiCache can cut inference cost by up to 40% and time to first token by up to 80%. This post walks through the distributed KV caching skill in the Agent Toolkit for AWS, which evaluates and sets up the cache from your coding agent.
-Worth a read for developers following AI and AWS.
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Can C# 15 Union Types Replace the Result Pattern?</title>
-      <link>https://www.dotnetramblings.com/post/21_11_2026/4d470fd47251/</link>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/21_11_2026/4d470fd47251/</guid>
-      <description>
-        
-          
-            C# 15 union types can replace the Result pattern. A generic union Result (T, Error) works like the Result class, and a generic validation decorator keeps…
-Worth a read for developers following .NET. Link to article: https://milanjovanovic.tech/blog/csharp-union-types-vs-result-pattern 
           
           
         
