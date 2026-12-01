@@ -7,7 +7,108 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>.NET Ramblings</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 06:50:00 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/post/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>One company, 3 different message brokers</title>
+      <link>https://www.dotnetramblings.com/post/01_12_2026/378f4dd80d1f/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/01_12_2026/378f4dd80d1f/</guid>
+      <description>
+        
+          
+            Nobody chose to run three brokers. Somebody signed an acquisition. How many message brokers does your company run? Ask around and the honest answer is rarely one. There is the MSMQ system that has worked since 2011 and that nobody touches. There is RabbitMQ, which came with the company you bought two years ago. Then there is Azure Service Bus, because every new service goes to the cloud now. If someone in the AWS…
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI</title>
+      <link>https://www.dotnetramblings.com/post/30_11_2026/ab032c4e5037/</link>
+      <pubDate>Mon, 30 Nov 2026 18:55:54 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/30_11_2026/ab032c4e5037/</guid>
+      <description>
+        
+          
+            In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.
+Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Build for What’s Next: A New Compatibility Model for Visual Studio Extensions</title>
+      <link>https://www.dotnetramblings.com/post/30_11_2026/bc7c27b5d170/</link>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/30_11_2026/bc7c27b5d170/</guid>
+      <description>
+        
+          
+            Visual Studio 2026 version 18.12 lets extension authors publish multiple SDK-targeted payloads under one Marketplace entry, and Visual Studio installs the right one automatically, so you can adopt new APIs without leaving earlier versions behind.
+Worth a read for developers following Visual Studio. Link to article: https://devblogs.microsoft.com/visualstudio/a-new-compatibility-model-for-visual-studio-extensions 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>The surprisingly valuable things I learned from the most miserable project I’ve ever been a part of</title>
+      <link>https://www.dotnetramblings.com/post/30_11_2026/680021791866/</link>
+      <pubDate>Mon, 30 Nov 2026 15:36:27 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/30_11_2026/680021791866/</guid>
+      <description>
+        
+          
+            TL;DR – Exert some ownership over how your team is working and don’t hesitate to change processes, designs, or architectures that aren’t working for you I’m stuck in an airport all day and using some of that time to prepare for my conference talks later this week. I’m inevitably giving a talk on AI usage …
+Worth a read for developers following AI and Architecture. Link to article: https://jeremydmiller.com/2026/11/30/the-surprisingly-valuable-things-i-learned-from-the-most-miserable-project-ive-ever-been-a-part-of 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Image processing in .NET without native dependencies</title>
+      <link>https://www.dotnetramblings.com/post/30_11_2026/0ec39b20507c/</link>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/30_11_2026/0ec39b20507c/</guid>
+      <description>
+        
+          
+            In this post, we&#39;ll explore Meziantou.Framework.Imaging. This package, under MIT license, allows you to read, write, process, and draw images in .NET, with code written entirely in C#. In one sentence: more than 20 image formats, including the AVIF and HEIC photos of phones and JPEG XL, more than 60 processing operations, drawing, text in any script, and color management, in a single package with no…
+Worth a read for developers following .
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Netomi unlocks the agentic web for the enterprise</title>
+      <link>https://www.dotnetramblings.com/post/30_11_2026/56ed04547c65/</link>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/30_11_2026/56ed04547c65/</guid>
+      <description>
+        
+          
+            Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.
+Worth a read for developers following AI. Link to article: https://openai.com/business/customer-stories/netomi-2026 
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>A sandwich with extra data</title>
       <link>https://www.dotnetramblings.com/post/30_11_2026/0737727084bb/</link>
@@ -19,6 +120,40 @@
           
             Weighing unnecessary network calls against simplicity and expected cost. Ever since I first started talking about Impueriem Sandwiches , and later Recawr Sandwiches , the most common question has been: What if I need to fetch some data, make a decision based on that data, and so on? I&#39;ve already responded to such questions a few times: A conditional sandwich example Song recommendations as an Impureim Sandwich As I…
 Worth a read for developers following General.
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>People must remain in control of the future</title>
+      <link>https://www.dotnetramblings.com/post/30_11_2026/42e75c4eeacc/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/30_11_2026/42e75c4eeacc/</guid>
+      <description>
+        
+          
+            OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.
+Worth a read for developers following AI. Link to article: https://openai.com/index/people-must-remain-in-control-of-the-future 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Smart Biz iT builds a cyber coach for small businesses with dots</title>
+      <link>https://www.dotnetramblings.com/post/30_11_2026/e1c113cf7eac/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/30_11_2026/e1c113cf7eac/</guid>
+      <description>
+        
+          
+            Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.
+Worth a read for developers following General. Link to article: https://openai.com/business/customer-stories/smart-biz-it-dots 
           
           
         
@@ -506,107 +641,6 @@ Worth a read for developers following General. Link to article: https://openai.c
         
           
             Take a big processing job, cut it into small steps, connect the steps with queues. Each step deploys, scales and gets reused on its own. That&#39;s Pipes and Filters, and you&#39;ve used it even if you never named it: every cat | grep | sort in a shell is one. In practice, you&#39;ll have small steps, connected by queues. The idea was written down in 2003, and it still holds. The pattern, before the cloud got hold of it Pipes…
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>OpenAI and Cisco introduce Shirudo</title>
-      <link>https://www.dotnetramblings.com/post/23_11_2026/1d0c151fefed/</link>
-      <pubDate>Mon, 23 Nov 2026 21:20:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/23_11_2026/1d0c151fefed/</guid>
-      <description>
-        
-          
-            OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.
-Worth a read for developers following AI. Link to article: https://openai.com/index/introducing-shirudo 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Run local models in your .NET apps with Llama on Windows</title>
-      <link>https://www.dotnetramblings.com/post/23_11_2026/4841384798d5/</link>
-      <pubDate>Mon, 23 Nov 2026 18:05:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/23_11_2026/4841384798d5/</guid>
-      <description>
-        
-          
-            Install Llama on Windows from Hugging Face and the llama.cpp team, download an open model, and call it from a .NET 11 C# file-based app.
-Worth a read for developers following .NET. Link to article: https://devblogs.microsoft.com/dotnet/local-models-dotnet-llama-windows 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Finding slow requests with Aspire and an AI agent</title>
-      <link>https://www.dotnetramblings.com/post/23_11_2026/f63f79fec8d3/</link>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/23_11_2026/f63f79fec8d3/</guid>
-      <description>
-        
-          
-            The previous posts in this series answered questions about one process at one moment: why it crashed, what it waits for, what holds its memory. &amp;quot;Which requests are slow?&amp;quot; is a different kind of question. The answer is spread over time and often over several processes, and no dump contains it. Distributed traces do. If your application runs under Aspire, every service already sends its traces, logs, and…
-Worth a read for developers following .
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Connected intelligence for in-house legal</title>
-      <link>https://www.dotnetramblings.com/post/23_11_2026/f8a4e02f4212/</link>
-      <pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/23_11_2026/f8a4e02f4212/</guid>
-      <description>
-        
-          
-            Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.
-Worth a read for developers following AI. Link to article: https://openai.com/business/learn/connected-intelligence-for-in-house-legal 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Richpanel helps companies automate 50% of support in 30 days</title>
-      <link>https://www.dotnetramblings.com/post/23_11_2026/680b35173b97/</link>
-      <pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/23_11_2026/680b35173b97/</guid>
-      <description>
-        
-          
-            Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.
-Worth a read for developers following AI. Link to article: https://openai.com/business/customer-stories/richpanel-ai-customer-support 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>QuickCheck property: Monotonicity in items</title>
-      <link>https://www.dotnetramblings.com/post/23_11_2026/43a75c0de77a/</link>
-      <pubDate>Mon, 23 Nov 2026 07:53:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/23_11_2026/43a75c0de77a/</guid>
-      <description>
-        
-          
-            A testing dead end that felt appropriate at the time. This article is one of a series on finding properties for a budgeting kata . I expect you to have read the previous articles in the series. As I often do when I do katas , I imposed some constraints in addition to &#39;just&#39; solving the problem. I wanted to do test-driven development (TDD) with QuickCheck properties taking the place of individual test cases.
           
           
         
