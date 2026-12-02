@@ -7,7 +7,158 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>.NET Ramblings</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 01 Dec 2026 18:00:00 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Build a .NET decision agent with Microsoft Agent Framework and Foundry</title>
+      <link>https://www.dotnetramblings.com/post/01_12_2026/ec551e2fe6c7/</link>
+      <pubDate>Tue, 01 Dec 2026 18:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/01_12_2026/ec551e2fe6c7/</guid>
+      <description>
+        
+          
+            Build a .NET agent that uses Microsoft-Decision-1.1 to classify support tickets, return typed results, and run in Microsoft Foundry Hosted Agents without a conversational model.
+Worth a read for developers following .NET and AI. Link to article: https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Engineering Durable AI Agents for Production: Design Decisions Behind the GA Release of the Durable Extension for Microsoft Agent Framework</title>
+      <link>https://www.dotnetramblings.com/post/01_12_2026/05fede586002/</link>
+      <pubDate>Tue, 01 Dec 2026 16:49:06 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/01_12_2026/05fede586002/</guid>
+      <description>
+        
+          
+            Explore the five core engineering design decisions behind the GA release of the Durable Extension for Microsoft Agent Framework in .NET and Python: Schema 2.0.0 state separation, sealed history ownership, automatic byte-budgeted retention, zero-downtime v1-to-v2 rolling upgrades, and unified DTS Dashboard observability.
+Worth a read for developers following AI and .NET. Link to article: https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>OpenAI and AWS expand partnership at re:Invent</title>
+      <link>https://www.dotnetramblings.com/post/01_12_2026/574d73863e27/</link>
+      <pubDate>Tue, 01 Dec 2026 16:30:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/01_12_2026/574d73863e27/</guid>
+      <description>
+        
+          
+            OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.
+Worth a read for developers following AWS and AI. Link to article: https://openai.com/index/openai-aws-reinvent-2026 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>dotInsights | December 2026</title>
+      <link>https://www.dotnetramblings.com/post/01_12_2026/ca313cfbf535/</link>
+      <pubDate>Tue, 01 Dec 2026 15:39:01 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/01_12_2026/ca313cfbf535/</guid>
+      <description>
+        
+          
+            Did you know? In C#, the async keyword does not automatically create a new thread. Instead, await allows a method to suspend execution while waiting for an asynchronous operation and resume once it completes, without keeping a thread occupied in the meantime. This is particularly useful for handling many concurrent I/O operations efficiently. Welcome to […]
+Worth a read for developers following .NET. Link to article: https://blog.jetbrains.com/dotnet/2026/12/01/dotinsights-december-2026 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Announcing Docker VMM GA</title>
+      <link>https://www.dotnetramblings.com/post/01_12_2026/87d7a7ec4c76/</link>
+      <pubDate>Tue, 01 Dec 2026 14:07:23 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/01_12_2026/87d7a7ec4c76/</guid>
+      <description>
+        
+          
+            Docker VMM is now generally available in Docker Desktop 4.101 for macOS, Windows (x86), and Linux, with faster file access and memory returned after jobs.
+Worth a read for developers following Containers. Link to article: https://www.docker.com/blog/announcing-docker-vmm-ga 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Onboarding a new GitHub enterprise (GHE) team organisation using Entra ID groups</title>
+      <link>https://www.dotnetramblings.com/post/01_12_2026/e62a23a36bfc/</link>
+      <pubDate>Tue, 01 Dec 2026 13:55:41 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/01_12_2026/e62a23a36bfc/</guid>
+      <description>
+        
+          
+            This article describes the process for onboarding a new client organisation to GitHub Enterprise (GHE) and connecting it to an Azure DevOps project. The onboarding process ensures that client users are provisioned through Microsoft Entra ID, synchronized to GitHub Enterprise using SCIM, and assigned the appropriate access through GitHub teams. Following these steps establishes a […]
+Worth a read for developers following Security and Azure. Link to article: https://damienbod.com/2026/12/01/onboarding-a-new-ghe-team-organisation-using-entra-id-groups 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Reading, converting, and resizing images</title>
+      <link>https://www.dotnetramblings.com/post/01_12_2026/7386cc55d528/</link>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/01_12_2026/7386cc55d528/</guid>
+      <description>
+        
+          
+            In this post, we&#39;ll explore Meziantou.Framework.Imaging. This package, under MIT license, allows you to read, write, and process images in many formats, such as PNG, JPEG, JPEG XL, WebP, GIF, AVIF, HEIC, and TIFF, with code written entirely in C#. The overview of the package showed what it can do, with a few samples. This post goes into the details. Images come from many places: the HEIC photos of a…
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>MCP vs Function calling: What&#39;s the difference?</title>
+      <link>https://www.dotnetramblings.com/post/01_12_2026/b5d18890bc9b/</link>
+      <pubDate>Tue, 01 Dec 2026 07:28:03 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/01_12_2026/b5d18890bc9b/</guid>
+      <description>
+        
+          
+            Function calling and MCP both let an LLM use tools, but they put the work in different places. With function calling, your app defines and runs the tools. With MCP, a server exposes them to any client. This post compares both in .NET and shows when to use each, or both together.
+Worth a read for developers following .NET and AI. Link to article: https://blog.elmah.io/mcp-vs-function-calling-whats-the-difference 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>10 Techniques to Improve Your Domain Models</title>
+      <link>https://www.dotnetramblings.com/post/01_12_2026/e6685c7155d0/</link>
+      <pubDate>Tue, 01 Dec 2026 05:05:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/01_12_2026/e6685c7155d0/</guid>
+      <description>
+        
+          
+            This post is part of the 2026 C# Advent calendar : two C# posts a day, December 1–25. The Problem Most “ domain models ” are anemic , meaning they lack in real behavior and business logic. Many resemble Data Transfer Objects (DTOs) - nothing but a collection of auto-properties. When your core domain models are just bags of properties, the logic of your system has to live somewhere else .
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>One company, 3 different message brokers</title>
       <link>https://www.dotnetramblings.com/post/01_12_2026/378f4dd80d1f/</link>
@@ -1435,23 +1586,6 @@ Worth a watch for developers following AWS and AI.
     </item>
     
     <item>
-      <title>Introducing DocumentExtractionClient (preview): Extract documents in .NET</title>
-      <link>https://www.dotnetramblings.com/post/24_11_2026/2a31448f04ed/</link>
-      <pubDate>Tue, 24 Nov 2026 18:05:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/24_11_2026/2a31448f04ed/</guid>
-      <description>
-        
-          
-            Meet DocumentExtractionClient, a preview .NET API that turns PDFs, images, and other documents into structured content, with a set of starter providers to choose from.
-Worth a read for developers following .NET. Link to article: https://devblogs.microsoft.com/dotnet/document-extraction-dotnet-preview 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
       <title>Don&#39;t Lock Your Agent Harness Into a Single Model Provider</title>
       <link>https://www.dotnetramblings.com/videos/24_11_2026/f4d2793fe4ba/</link>
       <pubDate>Tue, 24 Nov 2026 17:53:26 +0000</pubDate>
@@ -1485,40 +1619,6 @@ Worth a watch for developers following AI. Link to video: https://www.youtube.co
     </item>
     
     <item>
-      <title>Fixing “No agents connected” in the .NET MAUI DevFlow Inspector</title>
-      <link>https://www.dotnetramblings.com/post/24_11_2026/98a459b81a7e/</link>
-      <pubDate>Tue, 24 Nov 2026 17:13:34 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/24_11_2026/98a459b81a7e/</guid>
-      <description>
-        
-          
-            DevFlow is a set of developer tools for connecting to and inspecting a running .NET MAUI app through the CLI and browser-based Inspector. I love it because it gives agents a way to run, navigate, interact with, and validate the app while it is running, making it much easier to debug and understand what is happening on an emulator or device.
-Worth a read for developers following .NET and AI. Link to article: https://montemagno.
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Java4Shell Vulnerability: Update Your JetBrains IDEs, ReSharper, .NET Tools, Toolbox App, and Gateway Now</title>
-      <link>https://www.dotnetramblings.com/post/24_11_2026/671bb557998f/</link>
-      <pubDate>Tue, 24 Nov 2026 17:03:53 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/24_11_2026/671bb557998f/</guid>
-      <description>
-        
-          
-            Summary Details On November 17, 2026, Oracle and the OpenJDK project released fixes for CVE-2026-114938, a memory corruption vulnerability in the Base64 decoder of the HotSpot JVM. The issue was reported by Calif and is known as Java4Shell. To decode Base64 faster, HotSpot uses an intrinsic routine on x86-64 CPUs that support AVX-512 VBMI. Malformed […]
-Worth a read for developers following .NET and Security. Link to article: https://blog.jetbrains.com/security/2026/11/java4shell-vulnerability 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
       <title>Observability in Database Hub in Fabric for free, now generally available | Data Exposed</title>
       <link>https://www.dotnetramblings.com/videos/24_11_2026/837ee5b53b29/</link>
       <pubDate>Tue, 24 Nov 2026 17:00:00 +0000</pubDate>
@@ -1529,74 +1629,6 @@ Worth a read for developers following .NET and Security. Link to article: https:
           
             Database Hub is now generally available. From the first customer conversations to announcing public preview at SQLCon Barcelona, this one feels special. It was exciting to see the team share what we’ve been building and where we’re headed. As database estates grow, the hard part isn’t finding more signals. It’s knowing which ones matter, where to focus, and what to do next. That’s what we’ve been building with…
 Worth a watch for developers following Data.
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Visual Studio November Update – Faster Workflows, Better Reviews</title>
-      <link>https://www.dotnetramblings.com/post/24_11_2026/35eb9c3a6c94/</link>
-      <pubDate>Tue, 24 Nov 2026 17:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/24_11_2026/35eb9c3a6c94/</guid>
-      <description>
-        
-          
-            The November Visual Studio update reduces repeated work in large-solution workflows, adds MSBuild Restore in Open Folder, introduces Copilot Chat&#39;s new engine and work controls, helps organize large pull-request reviews, and adds CSS color previews and IntelliSense.
-Worth a read for developers following Visual Studio and AI. Link to article: https://devblogs.microsoft.com/visualstudio/visual-studio-november-update-faster-workflows-better-reviews 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Developer Docs Deserve Their Own Folder</title>
-      <link>https://www.dotnetramblings.com/post/24_11_2026/5c87f63db96d/</link>
-      <pubDate>Tue, 24 Nov 2026 16:29:09 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/24_11_2026/5c87f63db96d/</guid>
-      <description>
-        
-          
-            Many source repositories include a docs/ folder for documentation, especially now that LLMs can help generate and maintain documentation for software projects. However, traditional docs have been targeted toward users or consumers of the software application, tool, or package. For developers of the application itself, instructions have long been scattered amongst wikis, README files, docs, and other locations (if…
-Worth a read for developers following General. Link to article: https://ardalis.com/keep-developer-docs-separate-in-devdocs 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Developer Docs Deserve Their Own Folder</title>
-      <link>https://www.dotnetramblings.com/post/24_11_2026/63966c89c706/</link>
-      <pubDate>Tue, 24 Nov 2026 16:29:09 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/24_11_2026/63966c89c706/</guid>
-      <description>
-        
-          
-            Many source repositories include a docs/ folder for documentation, especially now that LLMs can help generate and maintain documentation for software projects. However, traditional docs have been targeted toward users or consumers of the software application, tool, or package. For developers of the application itself, instructions have long been scattered amongst wikis, README files, docs, and other locations (if…
-Worth a read for developers following General. Link to article: https://ardalis.com/developer-docs-deserve-their-own-folder 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Yet another post about how AI is changing software development</title>
-      <link>https://www.dotnetramblings.com/post/24_11_2026/d61482c9cb25/</link>
-      <pubDate>Tue, 24 Nov 2026 16:27:18 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/24_11_2026/d61482c9cb25/</guid>
-      <description>
-        
-          
-            Look, AI is changing our software development profession pretty quickly and I for one don’t feel like making any kind of statement about how I knew how this is going to play out for us. All I’m going to offer is some thoughts here about my recent experiences in our new AI-centric world. My oldest …
-Worth a read for developers following AI. Link to article: https://jeremydmiller.com/2026/11/24/yet-another-post-about-how-ai-is-changing-software-development 
           
           
         
@@ -1890,23 +1922,6 @@ Worth a watch for developers following .NET. Link to video: https://www.youtube.
     </item>
     
     <item>
-      <title>GPT-6 models demonstrate intrinsic protein-design capabilities</title>
-      <link>https://www.dotnetramblings.com/post/24_11_2026/3c6728c1bfd1/</link>
-      <pubDate>Tue, 24 Nov 2026 13:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/24_11_2026/3c6728c1bfd1/</guid>
-      <description>
-        
-          
-            GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.
-Worth a read for developers following AI. Link to article: https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
       <title>Building Agent Harnesses with Jev: Where Decision Models Fit</title>
       <link>https://www.dotnetramblings.com/videos/24_11_2026/9ec29806668f/</link>
       <pubDate>Tue, 24 Nov 2026 12:47:44 +0000</pubDate>
@@ -1940,39 +1955,6 @@ Worth a watch for developers following AI. Link to video: https://www.
     </item>
     
     <item>
-      <title>Following a slow request across services with Aspire and an AI agent</title>
-      <link>https://www.dotnetramblings.com/post/24_11_2026/354e324d18fd/</link>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/24_11_2026/354e324d18fd/</guid>
-      <description>
-        
-          
-            In the previous post, the slow code and the slow queries were in the same service. This time, a request goes through a web shop, a Redis cache, and a catalog service. The trace shows where the time goes, the logs say what the code decided, and the agent needs both. It also shows why an agent&#39;s report deserves a second look, even when the fix is right: the agent found the faulty line, and still got the…
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Beyond the prompt: Discovering trusted technical perspectives with your Visual Studio subscription</title>
-      <link>https://www.dotnetramblings.com/post/24_11_2026/a99825fcf1a1/</link>
-      <pubDate>Tue, 24 Nov 2026 11:00:58 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/24_11_2026/a99825fcf1a1/</guid>
-      <description>
-        
-          
-            AI is changing the speed at which developers can produce code. And with this change, a different challenge emerges: how do we ensure that what we’re building is secure, reliable, and maintainable? Not just an immediate answer AI-generated code can look convincing, compile successfully, and even pass critical tests without necessarily meeting an application’s security, […]
-Worth a read for developers following Visual Studio and AI. Link to article: https://devblogs.microsoft.com/visualstudio/beyond-the-prompt-discovering-trusted-technical-perspectives-with-your-visual-studio-subscription 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
       <title>Stop Running Claude Code on Your Laptop</title>
       <link>https://www.dotnetramblings.com/videos/24_11_2026/fafa7ae6f762/</link>
       <pubDate>Tue, 24 Nov 2026 11:00:03 +0000</pubDate>
@@ -1982,23 +1964,6 @@ Worth a read for developers following Visual Studio and AI. Link to article: htt
         
           
             Get your own VPS to sandbox Claude Code → https://hostinger.com/milancc Their Black Friday campaign is live. Use code MILAN for an extra 10% off. Also, take a look at Hostinger Web Hosting: https://hostinger.com/milanhost I moved Claude Code off my laptop and into a sandbox: a dev container on a VPS, behind a firewall that limits which hosts it can reach over HTTPS. It runs 24/7, and I control it from my phone.
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Searching for distant planets with Astra</title>
-      <link>https://www.dotnetramblings.com/post/24_11_2026/f3aa9260f109/</link>
-      <pubDate>Tue, 24 Nov 2026 11:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/24_11_2026/f3aa9260f109/</guid>
-      <description>
-        
-          
-            See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.
-Worth a read for developers following General. Link to article: https://openai.com/index/searching-for-distant-planets-with-astra 
           
           
         
@@ -2016,23 +1981,6 @@ Worth a read for developers following General. Link to article: https://openai.c
           
             People problems are harder than technical problems. After 5+ years as a 20+ engineer monolithic team, every attempt to split the team had faced resistance. Reworking legacy architecture is challenging. Breaking entrenched team dynamics can be even harder. 🔗 Watch the full video [transcript and slides included] - https://bit.ly/3X5POfv #SoftwareArchitecture #EngineeringLeadership #TechDebt #InfoQ
 Worth a watch for developers following Architecture. Link to video: https://www.youtube.com/watch?v=iW1zaBDpWec 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Invariant culture string interpolation with [InterpolatedStringHandler]</title>
-      <link>https://www.dotnetramblings.com/post/24_11_2026/a540294e78cc/</link>
-      <pubDate>Tue, 24 Nov 2026 10:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/24_11_2026/a540294e78cc/</guid>
-      <description>
-        
-          
-            In this post I show how you can use a custom [InterpolatedStringHandler] to ensure string interpolation formats values using the invariant culture
-Worth a read for developers following General. Link to article: https://andrewlock.net/invariant-culture-string-interpolation-with-interpolatedstringhandler 
           
           
         
@@ -2091,40 +2039,6 @@ Worth a watch for developers following AI. Link to video: https://www.youtube.co
     </item>
     
     <item>
-      <title>New in .NET 11: Faster ASP.NET Core APIs with runtime async</title>
-      <link>https://www.dotnetramblings.com/post/24_11_2026/aa44e3c79aa8/</link>
-      <pubDate>Tue, 24 Nov 2026 08:00:51 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/24_11_2026/aa44e3c79aa8/</guid>
-      <description>
-        
-          
-            .NET 11 moves async and await work from compiler-generated state machines into the runtime. We build the same console app on .NET 10 and .NET 11, compare live stack traces, and look at what changes for allocations, the JIT, ExecutionContext, NativeAOT, and debugging, without touching your C# code.
-Worth a read for developers following .NET. Link to article: https://blog.elmah.io/new-in-net-11-faster-asp-net-core-apis-with-runtime-async 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Introducing the Amazon Bedrock Trusted Access API with Anthropic’s Enterprise Frontier Safeguards and Enterprise Data Controls</title>
-      <link>https://www.dotnetramblings.com/post/24_11_2026/f3f6304a8cca/</link>
-      <pubDate>Tue, 24 Nov 2026 05:01:14 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/24_11_2026/f3f6304a8cca/</guid>
-      <description>
-        
-          
-            Amazon Bedrock now offers a trusted access program API: one place to discover, request, and enroll in model provider programs. The first two offerings, in public preview, are Anthropic&#39;s Enterprise Frontier Safeguards (EFS) and Enterprise Data Controls (EDC), which give you control over your data when you use Claude Fable models.
-Worth a read for developers following AWS. Link to article: https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
       <title>Discover what’s possible with Azure NetApp Files</title>
       <link>https://www.dotnetramblings.com/videos/24_11_2026/77f4991ef8e7/</link>
       <pubDate>Tue, 24 Nov 2026 00:20:39 +0000</pubDate>
@@ -2135,72 +2049,6 @@ Worth a read for developers following AWS. Link to article: https://aws.amazon.c
           
             See how Azure NetApp Files helps you migrate and run demanding file-based workloads in Azure with high-performance, fully managed storage. Explore capabilities for SAP HANA, Oracle databases, AI and machine learning, high-performance computing, Azure VMware Solution, and Azure Virtual Desktop workloads. Learn how flexible service levels, cool access, short-term clones, data protection, migration, and cache volumes…
 Worth a watch for developers following Azure and AI. Link to video: https://www.youtube.com/watch?v=vmBYMZb6msE 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Clay helps sales teams win with Codex and ChatGPT</title>
-      <link>https://www.dotnetramblings.com/post/24_11_2026/99b93f3e1098/</link>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/24_11_2026/99b93f3e1098/</guid>
-      <description>
-        
-          
-            ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.
-Worth a read for developers following AI. Link to article: https://openai.com/business/customer-stories/clay-plugins-openai 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>How iFood scales coding agents across 15,000 repositories</title>
-      <link>https://www.dotnetramblings.com/post/24_11_2026/7a6462e387eb/</link>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/24_11_2026/7a6462e387eb/</guid>
-      <description>
-        
-          
-             Worth a read for developers following AI. Link to article: https://openai.com/business/customer-stories/ifood 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>How Intentful uses dots to make more time for growth</title>
-      <link>https://www.dotnetramblings.com/post/24_11_2026/ec442b764e04/</link>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/24_11_2026/ec442b764e04/</guid>
-      <description>
-        
-          
-            Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.
-Worth a read for developers following General. Link to article: https://openai.com/business/customer-stories/intentful-dots 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Pipes and Filter Pattern</title>
-      <link>https://www.dotnetramblings.com/post/24_11_2026/e816109982ec/</link>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/24_11_2026/e816109982ec/</guid>
-      <description>
-        
-          
-            Take a big processing job, cut it into small steps, connect the steps with queues. Each step deploys, scales and gets reused on its own. That&#39;s Pipes and Filters, and you&#39;ve used it even if you never named it: every cat | grep | sort in a shell is one. In practice, you&#39;ll have small steps, connected by queues. The idea was written down in 2003, and it still holds. The pattern, before the cloud got hold of it Pipes…
           
           
         

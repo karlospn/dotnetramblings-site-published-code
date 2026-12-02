@@ -9,7 +9,7 @@
   
   >
   <head>
-<title>Invariant culture string interpolation with [InterpolatedStringHandler] | .NET Ramblings</title>
+<title>Engineering Durable AI Agents for Production: Design Decisions Behind the GA Release of the Durable Extension for Microsoft Agent Framework | .NET Ramblings</title>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -25,18 +25,15 @@
 
 <meta property="og:locale" content="en">
 <meta property="og:type" content="article">
-<meta name="description" content="In this post I show how you can use a custom [InterpolatedStringHandler] to ensure string interpolation formats values using the invariant culture
-Worth a read …">
+<meta name="description" content="Explore the five core engineering design decisions behind the GA release of the Durable Extension for Microsoft Agent Framework in .NET and Python: Schema 2.0.0 …">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Invariant culture string interpolation with [InterpolatedStringHandler]">
-<meta name="twitter:description" content="In this post I show how you can use a custom [InterpolatedStringHandler] to ensure string interpolation formats values using the invariant culture
-Worth a read …">
-<meta name="twitter:image" content="https://andrewlock.net/content/images/2026/culture.webp">
-<meta property="og:url" content="https://www.dotnetramblings.com/post/24_11_2026/a540294e78cc/">
-<meta property="og:title" content="Invariant culture string interpolation with [InterpolatedStringHandler]">
-<meta property="og:description" content="In this post I show how you can use a custom [InterpolatedStringHandler] to ensure string interpolation formats values using the invariant culture
-Worth a read …">
-<meta property="og:image" content="https://andrewlock.net/content/images/2026/culture.webp">
+<meta name="twitter:title" content="Engineering Durable AI Agents for Production: Design Decisions Behind the GA Release of the Durable Extension for Microsoft Agent Framework">
+<meta name="twitter:description" content="Explore the five core engineering design decisions behind the GA release of the Durable Extension for Microsoft Agent Framework in .NET and Python: Schema 2.0.0 …">
+<meta name="twitter:image" content="https://devblogs.microsoft.com/agent-framework/wp-content/uploads/sites/78/2026/11/maf-durable-agents-ga-hero-v3.webp">
+<meta property="og:url" content="https://www.dotnetramblings.com/post/01_12_2026/05fede586002/">
+<meta property="og:title" content="Engineering Durable AI Agents for Production: Design Decisions Behind the GA Release of the Durable Extension for Microsoft Agent Framework">
+<meta property="og:description" content="Explore the five core engineering design decisions behind the GA release of the Durable Extension for Microsoft Agent Framework in .NET and Python: Schema 2.0.0 …">
+<meta property="og:image" content="https://devblogs.microsoft.com/agent-framework/wp-content/uploads/sites/78/2026/11/maf-durable-agents-ga-hero-v3.webp">
 <meta name="keywords" content=".net news,dotnet news,c# news,asp.net core,azure,software architecture,devops,developer videos">
 
 <link rel="apple-touch-icon" sizes="180x180" href="https://www.dotnetramblings.com/icons/apple-touch-icon.png">
@@ -44,7 +41,7 @@ Worth a read …">
 <link rel="manifest" href="https://www.dotnetramblings.com/icons/site.webmanifest">
 
 <meta name="robots" content="noindex, follow, noarchive">
-<link rel="canonical" href="https://andrewlock.net/invariant-culture-string-interpolation-with-interpolatedstringhandler">
+<link rel="canonical" href="https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga">
 
 <link rel="preload" href="https://www.dotnetramblings.com/css/styles.42e2c5f6d8cf9c52872666f8d8b2678ad0c426978b9d78aff3c33b7a1e7f6f97f54bcdaf0518a25fb0fe26367d04f8b07c683b3b38b331cb098daadee06b1f3e.css" integrity="sha512-QuLF9tjPnFKHJmb42LJnitDEJpeLnXiv88M7eh5/b5f1S82vBRiiX7D&#43;JjZ9BPiwfGg7OzizMcsJjare4GsfPg==" as="style" crossorigin="anonymous">
 
@@ -149,23 +146,25 @@ Worth a read …">
   
 <div class="grid-inverse wrap content">
   <article class="post_content">
-    <h1 class="post_title">Invariant culture string interpolation with [InterpolatedStringHandler]</h1>
+    <h1 class="post_title">Engineering Durable AI Agents for Production: Design Decisions Behind the GA Release of the Durable Extension for Microsoft Agent Framework</h1>
   <div class="post_meta">
       <span><svg class="icon">
   <title>calendar</title>
   <use xlink:href="#calendar"></use>
 </svg>
 </span>
-      <span class="post_date">Nov 24, 2026</span>
+      <span class="post_date">Dec 1, 2026</span>
       <span>
-          <a href="https://www.dotnetramblings.com/topics/general/" title="General" class="post_tag button button_translucent">General</a>
+          <a href="https://www.dotnetramblings.com/topics/ai/" title="AI" class="post_tag button button_translucent">AI</a>
+          <a href="https://www.dotnetramblings.com/topics/.net/" title=".NET" class="post_tag button button_translucent">.NET</a>
+          <a href="https://www.dotnetramblings.com/topics/python/" title="Python" class="post_tag button button_translucent">Python</a>
       </span>
   </div>
 
-    <div class="post_body"><p>In this post I show how you can use a custom [InterpolatedStringHandler] to ensure string interpolation formats values using the invariant culture</p>
+    <div class="post_body"><p>Explore the five core engineering design decisions behind the GA release of the Durable Extension for Microsoft Agent Framework in .NET and Python: Schema 2.0.0 state separation, sealed history ownership, automatic byte-budgeted retention, zero-downtime v1-to-v2 rolling upgrades, and unified DTS Dashboard observability.</p>
 <ul>
-<li>Worth a read for developers following General.</li>
-<li>Link to article: <a href="https://andrewlock.net/invariant-culture-string-interpolation-with-interpolatedstringhandler">https://andrewlock.net/invariant-culture-string-interpolation-with-interpolatedstringhandler</a></li>
+<li>Worth a read for developers following AI and .NET.</li>
+<li>Link to article: <a href="https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga">https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga</a></li>
 </ul>
 
     </div>
