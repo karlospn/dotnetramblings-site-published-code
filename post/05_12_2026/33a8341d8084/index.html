@@ -9,7 +9,7 @@
   
   >
   <head>
-<title>Running tests on a Windows machine over SSH with an AI agent | .NET Ramblings</title>
+<title>How to Tell If Two Modules Should Be One | .NET Ramblings</title>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -25,15 +25,18 @@
 
 <meta property="og:locale" content="en">
 <meta property="og:type" content="article">
-<meta name="description" content="The previous posts of this series gave the agent a dump, a debugger, or the telemetry of a running application. This one gives it something more basic: another …">
+<meta name="description" content="When two modules need shared transactions, constant live reads, or changes that keep touching both sides, they&amp;#39;re probably one module.
+Worth a read for …">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Running tests on a Windows machine over SSH with an AI agent">
-<meta name="twitter:description" content="The previous posts of this series gave the agent a dump, a debugger, or the telemetry of a running application. This one gives it something more basic: another …">
-<meta name="twitter:image" content="https://www.meziantou.net/assets/cover-bf2a00.jpg?v=9190">
-<meta property="og:url" content="https://www.dotnetramblings.com/post/27_11_2026/598886f8df25/">
-<meta property="og:title" content="Running tests on a Windows machine over SSH with an AI agent">
-<meta property="og:description" content="The previous posts of this series gave the agent a dump, a debugger, or the telemetry of a running application. This one gives it something more basic: another …">
-<meta property="og:image" content="https://www.meziantou.net/assets/cover-bf2a00.jpg?v=9190">
+<meta name="twitter:title" content="How to Tell If Two Modules Should Be One">
+<meta name="twitter:description" content="When two modules need shared transactions, constant live reads, or changes that keep touching both sides, they&amp;#39;re probably one module.
+Worth a read for …">
+<meta name="twitter:image" content="https://milanjovanovic.tech/blog-covers/mnw_223.png">
+<meta property="og:url" content="https://www.dotnetramblings.com/post/05_12_2026/33a8341d8084/">
+<meta property="og:title" content="How to Tell If Two Modules Should Be One">
+<meta property="og:description" content="When two modules need shared transactions, constant live reads, or changes that keep touching both sides, they&amp;#39;re probably one module.
+Worth a read for …">
+<meta property="og:image" content="https://milanjovanovic.tech/blog-covers/mnw_223.png">
 <meta name="keywords" content=".net news,dotnet news,c# news,asp.net core,azure,software architecture,devops,developer videos">
 
 <link rel="apple-touch-icon" sizes="180x180" href="https://www.dotnetramblings.com/icons/apple-touch-icon.png">
@@ -41,7 +44,7 @@
 <link rel="manifest" href="https://www.dotnetramblings.com/icons/site.webmanifest">
 
 <meta name="robots" content="noindex, follow, noarchive">
-<link rel="canonical" href="https://www.meziantou.net/running-tests-on-a-windows-machine-over-ssh-with-an-ai-agent.htm">
+<link rel="canonical" href="https://milanjovanovic.tech/blog/where-to-draw-module-boundaries">
 
 <link rel="preload" href="https://www.dotnetramblings.com/css/styles.42e2c5f6d8cf9c52872666f8d8b2678ad0c426978b9d78aff3c33b7a1e7f6f97f54bcdaf0518a25fb0fe26367d04f8b07c683b3b38b331cb098daadee06b1f3e.css" integrity="sha512-QuLF9tjPnFKHJmb42LJnitDEJpeLnXiv88M7eh5/b5f1S82vBRiiX7D&#43;JjZ9BPiwfGg7OzizMcsJjare4GsfPg==" as="style" crossorigin="anonymous">
 
@@ -146,23 +149,23 @@
   
 <div class="grid-inverse wrap content">
   <article class="post_content">
-    <h1 class="post_title">Running tests on a Windows machine over SSH with an AI agent</h1>
+    <h1 class="post_title">How to Tell If Two Modules Should Be One</h1>
   <div class="post_meta">
       <span><svg class="icon">
   <title>calendar</title>
   <use xlink:href="#calendar"></use>
 </svg>
 </span>
-      <span class="post_date">Nov 27, 2026</span>
+      <span class="post_date">Dec 5, 2026</span>
       <span>
-          <a href="https://www.dotnetramblings.com/topics/ai/" title="AI" class="post_tag button button_translucent">AI</a>
+          <a href="https://www.dotnetramblings.com/topics/general/" title="General" class="post_tag button button_translucent">General</a>
       </span>
   </div>
 
-    <div class="post_body"><p>The previous posts of this series gave the agent a dump, a debugger, or the telemetry of a running application. This one gives it something more basic: another machine. The situation is common. You work on a Mac or on Linux, every test passes, you push, and the Windows job of the CI fails. The usual loop is to read the log, guess a fix, push again, and wait ten minutes for the next result. An agent does…</p>
+    <div class="post_body"><p>When two modules need shared transactions, constant live reads, or changes that keep touching both sides, they're probably one module.</p>
 <ul>
-<li>Worth a read for developers following AI.</li>
-<li>Link to article: <a href="https://www.meziantou.net/running-tests-on-a-windows-machine-over-ssh-with-an-ai-agent.htm">https://www.meziantou.net/running-tests-on-a-windows-machine-over-ssh-with-an-ai-agent.htm</a></li>
+<li>Worth a read for developers following General.</li>
+<li>Link to article: <a href="https://milanjovanovic.tech/blog/where-to-draw-module-boundaries">https://milanjovanovic.tech/blog/where-to-draw-module-boundaries</a></li>
 </ul>
 
     </div>

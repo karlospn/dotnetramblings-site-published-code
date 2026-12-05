@@ -9,6 +9,23 @@
     <copyright>.NET Ramblings</copyright>
     <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>How to Tell If Two Modules Should Be One</title>
+      <link>https://www.dotnetramblings.com/post/05_12_2026/33a8341d8084/</link>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/05_12_2026/33a8341d8084/</guid>
+      <description>
+        
+          
+            When two modules need shared transactions, constant live reads, or changes that keep touching both sides, they&#39;re probably one module.
+Worth a read for developers following General. Link to article: https://milanjovanovic.tech/blog/where-to-draw-module-boundaries 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
       <title>Docker and the move to post-quantum cryptography</title>
       <link>https://www.dotnetramblings.com/post/04_12_2026/1b5e282256d9/</link>
       <pubDate>Fri, 04 Dec 2026 18:07:50 +0000</pubDate>
@@ -289,6 +306,23 @@ Worth a watch for developers following AI and Security. Link to video: https://w
           
             We look at Anthropic’s proposed limits on how quickly models can help build their successors and OpenAI’s use of training pauses for safety work. Can labs give safety teams more time while competing to build the next frontier model? Dario Amodei’s proposal · OpenAI’s approach to frontier AI risk #OpenAI #Anthropic #DarioAmodei #AISafety #AIGovernance #FrontierAI #SSWTV #AIShorts #Shorts v1 - Marcus
 Worth a watch for developers following AI. Link to video: https://www.
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Sierra completes 3 months of work in 2 days with Codex</title>
+      <link>https://www.dotnetramblings.com/post/04_12_2026/6c7d117aaa8b/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/04_12_2026/6c7d117aaa8b/</guid>
+      <description>
+        
+          
+            Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.
+Worth a read for developers following AI. Link to article: https://openai.com/business/customer-stories/sierra-internal-ai-codex 
           
           
         
@@ -2888,22 +2922,6 @@ Worth a read for developers following AI. Link to article: https://www.devleader
         
           
              Worth a watch for developers following Python. Link to video: https://www.youtube.com/watch?v=eTZMVXvq1yA 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Running tests on a Windows machine over SSH with an AI agent</title>
-      <link>https://www.dotnetramblings.com/post/27_11_2026/598886f8df25/</link>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/27_11_2026/598886f8df25/</guid>
-      <description>
-        
-          
-            The previous posts of this series gave the agent a dump, a debugger, or the telemetry of a running application. This one gives it something more basic: another machine. The situation is common. You work on a Mac or on Linux, every test passes, you push, and the Windows job of the CI fails. The usual loop is to read the log, guess a fix, push again, and wait ten minutes for the next result.
           
           
         
