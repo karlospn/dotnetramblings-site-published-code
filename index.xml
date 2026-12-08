@@ -7,7 +7,92 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>.NET Ramblings</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 08 Dec 2026 14:00:00 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>How to Use Docker Sandboxes with Aider</title>
+      <link>https://www.dotnetramblings.com/post/08_12_2026/93f6f2504587/</link>
+      <pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/08_12_2026/93f6f2504587/</guid>
+      <description>
+        
+          
+            Run Aider in Docker Sandboxes with a credentials kit that keeps your API key on the host, and use clone mode so agent-written Git hooks never reach your repo.
+Worth a read for developers following Containers and AI. Link to article: https://www.docker.com/blog/docker-sandboxes-aider 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Drawing Mermaid and Graphviz diagrams in .NET</title>
+      <link>https://www.dotnetramblings.com/post/08_12_2026/a816f39cb340/</link>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/08_12_2026/a816f39cb340/</guid>
+      <description>
+        
+          
+            In this post, we&#39;ll explore Meziantou.Framework.Diagrams, Meziantou.Framework.Mermaid, and Meziantou.Framework.Graphviz. These packages, under MIT license, allow you to draw diagrams as SVG from .NET: Meziantou.Framework.Diagrams lays out and draws the diagrams, Meziantou.Framework.Mermaid reads and writes the Mermaid text format, and Meziantou.Framework.Graphviz reads and writes the DOT language of…
+Worth a read for developers following .NET. Link to article: https://www.meziantou.net/exploring-meziantou-framework-drawing-mermaid-and-graphviz-diagrams-in-dotnet.htm 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>A2A Agent for .NET Reaches Release Candidate</title>
+      <link>https://www.dotnetramblings.com/post/08_12_2026/9f4a43a0ea06/</link>
+      <pubDate>Tue, 08 Dec 2026 11:21:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/08_12_2026/9f4a43a0ea06/</guid>
+      <description>
+        
+          
+            You can now connect your .NET applications to remote agents built by other teams, partners, or vendors – on any framework, in any language – through an API that is ready to build on. The A2A Agent (Microsoft.Agents.AI.A2A) in Microsoft Agent Framework has reached Release Candidate. The API is feature-complete and we don’t expect significant […]
+Worth a read for developers following .NET and AI. Link to article: https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>New in C# 15: Replacing result-Class hierarchies with union types</title>
+      <link>https://www.dotnetramblings.com/post/08_12_2026/db511d7888ce/</link>
+      <pubDate>Tue, 08 Dec 2026 10:18:15 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/08_12_2026/db511d7888ce/</guid>
+      <description>
+        
+          
+            C# 15 introduces union types: a closed set of types the compiler can check exhaustively. This post replaces an object-based shape calculator with a union, adds a generic result type for errors, and shows where unions fit, such as result handling, message processing, and null checks.
+Worth a read for developers following .NET. Link to article: https://blog.elmah.io/new-in-c-15-replacing-result-class-hierarchies-with-union-types-2 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Millennium expands access to OpenAI models and expertise</title>
+      <link>https://www.dotnetramblings.com/post/08_12_2026/9d8294588bf0/</link>
+      <pubDate>Tue, 08 Dec 2026 05:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/08_12_2026/9d8294588bf0/</guid>
+      <description>
+        
+          
+            Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.
+Worth a read for developers following AI. Link to article: https://openai.com/index/millennium-expands-openai-access 
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>Exactly-Once Delivery Is sometimes a Myth</title>
       <link>https://www.dotnetramblings.com/post/08_12_2026/e1a9e5073ada/</link>
