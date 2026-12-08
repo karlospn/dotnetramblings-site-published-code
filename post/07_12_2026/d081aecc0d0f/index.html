@@ -9,7 +9,7 @@
   
   >
   <head>
-<title>Image processing in .NET without native dependencies | .NET Ramblings</title>
+<title>Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio | .NET Ramblings</title>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -25,15 +25,15 @@
 
 <meta property="og:locale" content="en">
 <meta property="og:type" content="article">
-<meta name="description" content="In this post, we&amp;#39;ll explore Meziantou.Framework.Imaging. This package, under MIT license, allows you to read, write, process, and draw images in .NET, with code …">
+<meta name="description" content="Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit …">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Image processing in .NET without native dependencies">
-<meta name="twitter:description" content="In this post, we&amp;#39;ll explore Meziantou.Framework.Imaging. This package, under MIT license, allows you to read, write, process, and draw images in .NET, with code …">
-<meta name="twitter:image" content="https://www.meziantou.net/assets/cover-bcfc6e.jpg?v=6559">
-<meta property="og:url" content="https://www.dotnetramblings.com/post/30_11_2026/0ec39b20507c/">
-<meta property="og:title" content="Image processing in .NET without native dependencies">
-<meta property="og:description" content="In this post, we&amp;#39;ll explore Meziantou.Framework.Imaging. This package, under MIT license, allows you to read, write, process, and draw images in .NET, with code …">
-<meta property="og:image" content="https://www.meziantou.net/assets/cover-bcfc6e.jpg?v=6559">
+<meta name="twitter:title" content="Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio">
+<meta name="twitter:description" content="Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit …">
+<meta name="twitter:image" content="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/07/ML-22379-featured-image.png">
+<meta property="og:url" content="https://www.dotnetramblings.com/post/07_12_2026/d081aecc0d0f/">
+<meta property="og:title" content="Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio">
+<meta property="og:description" content="Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit …">
+<meta property="og:image" content="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/07/ML-22379-featured-image.png">
 <meta name="keywords" content=".net news,dotnet news,c# news,asp.net core,azure,software architecture,devops,developer videos">
 
 <link rel="apple-touch-icon" sizes="180x180" href="https://www.dotnetramblings.com/icons/apple-touch-icon.png">
@@ -41,7 +41,7 @@
 <link rel="manifest" href="https://www.dotnetramblings.com/icons/site.webmanifest">
 
 <meta name="robots" content="noindex, follow, noarchive">
-<link rel="canonical" href="https://www.meziantou.net/exploring-meziantou-framework-image-processing-in-dotnet-without-native-dependencies.htm">
+<link rel="canonical" href="https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio">
 
 <link rel="preload" href="https://www.dotnetramblings.com/css/styles.42e2c5f6d8cf9c52872666f8d8b2678ad0c426978b9d78aff3c33b7a1e7f6f97f54bcdaf0518a25fb0fe26367d04f8b07c683b3b38b331cb098daadee06b1f3e.css" integrity="sha512-QuLF9tjPnFKHJmb42LJnitDEJpeLnXiv88M7eh5/b5f1S82vBRiiX7D&#43;JjZ9BPiwfGg7OzizMcsJjare4GsfPg==" as="style" crossorigin="anonymous">
 
@@ -146,23 +146,24 @@
   
 <div class="grid-inverse wrap content">
   <article class="post_content">
-    <h1 class="post_title">Image processing in .NET without native dependencies</h1>
+    <h1 class="post_title">Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio</h1>
   <div class="post_meta">
       <span><svg class="icon">
   <title>calendar</title>
   <use xlink:href="#calendar"></use>
 </svg>
 </span>
-      <span class="post_date">Nov 30, 2026</span>
+      <span class="post_date">Dec 7, 2026</span>
       <span>
-          <a href="https://www.dotnetramblings.com/topics/.net/" title=".NET" class="post_tag button button_translucent">.NET</a>
+          <a href="https://www.dotnetramblings.com/topics/aws/" title="AWS" class="post_tag button button_translucent">AWS</a>
+          <a href="https://www.dotnetramblings.com/topics/containers/" title="Containers" class="post_tag button button_translucent">Containers</a>
       </span>
   </div>
 
-    <div class="post_body"><p>In this post, we'll explore Meziantou.Framework.Imaging. This package, under MIT license, allows you to read, write, process, and draw images in .NET, with code written entirely in C#. In one sentence: more than 20 image formats, including the AVIF and HEIC photos of phones and JPEG XL, more than 60 processing operations, drawing, text in any script, and color management, in a single package with no…</p>
+    <div class="post_body"><p>Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests or running kubectl commands.</p>
 <ul>
-<li>Worth a read for developers following .NET.</li>
-<li>Link to article: <a href="https://www.meziantou.net/exploring-meziantou-framework-image-processing-in-dotnet-without-native-dependencies.htm">https://www.meziantou.net/exploring-meziantou-framework-image-processing-in-dotnet-without-native-dependencies.htm</a></li>
+<li>Worth a read for developers following AWS and Containers.</li>
+<li>Link to article: <a href="https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio">https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio</a></li>
 </ul>
 
     </div>
