@@ -9,7 +9,7 @@
   
   >
   <head>
-<title>MCP vs Function calling: What&#39;s the difference? | .NET Ramblings</title>
+<title>How CentralSquare builds and tests software with AI-driven development | .NET Ramblings</title>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -25,15 +25,15 @@
 
 <meta property="og:locale" content="en">
 <meta property="og:type" content="article">
-<meta name="description" content="Function calling and MCP both let an LLM use tools, but they put the work in different places. With function calling, your app defines and runs the tools. With …">
+<meta name="description" content="CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude …">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="MCP vs Function calling: What&#39;s the difference?">
-<meta name="twitter:description" content="Function calling and MCP both let an LLM use tools, but they put the work in different places. With function calling, your app defines and runs the tools. With …">
-<meta name="twitter:image" content="https://storage.ghost.io/c/a8/df/a8df410f-f385-46fe-9464-e894f7952067/content/images/2026/11/mcp-vs-function-calling-whats-the-difference-o.png">
-<meta property="og:url" content="https://www.dotnetramblings.com/post/01_12_2026/b5d18890bc9b/">
-<meta property="og:title" content="MCP vs Function calling: What&#39;s the difference?">
-<meta property="og:description" content="Function calling and MCP both let an LLM use tools, but they put the work in different places. With function calling, your app defines and runs the tools. With …">
-<meta property="og:image" content="https://storage.ghost.io/c/a8/df/a8df410f-f385-46fe-9464-e894f7952067/content/images/2026/11/mcp-vs-function-calling-whats-the-difference-o.png">
+<meta name="twitter:title" content="How CentralSquare builds and tests software with AI-driven development">
+<meta name="twitter:description" content="CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude …">
+<meta name="twitter:image" content="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/07/ML-22253-featured-image.png">
+<meta property="og:url" content="https://www.dotnetramblings.com/post/08_12_2026/554819691c69/">
+<meta property="og:title" content="How CentralSquare builds and tests software with AI-driven development">
+<meta property="og:description" content="CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude …">
+<meta property="og:image" content="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/07/ML-22253-featured-image.png">
 <meta name="keywords" content=".net news,dotnet news,c# news,asp.net core,azure,software architecture,devops,developer videos">
 
 <link rel="apple-touch-icon" sizes="180x180" href="https://www.dotnetramblings.com/icons/apple-touch-icon.png">
@@ -41,7 +41,7 @@
 <link rel="manifest" href="https://www.dotnetramblings.com/icons/site.webmanifest">
 
 <meta name="robots" content="noindex, follow, noarchive">
-<link rel="canonical" href="https://blog.elmah.io/mcp-vs-function-calling-whats-the-difference">
+<link rel="canonical" href="https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development">
 
 <link rel="preload" href="https://www.dotnetramblings.com/css/styles.42e2c5f6d8cf9c52872666f8d8b2678ad0c426978b9d78aff3c33b7a1e7f6f97f54bcdaf0518a25fb0fe26367d04f8b07c683b3b38b331cb098daadee06b1f3e.css" integrity="sha512-QuLF9tjPnFKHJmb42LJnitDEJpeLnXiv88M7eh5/b5f1S82vBRiiX7D&#43;JjZ9BPiwfGg7OzizMcsJjare4GsfPg==" as="style" crossorigin="anonymous">
 
@@ -146,24 +146,25 @@
   
 <div class="grid-inverse wrap content">
   <article class="post_content">
-    <h1 class="post_title">MCP vs Function calling: What's the difference?</h1>
+    <h1 class="post_title">How CentralSquare builds and tests software with AI-driven development</h1>
   <div class="post_meta">
       <span><svg class="icon">
   <title>calendar</title>
   <use xlink:href="#calendar"></use>
 </svg>
 </span>
-      <span class="post_date">Dec 1, 2026</span>
+      <span class="post_date">Dec 8, 2026</span>
       <span>
-          <a href="https://www.dotnetramblings.com/topics/.net/" title=".NET" class="post_tag button button_translucent">.NET</a>
           <a href="https://www.dotnetramblings.com/topics/ai/" title="AI" class="post_tag button button_translucent">AI</a>
+          <a href="https://www.dotnetramblings.com/topics/security/" title="Security" class="post_tag button button_translucent">Security</a>
+          <a href="https://www.dotnetramblings.com/topics/aws/" title="AWS" class="post_tag button button_translucent">AWS</a>
       </span>
   </div>
 
-    <div class="post_body"><p>Function calling and MCP both let an LLM use tools, but they put the work in different places. With function calling, your app defines and runs the tools. With MCP, a server exposes them to any client. This post compares both in .NET and shows when to use each, or both together.</p>
+    <div class="post_body"><p>CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit.</p>
 <ul>
-<li>Worth a read for developers following .NET and AI.</li>
-<li>Link to article: <a href="https://blog.elmah.io/mcp-vs-function-calling-whats-the-difference">https://blog.elmah.io/mcp-vs-function-calling-whats-the-difference</a></li>
+<li>Worth a read for developers following AI and Security.</li>
+<li>Link to article: <a href="https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development">https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development</a></li>
 </ul>
 
     </div>

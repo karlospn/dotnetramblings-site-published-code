@@ -7,7 +7,92 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>.NET Ramblings</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 19:00:12 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 08 Dec 2026 22:35:06 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>.NET and .NET Framework December 2026 servicing updates</title>
+      <link>https://www.dotnetramblings.com/post/08_12_2026/a35bcdcd7214/</link>
+      <pubDate>Tue, 08 Dec 2026 22:35:06 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/08_12_2026/a35bcdcd7214/</guid>
+      <description>
+        
+          
+            The December 8, 2026 servicing updates for .NET 10 and .NET 11 include security and non-security fixes. This post brings together the security advisories, release notes, and download links for this month’s updates, along with resources for .NET Framework servicing. Note: .NET 8 and .NET 9 reached end of support on November 10, 2026, and […]
+Worth a read for developers following .NET and Security. Link to article: https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200</title>
+      <link>https://www.dotnetramblings.com/post/08_12_2026/e4507a5db644/</link>
+      <pubDate>Tue, 08 Dec 2026 21:36:23 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/08_12_2026/e4507a5db644/</guid>
+      <description>
+        
+          
+            World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwell speedup over Hopper from 1.6x to 2.1x.
+Worth a read for developers following AWS. Link to article: https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Get transcripts in seconds with the new Amazon Transcribe synchronous API</title>
+      <link>https://www.dotnetramblings.com/post/08_12_2026/085e8ace2e03/</link>
+      <pubDate>Tue, 08 Dec 2026 21:31:51 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/08_12_2026/085e8ace2e03/</guid>
+      <description>
+        
+          
+            Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to poll, and no streaming connection to manage.
+Worth a read for developers following AWS. Link to article: https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>How CentralSquare builds and tests software with AI-driven development</title>
+      <link>https://www.dotnetramblings.com/post/08_12_2026/554819691c69/</link>
+      <pubDate>Tue, 08 Dec 2026 19:52:51 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/08_12_2026/554819691c69/</guid>
+      <description>
+        
+          
+            CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit.
+Worth a read for developers following AI and Security. Link to article: https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime</title>
+      <link>https://www.dotnetramblings.com/post/08_12_2026/9bf174e04405/</link>
+      <pubDate>Tue, 08 Dec 2026 19:17:05 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/08_12_2026/9bf174e04405/</guid>
+      <description>
+        
+          
+            Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the gateway, and deploying it to AgentCore runtime - without the agent ever holding tool credentials.
+Worth a read for developers following AWS and AI. Link to article: https://aws.
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>How can I be notified when my ACM imported certificates are near expiration?</title>
       <link>https://www.dotnetramblings.com/videos/08_12_2026/1282a7937ad7/</link>
@@ -35,6 +120,40 @@ Worth a watch for developers following AWS.
         
           
             See how to put your Oracle data to work in Microsoft Fabric. This short demo shows how to create a mirrored Oracle database in Fabric, connect to the source, and start replication. You&#39;ll also see how to explore the mirrored tables through the SQL analytics endpoint and bring the data to life in a Power BI report. Mirroring keeps a near real-time, read-only copy of your Oracle data in OneLake. That works for Oracle…
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Upgrade your declarative workflows for safer, more reliable outbound requests</title>
+      <link>https://www.dotnetramblings.com/post/08_12_2026/44114bd57491/</link>
+      <pubDate>Tue, 08 Dec 2026 18:33:05 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/08_12_2026/44114bd57491/</guid>
+      <description>
+        
+          
+            Microsoft Agent Framework .NET 1.28.0 and Python 1.25.0 change how declarative workflows call HTTP APIs and MCP tools. The .NET 1.29.0 release adds an allowed-host requirement and changes HTTP factory configuration for the .NET MCP handler. If you use these features, update your handler setup when you upgrade. The goal is simple: control which APIs […]
+Worth a read for developers following .NET and AI. Link to article: https://devblogs.microsoft.com/agent-framework/upgrade-your-declarative-workflows-for-safer-more-reliable-outbound-requests 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Scaling a coordinated response to critical vulnerabilities</title>
+      <link>https://www.dotnetramblings.com/post/08_12_2026/32a73805d662/</link>
+      <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/08_12_2026/32a73805d662/</guid>
+      <description>
+        
+          
+            Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.
+Worth a read for developers following AI and Security. Link to article: https://openai.com/index/vulnerability-response-with-ai 
           
           
         
@@ -254,6 +373,23 @@ Worth a watch for developers following AI. Link to video: https://www.youtube.co
           
             Path to Production for Agents is a masterclass series for teams that already know what the Microsoft AI platform can do and now need to answer the harder questions that come from compliance teams, auditors, and regulators. Each standalone episode starts with a real question from a stakeholder in a regulated organization, weighs the trade-offs, makes clear what Microsoft provides and what stays with the customer, and…
 Worth a watch for developers following AI.
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Perplexity builds and secures AI search with Codex and Daybreak</title>
+      <link>https://www.dotnetramblings.com/post/08_12_2026/cc87b25e8611/</link>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/08_12_2026/cc87b25e8611/</guid>
+      <description>
+        
+          
+            See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.
+Worth a read for developers following AI. Link to article: https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex 
           
           
         
@@ -2920,23 +3056,6 @@ Worth a watch for developers following AI. Link to video: https://www.youtube.co
     </item>
     
     <item>
-      <title>Build a .NET decision agent with Microsoft Agent Framework and Foundry</title>
-      <link>https://www.dotnetramblings.com/post/01_12_2026/ec551e2fe6c7/</link>
-      <pubDate>Tue, 01 Dec 2026 18:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/01_12_2026/ec551e2fe6c7/</guid>
-      <description>
-        
-          
-            Build a .NET agent that uses Microsoft-Decision-1.1 to classify support tickets, return typed results, and run in Microsoft Foundry Hosted Agents without a conversational model.
-Worth a read for developers following .NET and AI. Link to article: https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
       <title>Cloud Report | LIVE from re:Invent 2026 Day 3</title>
       <link>https://www.dotnetramblings.com/videos/01_12_2026/f80bd7e6aae9/</link>
       <pubDate>Tue, 01 Dec 2026 17:55:34 +0000</pubDate>
@@ -3087,40 +3206,6 @@ Worth a watch for developers following AI and Data.
     </item>
     
     <item>
-      <title>Engineering Durable AI Agents for Production: Design Decisions Behind the GA Release of the Durable Extension for Microsoft Agent Framework</title>
-      <link>https://www.dotnetramblings.com/post/01_12_2026/05fede586002/</link>
-      <pubDate>Tue, 01 Dec 2026 16:49:06 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/01_12_2026/05fede586002/</guid>
-      <description>
-        
-          
-            Explore the five core engineering design decisions behind the GA release of the Durable Extension for Microsoft Agent Framework in .NET and Python: Schema 2.0.0 state separation, sealed history ownership, automatic byte-budgeted retention, zero-downtime v1-to-v2 rolling upgrades, and unified DTS Dashboard observability.
-Worth a read for developers following AI and .NET. Link to article: https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>OpenAI and AWS expand partnership at re:Invent</title>
-      <link>https://www.dotnetramblings.com/post/01_12_2026/574d73863e27/</link>
-      <pubDate>Tue, 01 Dec 2026 16:30:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/01_12_2026/574d73863e27/</guid>
-      <description>
-        
-          
-            OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.
-Worth a read for developers following AWS and AI. Link to article: https://openai.com/index/openai-aws-reinvent-2026 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
       <title>VS Code &#43; Github Copilot para DevOps e Infraestrutura</title>
       <link>https://www.dotnetramblings.com/videos/01_12_2026/ebcf9c91158e/</link>
       <pubDate>Tue, 01 Dec 2026 16:16:00 +0000</pubDate>
@@ -3147,23 +3232,6 @@ Worth a read for developers following AWS and AI. Link to article: https://opena
           
             E se você tivesse um agente inteligente monitorando os custos do seu ambiente Azure, identificando desperdícios e alertando sobre gastos inesperados, mesmo enquanto você dorme? Nesta sessão, vamos explorar como usar Inteligência Artificial, Microsoft Copilot e Azure Cost Management para criar um FinOps Copilot capaz de acompanhar o consumo de recursos, identificar oportunidades de otimização e ajudar a controlar os…
 Worth a watch for developers following Azure and AI. Link to video: https://www.
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>dotInsights | December 2026</title>
-      <link>https://www.dotnetramblings.com/post/01_12_2026/ca313cfbf535/</link>
-      <pubDate>Tue, 01 Dec 2026 15:39:01 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/01_12_2026/ca313cfbf535/</guid>
-      <description>
-        
-          
-            Did you know? In C#, the async keyword does not automatically create a new thread. Instead, await allows a method to suspend execution while waiting for an asynchronous operation and resume once it completes, without keeping a thread occupied in the meantime. This is particularly useful for handling many concurrent I/O operations efficiently. Welcome to […]
-Worth a read for developers following .NET. Link to article: https://blog.jetbrains.com/dotnet/2026/12/01/dotinsights-december-2026 
           
           
         
@@ -3198,40 +3266,6 @@ Worth a watch for developers following AI.
           
             Marissa Saunders, Sr. Director, Engineering at Spring Health, a mental health platform that connects people with providers, explains how her teams use LangSmith to build observable and safe ways of serving AI agents in mental health, where clinicians often don&#39;t agree on the right response. She walks through their system: experts define rubrics and test sets and give feedback in LangSmith annotation queues,…
 Worth a watch for developers following AI. Link to video: https://www.
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Announcing Docker VMM GA</title>
-      <link>https://www.dotnetramblings.com/post/01_12_2026/87d7a7ec4c76/</link>
-      <pubDate>Tue, 01 Dec 2026 14:07:23 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/01_12_2026/87d7a7ec4c76/</guid>
-      <description>
-        
-          
-            Docker VMM is now generally available in Docker Desktop 4.101 for macOS, Windows (x86), and Linux, with faster file access and memory returned after jobs.
-Worth a read for developers following Containers. Link to article: https://www.docker.com/blog/announcing-docker-vmm-ga 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Onboarding a new GitHub enterprise (GHE) team organisation using Entra ID groups</title>
-      <link>https://www.dotnetramblings.com/post/01_12_2026/e62a23a36bfc/</link>
-      <pubDate>Tue, 01 Dec 2026 13:55:41 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/01_12_2026/e62a23a36bfc/</guid>
-      <description>
-        
-          
-            This article describes the process for onboarding a new client organisation to GitHub Enterprise (GHE) and connecting it to an Azure DevOps project. The onboarding process ensures that client users are provisioned through Microsoft Entra ID, synchronized to GitHub Enterprise using SCIM, and assigned the appropriate access through GitHub teams. Following these steps establishes a […]
-Worth a read for developers following Security and Azure. Link to article: https://damienbod.com/2026/12/01/onboarding-a-new-ghe-team-organisation-using-entra-id-groups 
           
           
         
@@ -3282,22 +3316,6 @@ Worth a watch for developers following AI. Link to video: https://www.youtube.co
           
             Learn more about Data Provenance here → https://ibm.biz/~Jlgfw7KU1 Your AI cited a source, but was it real? Martin Keen explains how pretraining, fine-tuning, RAG, prompts, and tools supply data to AI models. Learn how visibility, lineage, residency, and evidence improve AI traceability and trust. 00:00 – Question Where AI Gets Its Answers 00:41 – Identify the 4 Sources of AI Data 01:09 – Trace Pretraining and…
 Worth a watch for developers following AI.
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Reading, converting, and resizing images</title>
-      <link>https://www.dotnetramblings.com/post/01_12_2026/7386cc55d528/</link>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/01_12_2026/7386cc55d528/</guid>
-      <description>
-        
-          
-            In this post, we&#39;ll explore Meziantou.Framework.Imaging. This package, under MIT license, allows you to read, write, and process images in many formats, such as PNG, JPEG, JPEG XL, WebP, GIF, AVIF, HEIC, and TIFF, with code written entirely in C#. The overview of the package showed what it can do, with a few samples. This post goes into the details. Images come from many places: the HEIC photos of a…
           
           
         
@@ -3387,23 +3405,6 @@ Worth a watch for developers following AI and .NET. Link to video: https://www.y
     </item>
     
     <item>
-      <title>MCP vs Function calling: What&#39;s the difference?</title>
-      <link>https://www.dotnetramblings.com/post/01_12_2026/b5d18890bc9b/</link>
-      <pubDate>Tue, 01 Dec 2026 07:28:03 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/01_12_2026/b5d18890bc9b/</guid>
-      <description>
-        
-          
-            Function calling and MCP both let an LLM use tools, but they put the work in different places. With function calling, your app defines and runs the tools. With MCP, a server exposes them to any client. This post compares both in .NET and shows when to use each, or both together.
-Worth a read for developers following .NET and AI. Link to article: https://blog.elmah.io/mcp-vs-function-calling-whats-the-difference 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
       <title>A Rust AI Agent that Starts in 50ms on AWS Lambda</title>
       <link>https://www.dotnetramblings.com/videos/01_12_2026/65adc1755d02/</link>
       <pubDate>Tue, 01 Dec 2026 05:15:14 +0000</pubDate>
@@ -3430,22 +3431,6 @@ Worth a read for developers following .NET and AI. Link to article: https://blog
           
             Most teams tune their agents by hand, which can take hours. Another option is to use an automated optimizer which can test a lot of different combinations really quickly but the result can overfit to the training cases. To solve this, we&#39;re launching harness optimization in Strands Evals. It tunes your agent&#39;s prompts, tool descriptions, skills and settings against your own tasks. It works with any harness that emits…
 Worth a watch for developers following AI.
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>10 Techniques to Improve Your Domain Models</title>
-      <link>https://www.dotnetramblings.com/post/01_12_2026/e6685c7155d0/</link>
-      <pubDate>Tue, 01 Dec 2026 05:05:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/01_12_2026/e6685c7155d0/</guid>
-      <description>
-        
-          
-            This post is part of the 2026 C# Advent calendar : two C# posts a day, December 1–25. The Problem Most “ domain models ” are anemic , meaning they lack in real behavior and business logic. Many resemble Data Transfer Objects (DTOs) - nothing but a collection of auto-properties. When your core domain models are just bags of properties, the logic of your system has to live somewhere else .
           
           
         
@@ -3496,22 +3481,6 @@ Worth a watch for developers following AWS. Link to video: https://www.youtube.c
         
           
             Amazon EBS Adaptive Volumes: Plan for growth. Pay for the data you store. Amazon EBS Adaptive Volumes are SSD-backed volumes that charge for the data you store, not the full volume size, so you can take the guesswork out of sizing. They&#39;re available for both the Amazon EBS General Purpose and Provisioned IOPS volume types. EBS General Purpose Adaptive Volumes (gp3a) reduce storage costs by up to 50% for volumes over…
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>One company, 3 different message brokers</title>
-      <link>https://www.dotnetramblings.com/post/01_12_2026/378f4dd80d1f/</link>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/01_12_2026/378f4dd80d1f/</guid>
-      <description>
-        
-          
-            Nobody chose to run three brokers. Somebody signed an acquisition. How many message brokers does your company run? Ask around and the honest answer is rarely one. There is the MSMQ system that has worked since 2011 and that nobody touches. There is RabbitMQ, which came with the company you bought two years ago. Then there is Azure Service Bus, because every new service goes to the cloud now. If someone in the AWS…
           
           
         
