@@ -7,7 +7,75 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>.NET Ramblings</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 00:01:44 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Introducing GPT‐6.3 Astra</title>
+      <link>https://www.dotnetramblings.com/post/11_12_2026/a0beaac744c1/</link>
+      <pubDate>Fri, 11 Dec 2026 19:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/11_12_2026/a0beaac744c1/</guid>
+      <description>
+        
+          
+            We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.
+Worth a read for developers following AI. Link to article: https://openai.com/index/introducing-gpt-6-3-astra 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Introducing Claude Managed Agents for Amazon Bedrock (preview)</title>
+      <link>https://www.dotnetramblings.com/post/11_12_2026/4763bfe7d1fa/</link>
+      <pubDate>Fri, 11 Dec 2026 16:12:47 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/11_12_2026/4763bfe7d1fa/</guid>
+      <description>
+        
+          
+            Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic&#39;s managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.
+Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>How I Built Syntax Keyboard Configurator for Windows and macOS with .NET MAUI and Blazor</title>
+      <link>https://www.dotnetramblings.com/post/11_12_2026/cc0faaaad12b/</link>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/11_12_2026/cc0faaaad12b/</guid>
+      <description>
+        
+          
+            I wanted the same key to copy code in VS Code and mute my mic in Teams. So I built a little desktop app for my Syntax macro pad.
+Worth a read for developers following .NET. Link to article: https://montemagno.com/building-syntax-keyboard-configurator-with-dotnet-maui-blazor 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Rendering HTML to images and PDF with a headless browser written in .NET</title>
+      <link>https://www.dotnetramblings.com/post/11_12_2026/be9b68b4ef0b/</link>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/11_12_2026/be9b68b4ef0b/</guid>
+      <description>
+        
+          
+            In this post, we&#39;ll explore Meziantou.Framework.WebPlatform, Meziantou.Framework.WebPlatform.Imaging, Meziantou.Framework.WebPlatform.PdfRendering, and Meziantou.Framework.WebPlatform.JavaScript. These packages, under MIT license, allow you to load HTML pages in a browser engine written in .NET, compute their layout, take screenshots of the pages and of their elements, print them to PDF, and run their…
+Worth a read for developers following .NET. Link to article: https://www.meziantou.net/exploring-meziantou-framework-rendering-html-to-images-and-pdf-without-a-browser.htm 
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>Observability in AWS for .NET apps across EC2, ECS, and on-premises</title>
       <link>https://www.dotnetramblings.com/post/11_12_2026/4460038f4b4c/</link>
@@ -19,6 +87,23 @@
           
             Teams migrating .NET applications from on-premises Windows Server and IIS to AWS need consistent observability in Amazon CloudWatch, but adding instrumentation code to every service is time-consuming and risky. Running workloads in parallel across on-premises, Amazon Elastic Compute Cloud (EC2), and containers during migration waves make end-to-end troubleshooting even harder. This tutorial shows .NET developers […]
 Worth a read for developers following .NET and AWS. Link to article: https://aws.amazon.com/blogs/dotnet/observability-in-aws-for-net-apps-across-ec2-ecs-and-on-premises 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</title>
+      <link>https://www.dotnetramblings.com/post/11_12_2026/e9e709dd7903/</link>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/11_12_2026/e9e709dd7903/</guid>
+      <description>
+        
+          
+            Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.
+Worth a read for developers following AI and Testing. Link to article: https://openai.com/business/customer-stories/mozilla-firefox-security 
           
           
         
