@@ -9,7 +9,7 @@
   
   >
   <head>
-<title>Make your next learning decision count with Pluralsight | .NET Ramblings</title>
+<title>How GUESS builds shoppable looks with Amazon Bedrock | .NET Ramblings</title>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -25,15 +25,15 @@
 
 <meta property="og:locale" content="en">
 <meta property="og:type" content="article">
-<meta name="description" content="Last week, at VSLive! in Orlando, I spoke with dozens of Visual Studio subscribers who are working to more effectively position themselves and their learning …">
+<meta name="description" content="GUESS built a virtual styling assistant on Amazon Bedrock that turns open-ended requests like &amp;amp;quot;a date night outfit that sparkles&amp;amp;quot; into complete, …">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Make your next learning decision count with Pluralsight">
-<meta name="twitter:description" content="Last week, at VSLive! in Orlando, I spoke with dozens of Visual Studio subscribers who are working to more effectively position themselves and their learning …">
-<meta name="twitter:image" content="https://devblogs.microsoft.com/visualstudio/wp-content/uploads/sites/4/2026/12/Blog_Pluralsight_choose-next-skill_tile-scaled.webp">
-<meta property="og:url" content="https://www.dotnetramblings.com/post/03_12_2026/26ac6ec76484/">
-<meta property="og:title" content="Make your next learning decision count with Pluralsight">
-<meta property="og:description" content="Last week, at VSLive! in Orlando, I spoke with dozens of Visual Studio subscribers who are working to more effectively position themselves and their learning …">
-<meta property="og:image" content="https://devblogs.microsoft.com/visualstudio/wp-content/uploads/sites/4/2026/12/Blog_Pluralsight_choose-next-skill_tile-scaled.webp">
+<meta name="twitter:title" content="How GUESS builds shoppable looks with Amazon Bedrock">
+<meta name="twitter:description" content="GUESS built a virtual styling assistant on Amazon Bedrock that turns open-ended requests like &amp;amp;quot;a date night outfit that sparkles&amp;amp;quot; into complete, …">
+<meta name="twitter:image" content="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-21044-featured-image-1121x630.png">
+<meta property="og:url" content="https://www.dotnetramblings.com/post/10_12_2026/b080b2e53935/">
+<meta property="og:title" content="How GUESS builds shoppable looks with Amazon Bedrock">
+<meta property="og:description" content="GUESS built a virtual styling assistant on Amazon Bedrock that turns open-ended requests like &amp;amp;quot;a date night outfit that sparkles&amp;amp;quot; into complete, …">
+<meta property="og:image" content="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-21044-featured-image-1121x630.png">
 <meta name="keywords" content=".net news,dotnet news,c# news,asp.net core,azure,software architecture,devops,developer videos">
 
 <link rel="apple-touch-icon" sizes="180x180" href="https://www.dotnetramblings.com/icons/apple-touch-icon.png">
@@ -41,7 +41,7 @@
 <link rel="manifest" href="https://www.dotnetramblings.com/icons/site.webmanifest">
 
 <meta name="robots" content="noindex, follow, noarchive">
-<link rel="canonical" href="https://devblogs.microsoft.com/visualstudio/make-your-next-learning-decision-count-with-pluralsight">
+<link rel="canonical" href="https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock">
 
 <link rel="preload" href="https://www.dotnetramblings.com/css/styles.42e2c5f6d8cf9c52872666f8d8b2678ad0c426978b9d78aff3c33b7a1e7f6f97f54bcdaf0518a25fb0fe26367d04f8b07c683b3b38b331cb098daadee06b1f3e.css" integrity="sha512-QuLF9tjPnFKHJmb42LJnitDEJpeLnXiv88M7eh5/b5f1S82vBRiiX7D&#43;JjZ9BPiwfGg7OzizMcsJjare4GsfPg==" as="style" crossorigin="anonymous">
 
@@ -146,23 +146,24 @@
   
 <div class="grid-inverse wrap content">
   <article class="post_content">
-    <h1 class="post_title">Make your next learning decision count with Pluralsight</h1>
+    <h1 class="post_title">How GUESS builds shoppable looks with Amazon Bedrock</h1>
   <div class="post_meta">
       <span><svg class="icon">
   <title>calendar</title>
   <use xlink:href="#calendar"></use>
 </svg>
 </span>
-      <span class="post_date">Dec 3, 2026</span>
+      <span class="post_date">Dec 10, 2026</span>
       <span>
-          <a href="https://www.dotnetramblings.com/topics/visual-studio/" title="Visual Studio" class="post_tag button button_translucent">Visual Studio</a>
+          <a href="https://www.dotnetramblings.com/topics/aws/" title="AWS" class="post_tag button button_translucent">AWS</a>
+          <a href="https://www.dotnetramblings.com/topics/architecture/" title="Architecture" class="post_tag button button_translucent">Architecture</a>
       </span>
   </div>
 
-    <div class="post_body"><p>Last week, at VSLive! in Orlando, I spoke with dozens of Visual Studio subscribers who are working to more effectively position themselves and their learning investments in the midst of a rapidly changing industry. I heard one thing that particularly stood out while I was there: Prioritizing which skills to improve next can be […]</p>
+    <div class="post_body"><p>GUESS built a virtual styling assistant on Amazon Bedrock that turns open-ended requests like &quot;a date night outfit that sparkles&quot; into complete, shoppable looks from its live catalog. This post describes the architecture: an inspectable JSON search plan, hybrid retrieval with progressive fallback, and validation of the selected products.</p>
 <ul>
-<li>Worth a read for developers following Visual Studio.</li>
-<li>Link to article: <a href="https://devblogs.microsoft.com/visualstudio/make-your-next-learning-decision-count-with-pluralsight">https://devblogs.microsoft.com/visualstudio/make-your-next-learning-decision-count-with-pluralsight</a></li>
+<li>Worth a read for developers following AWS and Architecture.</li>
+<li>Link to article: <a href="https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock">https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock</a></li>
 </ul>
 
     </div>
