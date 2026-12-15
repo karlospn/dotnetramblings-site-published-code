@@ -7,7 +7,176 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>.NET Ramblings</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 06:49:00 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/post/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Set Timeouts or Watch It Hang</title>
+      <link>https://www.dotnetramblings.com/post/15_12_2026/aca87da8fd74/</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/15_12_2026/aca87da8fd74/</guid>
+      <description>
+        
+          
+            Waiting forever is a liability. HttpClient.Timeout defaults to 100 seconds. Google&#39;s SRE book uses a 100-second deadline as its worked example of how a service kills itself. Ten servers, a hundred worker threads each, and 5% of requests that never finish. Those 5% consume 5,000 threads&#39; worth of capacity out of 1,000 available. The frontend ends up serving 19.6% of requests. A 5% problem becomes an 80.4% error rate .…
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>From pilot to production: What it takes to deploy AWS Quick at enterprise scale</title>
+      <link>https://www.dotnetramblings.com/post/14_12_2026/69939fd402df/</link>
+      <pubDate>Mon, 14 Dec 2026 20:02:11 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/14_12_2026/69939fd402df/</guid>
+      <description>
+        
+          
+            After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern, Integrate, Enable, and Measure.
+Worth a read for developers following AWS and Security. Link to article: https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</title>
+      <link>https://www.dotnetramblings.com/post/14_12_2026/596894ac2d3e/</link>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/14_12_2026/596894ac2d3e/</guid>
+      <description>
+        
+          
+            Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.
+Worth a read for developers following AI. Link to article: https://openai.com/index/norad-tracks-santa-2026 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Workload Profiles with Wolverine</title>
+      <link>https://www.dotnetramblings.com/post/14_12_2026/2a07ba54a110/</link>
+      <pubDate>Mon, 14 Dec 2026 18:54:51 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/14_12_2026/2a07ba54a110/</guid>
+      <description>
+        
+          
+            JasperFx Software is ready and able to help your shop scale Critter Stack applications and we’d love to talk to you about what kind of services we can provide. Here’s a cool new feature in our big Wolverine 7.0 release last week that was probably long overdue. Let’s say your system has a busy HTTP …
+Worth a read for developers following .NET. Link to article: https://jeremydmiller.com/2026/12/14/workload-profiles-with-wolverine 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands</title>
+      <link>https://www.dotnetramblings.com/post/14_12_2026/886889efae63/</link>
+      <pubDate>Mon, 14 Dec 2026 18:44:07 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/14_12_2026/886889efae63/</guid>
+      <description>
+        
+          
+            At re:Invent 2026, agents were at the center of the conversation. Learn how new launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands Agents help you control AI costs, govern agent fleets, let agents act in your business systems, and choose where to build and run agents.
+Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Why Won’t This HoverBot Follow the Player? Let Rider Set up an AI Agent to Find out</title>
+      <link>https://www.dotnetramblings.com/post/14_12_2026/63a1b9ea5d8f/</link>
+      <pubDate>Mon, 14 Dec 2026 18:00:09 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/14_12_2026/63a1b9ea5d8f/</guid>
+      <description>
+        
+          
+            A Unity bug can live in a script, a prefab, or a scene override. To investigate it, an AI agent may need to inspect the scene in the running Unity Editor instance, understand the project’s code, and check what happens after a change is made. Rider 2026.3.1 brings Unity for agents setup into the IDE. […]
+Worth a read for developers following AI. Link to article: https://blog.jetbrains.com/dotnet/2026/12/14/why-won-t-this-hoverbot-follow-the-player-let-rider-set-up-an-ai-agent-to-find-out 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Is insurance the answer?</title>
+      <link>https://www.dotnetramblings.com/post/14_12_2026/6b47347d51fb/</link>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/14_12_2026/6b47347d51fb/</guid>
+      <description>
+        
+          
+            Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.
+Worth a read for developers following AI. Link to article: https://openai.com/index/is-insurance-the-answer 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Meet Skydive</title>
+      <link>https://www.dotnetramblings.com/post/14_12_2026/250fe17bbcbb/</link>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/14_12_2026/250fe17bbcbb/</guid>
+      <description>
+        
+          
+            Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.
+Worth a read for developers following AI. Link to article: https://openai.com/index/meet-skydive 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Preserving human understanding in the age of superintelligence</title>
+      <link>https://www.dotnetramblings.com/post/14_12_2026/763f7b94f118/</link>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/14_12_2026/763f7b94f118/</guid>
+      <description>
+        
+          
+            OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.
+Worth a read for developers following AI. Link to article: https://openai.com/index/preserving-human-understanding 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Testing ASP.NET Core and Blazor apps in a headless browser written in .NET</title>
+      <link>https://www.dotnetramblings.com/post/14_12_2026/003ff4424e98/</link>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/14_12_2026/003ff4424e98/</guid>
+      <description>
+        
+          
+            In this post, we&#39;ll explore Meziantou.AspNetCore.Testing. This package, under MIT license, allows you to test Blazor components and ASP.NET Core applications in a browser engine written in .NET: render the pages in memory, click and type like a user, and compare the DOM, the accessibility tree, and screenshots with the expected ones. There are usually two ways to test a web UI in .NET. A component testing…
+Worth a read for developers following .
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>Learning the wrong lesson from a success</title>
       <link>https://www.dotnetramblings.com/post/14_12_2026/02ab7841d100/</link>
@@ -18,6 +187,57 @@
         
           
             Nothing happened at New Year 2000. I was recently listening to a podcast in which the host and a guest discussed existential risk related to Large Language Models (LLMs). The immediate occasion was a recent event in which an employee had quit one of the LLM companies and made a big stink about it. The specifics aren&#39;t that important, but the general concern is outlined If Anyone Builds It, Everyone Dies .
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>At CodeRabbit, a designer turns ideas into software with Codex</title>
+      <link>https://www.dotnetramblings.com/post/14_12_2026/9c6dcac455d4/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/14_12_2026/9c6dcac455d4/</guid>
+      <description>
+        
+          
+            From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.
+Worth a read for developers following General. Link to article: https://openai.com/business/customer-stories/coderabbit-design-production-codex 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>How teams across MIXI build software with Codex</title>
+      <link>https://www.dotnetramblings.com/post/14_12_2026/b14c2b6f4293/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/14_12_2026/b14c2b6f4293/</guid>
+      <description>
+        
+          
+            MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.
+Worth a read for developers following General. Link to article: https://openai.com/business/customer-stories/mixi-codex 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Ollive AI keeps agents in check with the Decisions API and Codex</title>
+      <link>https://www.dotnetramblings.com/post/14_12_2026/e7d1442e1656/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/14_12_2026/e7d1442e1656/</guid>
+      <description>
+        
+          
+            Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.
+Worth a read for developers following AI. Link to article: https://openai.com/business/customer-stories/ollive-ai-decisions-api 
           
           
         
@@ -951,463 +1171,6 @@ Worth a read for developers following AI. Link to article: https://openai.com/in
         
           
             This post is part of the 2026 C# Advent calendar : two C# posts a day, December 1–25. Your queue will deliver some messages twice. Idempotent handlers are what make that harmless. The Guarantee You Picked Without Picking Every message queue - SQS, RabbitMQ, Kafka, Azure Service Bus - gives you a delivery guarantee whether you asked for one or not. Most teams inherit whatever the default is and never look closer.
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio</title>
-      <link>https://www.dotnetramblings.com/post/07_12_2026/d081aecc0d0f/</link>
-      <pubDate>Mon, 07 Dec 2026 21:20:42 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/07_12_2026/d081aecc0d0f/</guid>
-      <description>
-        
-          
-            Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests or running kubectl commands.
-Worth a read for developers following AWS and Containers. Link to article: https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Add semantic search to Jellyfin with the .NET AI stack</title>
-      <link>https://www.dotnetramblings.com/post/07_12_2026/7b78201434ae/</link>
-      <pubDate>Mon, 07 Dec 2026 18:05:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/07_12_2026/7b78201434ae/</guid>
-      <description>
-        
-          
-            Follow a scanned book and a search query through Jellyfin 12 to see how a thin plugin and small, swappable .NET AI building blocks add semantic search to Jellyfin.
-Worth a read for developers following .NET and AI. Link to article: https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>How to use Docker Sandboxes with Zed and Claude Code</title>
-      <link>https://www.dotnetramblings.com/post/07_12_2026/03be0a6d77e4/</link>
-      <pubDate>Mon, 07 Dec 2026 17:09:52 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/07_12_2026/03be0a6d77e4/</guid>
-      <description>
-        
-          
-            Run Claude Code in Zed inside Docker Sandboxes. Connect the sandbox over ACP so the agent builds and runs containers in a microVM, away from your host Docker.
-Worth a read for developers following Containers and AI. Link to article: https://www.docker.com/blog/docker-sandboxes-claude-code-in-zed 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache</title>
-      <link>https://www.dotnetramblings.com/post/07_12_2026/664c1a72d801/</link>
-      <pubDate>Mon, 07 Dec 2026 17:08:31 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/07_12_2026/664c1a72d801/</guid>
-      <description>
-        
-          
-            Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore and Amazon ElastiCache that processes each document once and serves every follow-up turn from cache at sub-millisecond latency.
-Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Unify multi-service authentication for AI agents with AgentCore Gateway</title>
-      <link>https://www.dotnetramblings.com/post/07_12_2026/0b2eba8cf081/</link>
-      <pubDate>Mon, 07 Dec 2026 16:54:18 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/07_12_2026/0b2eba8cf081/</guid>
-      <description>
-        
-          
-            If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM), so your agent code handles no credentials.
-Worth a read for developers following AI and Security. Link to article: https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>How Commonwealth Bank of Australia built agentic data lineage</title>
-      <link>https://www.dotnetramblings.com/post/07_12_2026/4e05c7e476cd/</link>
-      <pubDate>Mon, 07 Dec 2026 16:45:13 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/07_12_2026/4e05c7e476cd/</guid>
-      <description>
-        
-          
-            Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank&#39;s data estate and simulates downstream impact in seconds, cutting impact analysis time by more than 50%.
-Worth a read for developers following AI and AWS. Link to article: https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Phoenix AWS Quick User Group gets hands-on with agentic AI</title>
-      <link>https://www.dotnetramblings.com/post/07_12_2026/007e03f65aa5/</link>
-      <pubDate>Mon, 07 Dec 2026 16:25:10 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/07_12_2026/007e03f65aa5/</guid>
-      <description>
-        
-          
-            The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases, and shared their own use cases. This post recaps the day and shows how to find or start a user group in your city.
-Worth a read for developers following AWS and AI. Link to article: https://aws.
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Bring dashboards, datasets, and agents into one AWS Quick conversation</title>
-      <link>https://www.dotnetramblings.com/post/07_12_2026/3512e873a6fb/</link>
-      <pubDate>Mon, 07 Dec 2026 16:24:34 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/07_12_2026/3512e873a6fb/</guid>
-      <description>
-        
-          
-            Most organizations keep their numbers in vetted dashboards and governed datasets, yet users still have to know which one holds the answer. This post shows an architecture that brings dashboards, datasets, and agents into one AWS Quick conversation, using MCP and Amazon Bedrock AgentCore so the right source answers each question without the user naming it.
-Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Migrate your Microsoft Copilot agents to AWS Quick</title>
-      <link>https://www.dotnetramblings.com/post/07_12_2026/44da750797d3/</link>
-      <pubDate>Mon, 07 Dec 2026 16:24:27 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/07_12_2026/44da750797d3/</guid>
-      <description>
-        
-          
-            If you have built agents in Microsoft Copilot, that investment doesn&#39;t have to be stranded when you move to AWS Quick. This post shows how to use the Agent To Quick Skill workflow to adapt a Copilot agent for AWS Quick: choosing a skill or an agent, capturing the source configuration, remapping knowledge and tools, and evaluating the result.
-Worth a read for developers following AWS and AI. Link to article: https://aws.
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore</title>
-      <link>https://www.dotnetramblings.com/post/07_12_2026/edd33ae5f1c4/</link>
-      <pubDate>Mon, 07 Dec 2026 16:22:10 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/07_12_2026/edd33ae5f1c4/</guid>
-      <description>
-        
-          
-            Learn how to enforce content safety on an agent and a tool behind an Amazon Bedrock AgentCore Gateway. With Policy in AgentCore and native Amazon Bedrock Guardrails, you evaluate requests and tool outputs at the gateway boundary and block harmful content before it reaches your agent, without adding agent code.
-Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Best practices for reducing image summarization costs with prompt engineering strategies</title>
-      <link>https://www.dotnetramblings.com/post/07_12_2026/9670c5327bcf/</link>
-      <pubDate>Mon, 07 Dec 2026 16:20:50 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/07_12_2026/9670c5327bcf/</guid>
-      <description>
-        
-          
-            These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning. The post also shares a multi-judge evaluation framework for validating quality improvements in vision-language pipelines.
-Worth a read for developers following DevOps. Link to article: https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Governed AI at scale: How CNX built Dwight on Amazon Bedrock</title>
-      <link>https://www.dotnetramblings.com/post/07_12_2026/4945a78c422e/</link>
-      <pubDate>Mon, 07 Dec 2026 16:20:15 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/07_12_2026/4945a78c422e/</guid>
-      <description>
-        
-          
-            CNX Resources built governed enterprise AI on Amazon Bedrock with AWS Partner Pariveda. Its first workload, an assistant called Dwight, answers plain-language questions across 76 TB of documents and a Snowflake data lake with citations, while content stays inside CNX&#39;s own environment. See the three decisions that let a second workload reuse the foundation.
-Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>How to use prompt caching for LLMs on Amazon SageMaker AI</title>
-      <link>https://www.dotnetramblings.com/post/07_12_2026/5d94d1309a87/</link>
-      <pubDate>Mon, 07 Dec 2026 16:19:03 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/07_12_2026/5d94d1309a87/</guid>
-      <description>
-        
-          
-            Prompt caching is a property of the inference engine, not only a managed-API feature. This post shows how to turn on SGLang prefix caching for open-weight LLMs on Amazon SageMaker AI, and measures the time-to-first-token, throughput, and cost savings on real-time endpoints.
-Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore</title>
-      <link>https://www.dotnetramblings.com/post/07_12_2026/871e7b1ed8e6/</link>
-      <pubDate>Mon, 07 Dec 2026 16:16:39 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/07_12_2026/871e7b1ed8e6/</guid>
-      <description>
-        
-          
-            Nasuni built AI Activate to give AI agents governed, permission-aware access to petabytes of enterprise file data. It uses Amazon Bedrock AgentCore to host Model Context Protocol (MCP) servers that enforce each file&#39;s existing permissions before results are returned, with no data duplication and no new governance model.
-Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Optimize biomedical database agents on AgentCore with reinforcement learning</title>
-      <link>https://www.dotnetramblings.com/post/07_12_2026/2b3ff94d57d2/</link>
-      <pubDate>Mon, 07 Dec 2026 16:15:32 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/07_12_2026/2b3ff94d57d2/</guid>
-      <description>
-        
-          
-            AWS and Phylo used Amazon Bedrock AgentCore and the AgentCore RL Toolkit to train two biomedical database agents with reinforcement learning, then exposed them as MCP tools for frontier agents. Reinforcement learning raised accuracy from 47.8% to 73.2%, and delegating database tasks cut frontier-model token usage by 75%.
-Worth a read for developers following AI and Data. Link to article: https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Agentic OS: How AWS Quick runs and coordinates agents</title>
-      <link>https://www.dotnetramblings.com/post/07_12_2026/89e57fcc67f9/</link>
-      <pubDate>Mon, 07 Dec 2026 16:13:29 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/07_12_2026/89e57fcc67f9/</guid>
-      <description>
-        
-          
-            AWS Quick runs its agents on an agentic OS: a deterministic coordinator over isolated workers and durable, append-only event-log sessions that keep long-running agents alive, crash-tolerant, and coordinated. This post walks through how it works, from the coordinator to deep research, and how we open-sourced it in Strands Agents and AI Functions.
-Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Foundation first: an agentic approach to foundation model development</title>
-      <link>https://www.dotnetramblings.com/post/07_12_2026/3d4a1f5ce88b/</link>
-      <pubDate>Mon, 07 Dec 2026 16:12:16 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/07_12_2026/3d4a1f5ce88b/</guid>
-      <description>
-        
-          
-            Learn an agentic approach to foundation model development that begins with the system around the model instead of the model itself. Combine an existing model with your data, tools, and guardrails, prove business value quickly, and train a custom model only when your evaluations show the system can&#39;t close the gap.
-Worth a read for developers following AI. Link to article: https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Build a governed generative AI inference solution on Amazon Bedrock</title>
-      <link>https://www.dotnetramblings.com/post/07_12_2026/c98b6d0aad62/</link>
-      <pubDate>Mon, 07 Dec 2026 16:10:22 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/07_12_2026/c98b6d0aad62/</guid>
-      <description>
-        
-          
-            Platform and IT teams rolling out Claude, OpenAI, and open-weight models on Amazon Bedrock rebuild sign-in, model and Region policy, and usage tracking for every client. This post deploys a governed inference sample so supported clients share one sign-in, one IAM policy, and optional per-user quotas, enforced in IAM and AWS STS.
-Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Scale your existing agent CLI with AWS Batch and Amazon Bedrock</title>
-      <link>https://www.dotnetramblings.com/post/07_12_2026/96d9bee915f1/</link>
-      <pubDate>Mon, 07 Dec 2026 16:07:56 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/07_12_2026/96d9bee915f1/</guid>
-      <description>
-        
-          
-            You built an agent CLI that works on a single item. This post shows how to run it unchanged across thousands of items by wrapping it in a container and running one container per work item on AWS Batch with AWS Fargate, using Amazon Bedrock for model access, with fault isolation, per-item cost accounting, and no API keys or internet egress.
-Worth a read for developers following AWS and AI. Link to article: https://aws.
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>How Telia scales team-owned AI agents on Amazon Bedrock AgentCore</title>
-      <link>https://www.dotnetramblings.com/post/07_12_2026/ea9c4bd2f15c/</link>
-      <pubDate>Mon, 07 Dec 2026 16:04:49 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/07_12_2026/ea9c4bd2f15c/</guid>
-      <description>
-        
-          
-            Fewer than half of enterprise AI pilots reach production. Telia Play took the opposite route: each team builds and owns the agent for its domain, behind a shared orchestration layer, with identity verified at every hop and a human on every write. The first agent cut support effort by close to 90%. See how Telia built it on Amazon Bedrock AgentCore.
-Worth a read for developers following AWS and AI. Link to article: https://aws.
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore</title>
-      <link>https://www.dotnetramblings.com/post/07_12_2026/0fc19f959561/</link>
-      <pubDate>Mon, 07 Dec 2026 16:03:32 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/07_12_2026/0fc19f959561/</guid>
-      <description>
-        
-          
-            Carbon Arc, a data-infrastructure startup, used Amazon Bedrock AgentCore to turn pipeline onboarding from a median of 59 days of hand-written code into a single automated run of about two and a half hours. Engineers now review and approve the results instead of building every pipeline by hand.
-Worth a read for developers following AWS and DevOps. Link to article: https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Cross-agent semantic memory with Amazon Bedrock AgentCore</title>
-      <link>https://www.dotnetramblings.com/post/07_12_2026/399dec7e486b/</link>
-      <pubDate>Mon, 07 Dec 2026 16:01:53 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/07_12_2026/399dec7e486b/</guid>
-      <description>
-        
-          
-            Learn how to architect cross-agent semantic memory with Amazon Bedrock AgentCore so your Sales, Support, and Recommendations agents share one continuously learning memory store without custom sync code. This post covers creating shared memory, ingesting events, retrieving cross-agent context, namespace design patterns, and security.
-Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>How Capital One associates built agentic AI skills in the AWS AI League</title>
-      <link>https://www.dotnetramblings.com/post/07_12_2026/44630347482e/</link>
-      <pubDate>Mon, 07 Dec 2026 16:00:44 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/07_12_2026/44630347482e/</guid>
-      <description>
-        
-          
-            See how more than 330 Capital One associates built autonomous AI agents on production AWS services (Amazon Bedrock AgentCore, AWS Lambda, Amazon Bedrock Guardrails, and Amazon SageMaker AI) through the AWS AI League, a gamified, competition-based upskilling program themed around fraud and anti-money-laundering detection.
-Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/how-capital-one-associates-built-agentic-ai-skills-in-the-aws-ai-league 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Fuzzing .NET libraries with SharpFuzz and libFuzzer</title>
-      <link>https://www.dotnetramblings.com/post/07_12_2026/4c6a4d363525/</link>
-      <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/07_12_2026/4c6a4d363525/</guid>
-      <description>
-        
-          
-            This blog post is part of The C# Advent Calendar 2026, a series of 50 posts about C#. Be sure to check out the rest of the blog posts in the calendar! Unit tests check the inputs you thought of. The bugs are usually in the inputs you didn&#39;t think of: a Markdown document with 10,000 nested quotes, a YAML file that ends in the middle of an escape sequence, a C# file where a lambda is declared inside an…
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Rider 2026.3.1 Is Here: Unity for AI Agents, Chrome DevTools for Agents, and Support for Unit Tests in Native Mode for WSL</title>
-      <link>https://www.dotnetramblings.com/post/07_12_2026/e597776718b4/</link>
-      <pubDate>Mon, 07 Dec 2026 11:21:19 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/07_12_2026/e597776718b4/</guid>
-      <description>
-        
-          
-            Rider 2026.3.1 is out! This update adds one-click Unity setup for AI agents, bundles Chrome DevTools Connect, and lets you run unit tests in lightweight Native mode for WSL. If you missed what came with Rider 2026.3, you can catch up by checking out the What’s New page, reading our Rider 2026.3 release post, or […]
-Worth a read for developers following AI and Testing. Link to article: https://blog.jetbrains.com/dotnet/2026/12/07/rider-263-1 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>To a Friend Who Loves Coding Too Much to Use AI Agents</title>
-      <link>https://www.dotnetramblings.com/post/07_12_2026/9ec3e277e139/</link>
-      <pubDate>Mon, 07 Dec 2026 10:01:43 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/07_12_2026/9ec3e277e139/</guid>
-      <description>
-        
-          
-            A friend wrote to me recently. He has 30 years of experience, and he is one of the most skilled developers I know. Here are his words, translated from French: For my part, I’m not much of an AI person: I love coding too much to delegate that part, …
-Worth a read for developers following AI. Link to article: https://blog.ndepend.com/to-a-friend-who-loves-coding-too-much-to-use-ai-agents 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>QuickCheck property: Monotonicity in categories</title>
-      <link>https://www.dotnetramblings.com/post/07_12_2026/62119aeb0801/</link>
-      <pubDate>Mon, 07 Dec 2026 06:53:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/07_12_2026/62119aeb0801/</guid>
-      <description>
-        
-          
-            Trouble with exhausted test cases. This article is one of a series on finding properties for a budgeting kata . I expect you to have read the previous articles in the series. In this article, I go back to respecting the transformation priority premise (TPP), but on the other hand, it turns out that the property I&#39;d like to have is impractical. Some flailing ensues. The code is available on GitHub , in the commits…
           
           
         
