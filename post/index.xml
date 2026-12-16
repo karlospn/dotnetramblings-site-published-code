@@ -7,7 +7,245 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>.NET Ramblings</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/post/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 16 Dec 2026 00:27:50 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>C# Union Types in Marten LINQ</title>
+      <link>https://www.dotnetramblings.com/post/16_12_2026/dec51b131350/</link>
+      <pubDate>Wed, 16 Dec 2026 00:27:50 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/16_12_2026/dec51b131350/</guid>
+      <description>
+        
+          
+            For F# folks, we’ve supported your discriminated unions for quite some time and will improve our support for that as needed as well, so don’t feel left out by this post! C# 15 on .NET 11 finally gives us union types, many people are probably going to be excited to use them, and Marten 10 …
+Worth a read for developers following .NET. Link to article: https://jeremydmiller.com/2026/12/15/c-union-types-in-marten-linq 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock</title>
+      <link>https://www.dotnetramblings.com/post/15_12_2026/37677f219d8a/</link>
+      <pubDate>Tue, 15 Dec 2026 20:43:18 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/15_12_2026/37677f219d8a/</guid>
+      <description>
+        
+          
+            Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players.
+Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring</title>
+      <link>https://www.dotnetramblings.com/post/15_12_2026/73c23ddeead2/</link>
+      <pubDate>Tue, 15 Dec 2026 19:38:01 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/15_12_2026/73c23ddeead2/</guid>
+      <description>
+        
+          
+            Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.
+Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer</title>
+      <link>https://www.dotnetramblings.com/post/15_12_2026/5d98f51fd5af/</link>
+      <pubDate>Tue, 15 Dec 2026 19:22:56 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/15_12_2026/5d98f51fd5af/</guid>
+      <description>
+        
+          
+            Amazon SageMaker AI online model monitoring scores your model&#39;s live answers against a quality bar every few minutes, with no ground-truth labels. We set it up end to end through SageMaker AI optimizer to catch a retrieval regression, shadow-test a cheaper model, and fine-tune it to match production quality.
+Worth a read for developers following AI and AWS. Link to article: https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET</title>
+      <link>https://www.dotnetramblings.com/post/15_12_2026/62e253ceeb2c/</link>
+      <pubDate>Tue, 15 Dec 2026 18:05:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/15_12_2026/62e253ceeb2c/</guid>
+      <description>
+        
+          
+            Meet IDecisionClient, an experimental .NET API for decision models. Ask a model a fixed set of questions and get a probability for each option you give it, from a hosted or local provider.
+Worth a read for developers following .NET and AI. Link to article: https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Microsoft Entra ID in Aspire 17: No secrets, no hard-coded redirect URIs</title>
+      <link>https://www.dotnetramblings.com/post/15_12_2026/067000c5897d/</link>
+      <pubDate>Tue, 15 Dec 2026 18:05:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/15_12_2026/067000c5897d/</guid>
+      <description>
+        
+          
+            Aspire 17 lets you model Microsoft Entra ID app registrations in your AppHost. Sign users in and call Microsoft Graph, locally and in Azure, without client secrets or hard-coded redirect URIs.
+Worth a read for developers following .NET and Security. Link to article: https://devblogs.microsoft.com/aspire/aspire-entra-id-integration 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Dynamic Weird Machine Programming</title>
+      <link>https://www.dotnetramblings.com/post/15_12_2026/4474ad40f155/</link>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/15_12_2026/4474ad40f155/</guid>
+      <description>
+        
+          
+            OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.
+Worth a read for developers following AI and Security. Link to article: https://openai.com/index/dynamic-weird-machine-programming 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>The judgement bubble</title>
+      <link>https://www.dotnetramblings.com/post/15_12_2026/3234257a61f6/</link>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/15_12_2026/3234257a61f6/</guid>
+      <description>
+        
+          
+            Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.
+Worth a read for developers following AI. Link to article: https://openai.com/index/the-judgement-bubble 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>When answering isn’t enough: Moving from Q&amp;A to chat agents in AWS Quick</title>
+      <link>https://www.dotnetramblings.com/post/15_12_2026/a6dff007c9ef/</link>
+      <pubDate>Tue, 15 Dec 2026 16:39:10 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/15_12_2026/a6dff007c9ef/</guid>
+      <description>
+        
+          
+            Most teams start with a Q&amp;amp;A box wired to a knowledge base, until users stop asking and start demanding action. This post is an honest look at moving from knowledge-base Q&amp;amp;A to AWS Quick chat agents: what changes, what carries over, where the engineering effort goes, and how the economics shift.
+Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Harness engineering in practice: moving Deep Insight from development to production</title>
+      <link>https://www.dotnetramblings.com/post/15_12_2026/814537fb5609/</link>
+      <pubDate>Tue, 15 Dec 2026 16:34:45 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/15_12_2026/814537fb5609/</guid>
+      <description>
+        
+          
+            Moving an AI agent from prototype to production raises hard questions: where to run the code it generates, how to keep session state across components, and how to keep sensitive data off the internet. This post shares how Deep Insight answers them with code execution on AWS Fargate, Amazon S3 as a shared data hub, and a layered VPC security design.
+Worth a read for developers following AWS and AI. Link to article: https://aws.
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore</title>
+      <link>https://www.dotnetramblings.com/post/15_12_2026/74ce1881f894/</link>
+      <pubDate>Tue, 15 Dec 2026 16:32:34 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/15_12_2026/74ce1881f894/</guid>
+      <description>
+        
+          
+            Amazon Finance Technology built a human-in-the-loop, multi-agent workflow on Amazon Bedrock AgentCore to manage the lifecycle of Amazon&#39;s corporate bank accounts. This post covers the architecture, the event-driven reconciliation loop that coordinates five specialized agents, and the design decisions that keep Treasury in control of every irreversible action.
+Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Sanitizing untrusted HTML</title>
+      <link>https://www.dotnetramblings.com/post/15_12_2026/d005033323da/</link>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/15_12_2026/d005033323da/</guid>
+      <description>
+        
+          
+            In this post, we&#39;ll explore Meziantou.Framework.HtmlSanitizer. This package, under MIT license, allows you to remove the dangerous parts of an HTML fragment you did not write, such as scripts, event handlers, and javascript: URLs, while keeping its formatting. As soon as you show HTML written by someone else in your pages, you are exposed to cross-site scripting (XSS): a
+Worth a read for developers following General. Link to article: https://www.meziantou.net/exploring-meziantou-framework-sanitizing-untrusted-html.htm 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>How Meesho lets AI clear low-risk pull requests</title>
+      <link>https://www.dotnetramblings.com/post/15_12_2026/b998739adf02/</link>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/15_12_2026/b998739adf02/</guid>
+      <description>
+        
+          
+            Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.
+Worth a read for developers following AI. Link to article: https://openai.com/business/customer-stories/meesho-code-review-codex 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>AI use is accelerating. So is the gap between companies.</title>
+      <link>https://www.dotnetramblings.com/post/15_12_2026/6276ecf02783/</link>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/15_12_2026/6276ecf02783/</guid>
+      <description>
+        
+          
+            Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.
+Worth a read for developers following AI. Link to article: https://openai.com/index/enterprise-ai-in-2027 
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>Set Timeouts or Watch It Hang</title>
       <link>https://www.dotnetramblings.com/post/15_12_2026/aca87da8fd74/</link>
@@ -103,6 +341,23 @@ Worth a read for developers following AWS and AI. Link to article: https://aws.a
           
             A Unity bug can live in a script, a prefab, or a scene override. To investigate it, an AI agent may need to inspect the scene in the running Unity Editor instance, understand the project’s code, and check what happens after a change is made. Rider 2026.3.1 brings Unity for agents setup into the IDE. […]
 Worth a read for developers following AI. Link to article: https://blog.jetbrains.com/dotnet/2026/12/14/why-won-t-this-hoverbot-follow-the-player-let-rider-set-up-an-ai-agent-to-find-out 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Gophers, meet Aspire: the Go AppHost</title>
+      <link>https://www.dotnetramblings.com/post/14_12_2026/8838ba12a80e/</link>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/14_12_2026/8838ba12a80e/</guid>
+      <description>
+        
+          
+            Aspire 17 promotes the Go AppHost to preview. Tour the starter, see why the generated SDK feels like Go, debug the AppHost and API in VS Code, and tell us what still feels un-Go-like.
+Worth a read for developers following .NET. Link to article: https://devblogs.microsoft.com/aspire/aspire-go-apphost 
           
           
         
@@ -934,243 +1189,6 @@ Worth a read for developers following AI. Link to article: https://openai.com/in
           
             DataContextExtensions simplifies LINQ to DB data access by providing asynchronous collection inserts, upserts, deletes, transaction execution, record counts, existence checks, and tracking diagnostics. Collection methods process entities individually, while transactions group related operations safely. These helpers clarify intent and reduce repetitive code, though high-volume imports may require more specialized…
 Worth a read for developers following .NET. Link to article: https://dotnettips.com/2026/12/09/boost-your-net-projects-with-spargine-linq-to-db-collection-writes-transactions-and-queries 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>.NET and .NET Framework December 2026 servicing updates</title>
-      <link>https://www.dotnetramblings.com/post/08_12_2026/a35bcdcd7214/</link>
-      <pubDate>Tue, 08 Dec 2026 22:35:06 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/08_12_2026/a35bcdcd7214/</guid>
-      <description>
-        
-          
-            The December 8, 2026 servicing updates for .NET 10 and .NET 11 include security and non-security fixes. This post brings together the security advisories, release notes, and download links for this month’s updates, along with resources for .NET Framework servicing. Note: .NET 8 and .NET 9 reached end of support on November 10, 2026, and […]
-Worth a read for developers following .NET and Security. Link to article: https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200</title>
-      <link>https://www.dotnetramblings.com/post/08_12_2026/e4507a5db644/</link>
-      <pubDate>Tue, 08 Dec 2026 21:36:23 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/08_12_2026/e4507a5db644/</guid>
-      <description>
-        
-          
-            World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwell speedup over Hopper from 1.6x to 2.1x.
-Worth a read for developers following AWS. Link to article: https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Get transcripts in seconds with the new Amazon Transcribe synchronous API</title>
-      <link>https://www.dotnetramblings.com/post/08_12_2026/085e8ace2e03/</link>
-      <pubDate>Tue, 08 Dec 2026 21:31:51 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/08_12_2026/085e8ace2e03/</guid>
-      <description>
-        
-          
-            Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to poll, and no streaming connection to manage.
-Worth a read for developers following AWS. Link to article: https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>How CentralSquare builds and tests software with AI-driven development</title>
-      <link>https://www.dotnetramblings.com/post/08_12_2026/554819691c69/</link>
-      <pubDate>Tue, 08 Dec 2026 19:52:51 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/08_12_2026/554819691c69/</guid>
-      <description>
-        
-          
-            CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit.
-Worth a read for developers following AI and Security. Link to article: https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime</title>
-      <link>https://www.dotnetramblings.com/post/08_12_2026/9bf174e04405/</link>
-      <pubDate>Tue, 08 Dec 2026 19:17:05 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/08_12_2026/9bf174e04405/</guid>
-      <description>
-        
-          
-            Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the gateway, and deploying it to AgentCore runtime - without the agent ever holding tool credentials.
-Worth a read for developers following AWS and AI. Link to article: https://aws.
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Upgrade your declarative workflows for safer, more reliable outbound requests</title>
-      <link>https://www.dotnetramblings.com/post/08_12_2026/44114bd57491/</link>
-      <pubDate>Tue, 08 Dec 2026 18:33:05 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/08_12_2026/44114bd57491/</guid>
-      <description>
-        
-          
-            Microsoft Agent Framework .NET 1.28.0 and Python 1.25.0 change how declarative workflows call HTTP APIs and MCP tools. The .NET 1.29.0 release adds an allowed-host requirement and changes HTTP factory configuration for the .NET MCP handler. If you use these features, update your handler setup when you upgrade. The goal is simple: control which APIs […]
-Worth a read for developers following .NET and AI. Link to article: https://devblogs.microsoft.com/agent-framework/upgrade-your-declarative-workflows-for-safer-more-reliable-outbound-requests 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Scaling a coordinated response to critical vulnerabilities</title>
-      <link>https://www.dotnetramblings.com/post/08_12_2026/32a73805d662/</link>
-      <pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/08_12_2026/32a73805d662/</guid>
-      <description>
-        
-          
-            Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.
-Worth a read for developers following AI and Security. Link to article: https://openai.com/index/vulnerability-response-with-ai 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>How to Use Docker Sandboxes with Aider</title>
-      <link>https://www.dotnetramblings.com/post/08_12_2026/93f6f2504587/</link>
-      <pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/08_12_2026/93f6f2504587/</guid>
-      <description>
-        
-          
-            Run Aider in Docker Sandboxes with a credentials kit that keeps your API key on the host, and use clone mode so agent-written Git hooks never reach your repo.
-Worth a read for developers following Containers and AI. Link to article: https://www.docker.com/blog/docker-sandboxes-aider 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Drawing Mermaid and Graphviz diagrams in .NET</title>
-      <link>https://www.dotnetramblings.com/post/08_12_2026/a816f39cb340/</link>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/08_12_2026/a816f39cb340/</guid>
-      <description>
-        
-          
-            In this post, we&#39;ll explore Meziantou.Framework.Diagrams, Meziantou.Framework.Mermaid, and Meziantou.Framework.Graphviz. These packages, under MIT license, allow you to draw diagrams as SVG from .NET: Meziantou.Framework.Diagrams lays out and draws the diagrams, Meziantou.Framework.Mermaid reads and writes the Mermaid text format, and Meziantou.Framework.Graphviz reads and writes the DOT language of…
-Worth a read for developers following .NET. Link to article: https://www.meziantou.net/exploring-meziantou-framework-drawing-mermaid-and-graphviz-diagrams-in-dotnet.htm 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>A2A Agent for .NET Reaches Release Candidate</title>
-      <link>https://www.dotnetramblings.com/post/08_12_2026/9f4a43a0ea06/</link>
-      <pubDate>Tue, 08 Dec 2026 11:21:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/08_12_2026/9f4a43a0ea06/</guid>
-      <description>
-        
-          
-            You can now connect your .NET applications to remote agents built by other teams, partners, or vendors – on any framework, in any language – through an API that is ready to build on. The A2A Agent (Microsoft.Agents.AI.A2A) in Microsoft Agent Framework has reached Release Candidate. The API is feature-complete and we don’t expect significant […]
-Worth a read for developers following .NET and AI. Link to article: https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>New in C# 15: Replacing result-Class hierarchies with union types</title>
-      <link>https://www.dotnetramblings.com/post/08_12_2026/db511d7888ce/</link>
-      <pubDate>Tue, 08 Dec 2026 10:18:15 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/08_12_2026/db511d7888ce/</guid>
-      <description>
-        
-          
-            C# 15 introduces union types: a closed set of types the compiler can check exhaustively. This post replaces an object-based shape calculator with a union, adds a generic result type for errors, and shows where unions fit, such as result handling, message processing, and null checks.
-Worth a read for developers following .NET. Link to article: https://blog.elmah.io/new-in-c-15-replacing-result-class-hierarchies-with-union-types-2 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Perplexity builds and secures AI search with Codex and Daybreak</title>
-      <link>https://www.dotnetramblings.com/post/08_12_2026/cc87b25e8611/</link>
-      <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/08_12_2026/cc87b25e8611/</guid>
-      <description>
-        
-          
-            See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.
-Worth a read for developers following AI. Link to article: https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Millennium expands access to OpenAI models and expertise</title>
-      <link>https://www.dotnetramblings.com/post/08_12_2026/9d8294588bf0/</link>
-      <pubDate>Tue, 08 Dec 2026 05:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/08_12_2026/9d8294588bf0/</guid>
-      <description>
-        
-          
-            Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.
-Worth a read for developers following AI. Link to article: https://openai.com/index/millennium-expands-openai-access 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Exactly-Once Delivery Is sometimes a Myth</title>
-      <link>https://www.dotnetramblings.com/post/08_12_2026/e1a9e5073ada/</link>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/08_12_2026/e1a9e5073ada/</guid>
-      <description>
-        
-          
-            This post is part of the 2026 C# Advent calendar : two C# posts a day, December 1–25. Your queue will deliver some messages twice. Idempotent handlers are what make that harmless. The Guarantee You Picked Without Picking Every message queue - SQS, RabbitMQ, Kafka, Azure Service Bus - gives you a delivery guarantee whether you asked for one or not. Most teams inherit whatever the default is and never look closer.
           
           
         
