@@ -7,7 +7,359 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>.NET Ramblings</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 03:29:21 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/videos/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 16 Dec 2026 00:50:32 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/videos/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Harness Engineering for Responsible AI: Building Trustworthy Enterprise Agents</title>
+      <link>https://www.dotnetramblings.com/videos/16_12_2026/71cd4a9e9a3c/</link>
+      <pubDate>Wed, 16 Dec 2026 00:50:32 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/videos/16_12_2026/71cd4a9e9a3c/</guid>
+      <description>
+        
+          
+            AI agents are rapidly moving from experimentation into enterprise workflows, but increased autonomy also introduces new risks. From hallucinations and data exposure to prompt injection and unauthorized actions, real-world AI failures highlight why intelligence alone is not enough. This session explores how Harness Engineering and Responsible AI come together to build secure, reliable and accountable enterprise AI…
+Worth a watch for developers following AI. Link to video: https://www.youtube.com/watch?v=Fu3Sxpi6WBQ 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>How do I monitor transit gateway route tables to verify route propagation and configuration changes?</title>
+      <link>https://www.dotnetramblings.com/videos/15_12_2026/63408f90b24f/</link>
+      <pubDate>Tue, 15 Dec 2026 23:39:17 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/videos/15_12_2026/63408f90b24f/</guid>
+      <description>
+        
+          
+            Missing or unexpected routes in a transit gateway can break connectivity between your VPCs and on-premises networks. Anuj shows how to confirm route table associations and propagation, analyze routes with the AWS CLI, and monitor route table changes with AWS CloudTrail, Amazon CloudWatch, and AWS Network Manager. 0:00 Introduction 0:31 Check associations and propagation 1:38 Review routes in each route table 2:20…
+Worth a watch for developers following AWS. Link to video: https://www.
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Entity graphs in Foundry IQ</title>
+      <link>https://www.dotnetramblings.com/videos/15_12_2026/d8869be4d7bc/</link>
+      <pubDate>Tue, 15 Dec 2026 23:18:35 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/videos/15_12_2026/d8869be4d7bc/</guid>
+      <description>
+        
+          
+            In the final session of our knowledge graphs series, we build Foundry IQ entity graphs that store the entities and relationships extracted from our documents. First, we define an ontology: a schema of the entity types and relationships in our domain. We&#39;ll show three ways to create one: manually, with an agent plugin, or with Fabric IQ. Then we setup a Foundry IQ data ingestion pipeline with an LLM-based…
+Worth a watch for developers following DevOps and AI.
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Topic graphs in Foundry IQ</title>
+      <link>https://www.dotnetramblings.com/videos/15_12_2026/28b3140ce2b8/</link>
+      <pubDate>Tue, 15 Dec 2026 22:50:49 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/videos/15_12_2026/28b3140ce2b8/</guid>
+      <description>
+        
+          
+            In the second session of our knowledge graphs series, we build Foundry IQ topic graphs that map the topics and sub-topics across a document corpus. We set up a pipeline for data ingestion, cluster documents by their vector embeddings to discover topics, and use an LLM to give each cluster a human-readable label. Then we explore the two ways that topic graphs help agents. First, we can give our agent the…
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Give Codex Real AWS Skills</title>
+      <link>https://www.dotnetramblings.com/videos/15_12_2026/6b79a0891838/</link>
+      <pubDate>Tue, 15 Dec 2026 21:06:19 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/videos/15_12_2026/6b79a0891838/</guid>
+      <description>
+        
+          
+            Set up Codex, OpenAI&#39;s coding agent, with the AWS MCP Server and agent skills from the Agent Toolkit for AWS, then ask it what your last teardown left behind in your AWS account. The aws-core plugin gives Codex the AWS MCP Server (current AWS docs, plus AWS API calls logged in CloudTrail) and tested skills the agent loads only when a task needs one, like CDK and billing and cost management.
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Use Codex with AWS MCP Server &amp; Agent Skills</title>
+      <link>https://www.dotnetramblings.com/videos/15_12_2026/cd3bf9c23246/</link>
+      <pubDate>Tue, 15 Dec 2026 21:05:50 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/videos/15_12_2026/cd3bf9c23246/</guid>
+      <description>
+        
+          
+            Set up Codex, OpenAI&#39;s coding agent, with the AWS MCP Server and agent skills from the Agent Toolkit for AWS, then ask it what your last teardown left behind in your AWS account. The aws-core plugin gives Codex the AWS MCP Server (current AWS docs, plus AWS API calls logged in CloudTrail) and tested skills the agent loads only when a task needs one, like CDK and billing and cost management.
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Getting started with graphs in Foundry IQ</title>
+      <link>https://www.dotnetramblings.com/videos/15_12_2026/1f9dc817ebb1/</link>
+      <pubDate>Tue, 15 Dec 2026 20:55:41 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/videos/15_12_2026/1f9dc817ebb1/</guid>
+      <description>
+        
+          
+            In this first session of our knowledge graphs series, we cover the fundamentals of graphs. We explore how to store a graph as a Foundry IQ search index and how to query that graph with GQL (Graph Query Language). Then we connect agents like GitHub Copilot to the graph using MCP (Model Context Protocol). All code demos will use Python and be available in an open-source repository for you to deploy yourself.
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Did you know Rider works for GDScript too?</title>
+      <link>https://www.dotnetramblings.com/videos/15_12_2026/e34b9b4ab9e8/</link>
+      <pubDate>Tue, 15 Dec 2026 19:16:39 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/videos/15_12_2026/e34b9b4ab9e8/</guid>
+      <description>
+        
+          
+            📢 Godot Gamedevs! 👾 Did you know Rider works with GDScript? 🤯 That’s right, a professional IDE with all the features you need to code and debug your game. 🐞 And it’s free for non-commercial use, so what are you waiting for? ✨ https://jb.gg/rider-gdscript #Godot #GodotEngine #IndieDev #GameDev #GDScript
+Worth a watch for developers following General. Link to video: https://www.youtube.com/watch?v=2fENsTsMhuY 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Zero Config to Live URL with the New Amplify</title>
+      <link>https://www.dotnetramblings.com/videos/15_12_2026/bc3275585f92/</link>
+      <pubDate>Tue, 15 Dec 2026 17:56:33 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/videos/15_12_2026/bc3275585f92/</guid>
+      <description>
+        
+          
+            We’re going hands-on with the new AWS Amplify and taking a web app to a live URL. You’ll see how to deploy a website with no config, connect your Git repo so every push ships a new version, add a PostgreSQL database, and set up sign-in for your users. You bring the questions, we’ll bring the answers and our ugliest holiday sweaters. Start building with AWS Amplify → https://go.aws/4Bu6dcC
+Worth a watch for developers following AWS and Data.
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Industry best practices: Building agents for tomorrow</title>
+      <link>https://www.dotnetramblings.com/videos/15_12_2026/8b500c7cac7b/</link>
+      <pubDate>Tue, 15 Dec 2026 17:28:54 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/videos/15_12_2026/8b500c7cac7b/</guid>
+      <description>
+        
+          
+            Shifting from effectively using retrieval-augmented generative AI to agentic AI is a shift from isolated interactions to connected workflows, and operationalizing end-to-end workflows reliably at scale is a systems-design exercise. The decisions made during the build, deploy, and operate phases of the agentic AI lifecycle directly impact how deployable, supportable, and repeatable agent programs are. This event is a…
+Worth a watch for developers following AI. Link to video: https://www.youtube.com/watch?v=o8Xk_MxVokM 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Ship an AI agent without leaving your terminal</title>
+      <link>https://www.dotnetramblings.com/videos/15_12_2026/eff4159132ce/</link>
+      <pubDate>Tue, 15 Dec 2026 17:00:35 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/videos/15_12_2026/eff4159132ce/</guid>
+      <description>
+        
+          
+            Full video: https://www.youtube.com/watch?v=l37ZnSjKRxo What if you could go from idea to a live AI agent fro within your terminal? You use GitHub Copilot CLI with the Microsoft Foundry and Azure skills to plan, build, test, and deploy a Backer Concierge for Tailspin Toys.
+Worth a watch for developers following AI and Azure. Link to video: https://www.youtube.com/watch?v=k1drfIqwupI 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Your application is more than data. #Dreeze</title>
+      <link>https://www.dotnetramblings.com/videos/15_12_2026/380e1d2c3c45/</link>
+      <pubDate>Tue, 15 Dec 2026 16:34:35 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/videos/15_12_2026/380e1d2c3c45/</guid>
+      <description>
+        
+          
+            A recipe won’t make tacos without ingredients, tools, and a kitchen. The same goes for cloud recovery. Your data can be restored while your app is still down. Dreeze provides full application protection of your data and the infrastructure behind it. Sign up for a demo at dreeze.com/get-a-demo
+Worth a watch for developers following General. Link to video: https://www.youtube.com/watch?v=2CW3C--0K6w 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Use AI or do something else.</title>
+      <link>https://www.dotnetramblings.com/videos/15_12_2026/8c41bb8488cd/</link>
+      <pubDate>Tue, 15 Dec 2026 15:30:23 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/videos/15_12_2026/8c41bb8488cd/</guid>
+      <description>
+        
+          
+             Worth a watch for developers following AI. Link to video: https://www.youtube.com/watch?v=9YVstr3tTB4 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>&#34;The GitHub Era Is Over&#34; — Andreas Kling on Building a Browser With Rust, AI &amp; $500K a Year</title>
+      <link>https://www.dotnetramblings.com/videos/15_12_2026/50c7eac3cc0a/</link>
+      <pubDate>Tue, 15 Dec 2026 15:00:20 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/videos/15_12_2026/50c7eac3cc0a/</guid>
+      <description>
+        
+          
+            Former Apple Safari engineer Andreas Kling released his browser Ladybird in alpha on November 23. The engine is written from scratch, and the core team is seven full-time engineers. Can a small team with AI build a browser? Andreas explains. Andreas runs several AI agents at once. In JetBrains Air, you can run Claude Agent, Codex, Gemini CLI and Junie side by side: https://jb.gg/air-agents Vitaly Bragilevsky talked…
+Worth a watch for developers following AI.
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Hear what your IDE is doing 🔊</title>
+      <link>https://www.dotnetramblings.com/videos/15_12_2026/b5d95f5448f9/</link>
+      <pubDate>Tue, 15 Dec 2026 13:00:52 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/videos/15_12_2026/b5d95f5448f9/</guid>
+      <description>
+        
+          
+            In the 2026.3 versions of JetBrains IDEs, new audio cues make it easier to track the progress of tests, background tasks, and debugging. Choose the sounds that will keep you updated while you focus on other work.
+Worth a watch for developers following General. Link to video: https://www.youtube.com/watch?v=F-Lm5IzTZRI 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>I Replaced my .NET IDEs With This Free One</title>
+      <link>https://www.dotnetramblings.com/videos/15_12_2026/90439f37122c/</link>
+      <pubDate>Tue, 15 Dec 2026 12:30:07 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/videos/15_12_2026/90439f37122c/</guid>
+      <description>
+        
+          
+            Get any course 40% off: https://dometrain.com/courses/?ref=nick-chapsas&amp;promo=youtube&amp;coupon_code=CHRISTMAS30 Hello, everybody. I&#39;m Nick, and in this video, I want to talk about Passenger, a brand-new .NET IDE, written in .NET, which is blazing fast and has all the features I personally need to work on my projects. Give Passenger a star on GitHub: https://github.com/Zaneris/passenger Don&#39;t forget to comment, like and…
+Worth a watch for developers following .NET. Link to video: https://www.youtube.com/watch?v=ntwZ5MrQ1RI 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>What Is AI Existential Risk? Can Today’s Safeguards Address It?</title>
+      <link>https://www.dotnetramblings.com/videos/15_12_2026/e4aa101bef20/</link>
+      <pubDate>Tue, 15 Dec 2026 12:00:27 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/videos/15_12_2026/e4aa101bef20/</guid>
+      <description>
+        
+          
+            Learn more about AI Safety here → https://ibm.biz/~TpTWw2RuA What happens when advanced AI starts behaving in ways we didn’t intend? Martin Keen explores five existential AI risks, from misalignment and recursive self-improvement to deceptive alignment. Learn which safeguards researchers are exploring and where the gaps remain. 00:00 – What Is AI Existential Risk? 00:54 – Risk 1: AI Misalignment &amp;amp; Specification…
+Worth a watch for developers following AI. Link to video: https://www.
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>From Demo to Production: Build an AI Helpdesk Agent with Copilot Studio, MCP, Skills and Evaluations</title>
+      <link>https://www.dotnetramblings.com/videos/15_12_2026/21a3e00896ea/</link>
+      <pubDate>Tue, 15 Dec 2026 11:36:42 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/videos/15_12_2026/21a3e00896ea/</guid>
+      <description>
+        
+          
+            What does it take to transform a simple AI chatbot into an enterprise-ready AI agent that can answer questions, perform real business actions, follow standardized processes, and deliver reliable results? In this hands-on live demonstration, we will build an intelligent employee helpdesk agent using Microsoft Copilot Studio, Model Context Protocol (MCP), Agent Skills, and Agent Evaluations. Using a realistic…
+Worth a watch for developers following AI. Link to video: https://www.youtube.com/watch?v=lmjbQqalaSg 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Is Junie already in JetBrains Toolbox?</title>
+      <link>https://www.dotnetramblings.com/videos/15_12_2026/ea653668aabf/</link>
+      <pubDate>Tue, 15 Dec 2026 09:00:29 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/videos/15_12_2026/ea653668aabf/</guid>
+      <description>
+        
+          
+            We keep getting asked: is Junie already included in JetBrains Toolbox? @orhundev answered it in our latest Air livestream, with a quick intro for anyone new to JetBrains. Toolbox is the app that manages your JetBrains IDEs, so you can install and update RustRover and the rest in one place.
+Worth a watch for developers following General. Link to video: https://www.youtube.com/watch?v=H1R5YnpIpQU 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Experiment First. Standardize Later. #infoq #aiadoption</title>
+      <link>https://www.dotnetramblings.com/videos/15_12_2026/23186c38a4c3/</link>
+      <pubDate>Tue, 15 Dec 2026 08:31:16 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/videos/15_12_2026/23186c38a4c3/</guid>
+      <description>
+        
+          
+            Stop trying to standardize AI adoption too early! Red Hat AI’s Catherine Weeks explains why experimentation across teams - and letting the strongest solutions emerge - beats top-down control in a fast-moving AI landscape. 🔗 Watch the full video [transcript included] – https://bit.ly/4Aa8etp #AI #AIAdoption #EngineeringLeadership #InfoQ
+Worth a watch for developers following AI. Link to video: https://www.youtube.com/watch?v=AS-B8p_HnAo 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>AWS Innovation Insights: Ultra Commerce | Amazon Web Services</title>
+      <link>https://www.dotnetramblings.com/videos/15_12_2026/8f2eefc124bb/</link>
+      <pubDate>Tue, 15 Dec 2026 03:39:36 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/videos/15_12_2026/8f2eefc124bb/</guid>
+      <description>
+        
+          
+            How Ultra Commerce is building smarter commerce on AWS. Learn more: https://go.aws/4D2e2ry Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect with an expert: https://go.aws/contact Explore more: https://go.aws/more Next steps: Explore on AWS in Analyst Research: https://go.aws/reports Discover, deploy, and manage software that runs…
+Worth a watch for developers following AWS. Link to video: https://www.youtube.com/watch?v=qqoJOhnWA8s 
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>AWS Innovation Insights: Readytech | Amazon Web Services</title>
       <link>https://www.dotnetramblings.com/videos/15_12_2026/e008b2892ae9/</link>
@@ -1901,239 +2253,6 @@ Worth a watch for developers following AWS. Link to video: https://www.youtube.c
           
             Get ready for a deep dive into Microsoft Ignite 2026: What&#39;s New, What&#39;s Next? Explore the latest announcements, innovations, and roadmap across Microsoft AI, Copilot, Microsoft 365, AI agents, Azure, Microsoft Foundry, data, and security. Discover what&#39;s changing, what&#39;s coming next, and what these innovations mean for developers, IT professionals, and technology leaders. We&#39;ll unpack the key highlights, exciting…
 Worth a watch for developers following Azure and AI. Link to video: https://www.
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>AWS Amplify Tutorial: Build and Deploy a Full Stack App</title>
-      <link>https://www.dotnetramblings.com/videos/08_12_2026/a3fd783d6a90/</link>
-      <pubDate>Tue, 08 Dec 2026 21:48:09 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/videos/08_12_2026/a3fd783d6a90/</guid>
-      <description>
-        
-          
-            Build a full stack app with AWS Amplify: a PostgreSQL database, sign-in and a Data API, all running on your laptop first and deployed to production with one command. I&#39;ll demo building a Next.js journal app with Claude Code and the Amplify skill. We&#39;ll create a local backend with a migration and row level security, require email verification on sign-up, deploy to preview and production, connect an S3 bucket for…
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>GitHub Universe 2026 Roadshow and Beyond</title>
-      <link>https://www.dotnetramblings.com/videos/08_12_2026/3323426d249d/</link>
-      <pubDate>Tue, 08 Dec 2026 21:20:19 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/videos/08_12_2026/3323426d249d/</guid>
-      <description>
-        
-          
-            A full recap of what has been announced at GitHub Universe 2026 and what has been announced since the conference. We will deep dive into the GitHub Universe 2026 announcements, the GitHub changelog, and the GitHub blog. Learn more by exploring the resources: 🔗 https://aka.ms/GitHubUniverse26/ReactorRecap #MicrosoftReactor #LearnConnectBuild #GitHub #GitHubPlatform [eventID:
-Worth a watch for developers following General. Link to video: https://www.youtube.com/watch?v=V42-2yK5MCY 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>How can I be notified when my ACM imported certificates are near expiration?</title>
-      <link>https://www.dotnetramblings.com/videos/08_12_2026/1282a7937ad7/</link>
-      <pubDate>Tue, 08 Dec 2026 19:00:12 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/videos/08_12_2026/1282a7937ad7/</guid>
-      <description>
-        
-          
-            Need a heads-up before your imported ACM certificates expire? Herani shows four ways to get notified: an EventBridge rule for the ACM expiration event, a custom EventBridge rule, the AWS Config managed rule, and a CloudWatch alarm. 0:00 Introduction 0:36 Four ways to get notified 1:08 Use the ACM expiration event in EventBridge 2:35 Change the notification timing 3:05 Create a custom EventBridge rule 4:16 Use the AWS…
-Worth a watch for developers following AWS.
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Oracle Data into Microsoft Fabric | Oracle AI Database@Azure Demo</title>
-      <link>https://www.dotnetramblings.com/videos/08_12_2026/86c7a98ef774/</link>
-      <pubDate>Tue, 08 Dec 2026 18:52:09 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/videos/08_12_2026/86c7a98ef774/</guid>
-      <description>
-        
-          
-            See how to put your Oracle data to work in Microsoft Fabric. This short demo shows how to create a mirrored Oracle database in Fabric, connect to the source, and start replication. You&#39;ll also see how to explore the mirrored tables through the SQL analytics endpoint and bring the data to life in a Power BI report. Mirroring keeps a near real-time, read-only copy of your Oracle data in OneLake. That works for Oracle…
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Strengthening Your Cloud Applications: Layer 7 Security Essentials</title>
-      <link>https://www.dotnetramblings.com/videos/08_12_2026/6ca4ca566896/</link>
-      <pubDate>Tue, 08 Dec 2026 17:31:28 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/videos/08_12_2026/6ca4ca566896/</guid>
-      <description>
-        
-          
-            This session is designed for IT professionals, cloud architects, and security teams looking to deepen their knowledge of Layer 7 security solutions, with a focus on Azure Web Application Firewall (WAF) and Distributed Denial-of-Service (DDoS) protection. Join us to explore key concepts and practical implementations to help safeguard your applications against emerging threats. We&#39;ll cover the importance of Layer 7…
-Worth a watch for developers following Security and Azure. Link to video: https://www.
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>DataGrip for VS Code Extension</title>
-      <link>https://www.dotnetramblings.com/videos/08_12_2026/c659d5e9d257/</link>
-      <pubDate>Tue, 08 Dec 2026 14:22:51 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/videos/08_12_2026/c659d5e9d257/</guid>
-      <description>
-        
-          
-            Install for VS Code: https://jb.gg/udervv Explore more: https://jb.gg/h1c5y3 Today, we’re introducing DataGrip for VS Code, available through our Early Access Program. It brings DataGrip’s database tooling to your editor, with purpose-built MCP tools, database skills, and controls for agent access. 00:14 Installation 00:22 Configuration 00:50 Permission settings 01:17 Skills 01:36 Database creation 02:30 Asking…
-Worth a watch for developers following AI and Data. Link to video: https://www.youtube.com/watch?v=umgZ4z-F9Mo 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Give Me 8 Minutes and Docker Will Finally Make Sense</title>
-      <link>https://www.dotnetramblings.com/videos/08_12_2026/c0ef9b276150/</link>
-      <pubDate>Tue, 08 Dec 2026 14:13:08 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/videos/08_12_2026/c0ef9b276150/</guid>
-      <description>
-        
-          
-            Want to know exactly what to learn next? Download my free Docker Roadmap. It’s a step-by-step path from your first container to using Docker confidently in real projects: 👉 https://bit.ly/4ABHYJ3 Ever wondered what Docker actually starts when you run a container? In this video, I explain how Docker works in 8 minutes, from Docker images and containers to layers, port mapping and volumes. By the end, a lot of Docker…
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Supercharge Copilot and Cowork with Plugins</title>
-      <link>https://www.dotnetramblings.com/videos/08_12_2026/f18e65a4f2e7/</link>
-      <pubDate>Tue, 08 Dec 2026 12:23:12 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/videos/08_12_2026/f18e65a4f2e7/</guid>
-      <description>
-        
-          
-             Worth a watch for developers following AI. Link to video: https://www.youtube.com/watch?v=gWd4GTDAha0 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Pick a Side: AI Edition | AGI, ASI, Prompt Injection &amp; Other AI Debates</title>
-      <link>https://www.dotnetramblings.com/videos/08_12_2026/fcdef68586dc/</link>
-      <pubDate>Tue, 08 Dec 2026 12:00:13 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/videos/08_12_2026/fcdef68586dc/</guid>
-      <description>
-        
-          
-            Learn more about the Different Types of Artificial Intelligence here → https://ibm.biz/~vBGMO65sj Five AI questions. Two experts. No sitting on the fence. Martin Keen and Jeff Crume debate superintelligence, AI understanding, prompt injection, disclosure, and whether AI is making us less capable. Graeme Noseworthy decides who made the stronger case. 00:00 – Enter the Pick a Side AI Debate 00:23 – Is Artificial…
-Worth a watch for developers following AI. Link to video: https://www.
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Beyond the Prototype: Building Production-Ready Copilot Studio Agents</title>
-      <link>https://www.dotnetramblings.com/videos/08_12_2026/124ee92a8118/</link>
-      <pubDate>Tue, 08 Dec 2026 11:50:13 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/videos/08_12_2026/124ee92a8118/</guid>
-      <description>
-        
-          
-            Building a Copilot Studio agent that works in a demo is easy. Building one that someone else can deploy, secure, upgrade and support is a different story. In this session, we&#39;ll use CLARA (Copilot License Assignment &amp;amp; Report Agent) as a real-world example. CLARA is an agent built in the field that manages Microsoft 365 Copilot licenses, covering the waitlist, assignment, welcome messages and usage reporting. It runs…
-Worth a watch for developers following AI.
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Every Generation Predicts the Death of Coding #infoq #softwareengineering</title>
-      <link>https://www.dotnetramblings.com/videos/08_12_2026/8fef0db627e9/</link>
-      <pubDate>Tue, 08 Dec 2026 09:12:53 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/videos/08_12_2026/8fef0db627e9/</guid>
-      <description>
-        
-          
-            Developers were supposed to be obsolete decades ago. So why are we still here? 1959: COBOL will replace programmers. 1965: Machines will replace workers in 20 years. 2026: COBOL still powers the world&#39;s ATMs - and programmers still maintain it. Every generation predicts the end of software development. None of them has gotten it right yet. 🔗 Watch the full video [transcript included] – https://bit.ly/4jAJxQx…
-Worth a watch for developers following General.
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>How to end every meeting with clear actions | Adam Cogan | SSW Rules</title>
-      <link>https://www.dotnetramblings.com/videos/08_12_2026/b5e95acd57e4/</link>
-      <pubDate>Tue, 08 Dec 2026 09:11:09 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/videos/08_12_2026/b5e95acd57e4/</guid>
-      <description>
-        
-          
-            📋 SSW Rules: https://www.ssw.com.au/rules/transcribe-calls-for-ai-context https://www.ssw.com.au/rules/end-conversations-with-an-action https://www.ssw.com.au/rules/use-ai-for-meeting-notes 📞 Contact us: https://bit.ly/4fAFrVx Great conversations should lead to clear decisions and actions. In this video, Adam Cogan shares practical tips for making conversations more productive, from recording software discussions…
-Worth a watch for developers following AI. Link to video: https://www.youtube.com/watch?v=h1R_H658FHU 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Introduction to the Customer Scenario</title>
-      <link>https://www.dotnetramblings.com/videos/08_12_2026/0b8a0d99dd73/</link>
-      <pubDate>Tue, 08 Dec 2026 08:00:07 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/videos/08_12_2026/0b8a0d99dd73/</guid>
-      <description>
-        
-          
-            Path to Production for Agents is a masterclass series for teams that already know what the Microsoft AI platform can do and now need to answer the harder questions that come from compliance teams, auditors, and regulators. Each standalone episode starts with a real question from a stakeholder in a regulated organization, weighs the trade-offs, makes clear what Microsoft provides and what stays with the customer, and…
-Worth a watch for developers following AI.
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Can You Really Trust an LLM Judge? Agent Eval Questions, Answered</title>
-      <link>https://www.dotnetramblings.com/videos/08_12_2026/d4a2ae2ad5d4/</link>
-      <pubDate>Tue, 08 Dec 2026 03:58:43 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/videos/08_12_2026/d4a2ae2ad5d4/</guid>
-      <description>
-        
-          
-            Divya Santhanam, an education engineer at LangChain, takes ten agent eval questions from developers and answers each one in under a minute. Start here if you&#39;re building your first eval suite or deciding whether a check belongs in code or with an LLM judge. Everything she covers works in LangSmith, whatever framework your agent is built on. Chapters: 0:00 Intro 0:10 Where to start with agent evals 0:42 Offline vs…
           
           
         
