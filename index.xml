@@ -7,7 +7,75 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>.NET Ramblings</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 11:53:59 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 18 Dec 2026 19:10:24 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Introducing GLM 5.4 on Amazon Bedrock</title>
+      <link>https://www.dotnetramblings.com/post/18_12_2026/e8a3a402c6ac/</link>
+      <pubDate>Fri, 18 Dec 2026 19:10:24 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/18_12_2026/e8a3a402c6ac/</guid>
+      <description>
+        
+          
+            GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.
+Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Set numeric targets in Amazon SageMaker AI inference recommendations</title>
+      <link>https://www.dotnetramblings.com/post/18_12_2026/f297deb1ca68/</link>
+      <pubDate>Fri, 18 Dec 2026 18:44:55 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/18_12_2026/f297deb1ca68/</guid>
+      <description>
+        
+          
+            Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready recommendations marked MET or NOT_MET against it.
+Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore</title>
+      <link>https://www.dotnetramblings.com/post/18_12_2026/892b55076662/</link>
+      <pubDate>Fri, 18 Dec 2026 18:17:12 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/18_12_2026/892b55076662/</guid>
+      <description>
+        
+          
+            AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and spans, set Amazon CloudWatch cost alarms, and score cost efficiency against task success.
+Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>What we shipped on Docker Hub in 2026</title>
+      <link>https://www.dotnetramblings.com/post/18_12_2026/4fb48a28d1ea/</link>
+      <pubDate>Fri, 18 Dec 2026 17:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/18_12_2026/4fb48a28d1ea/</guid>
+      <description>
+        
+          
+            Docker Hub is the world&#39;s largest container registry, serving more than 20 billion pulls a month. It is the default upstream source for teams building with containers, including those running production environments from their own registries. In 2026, coding agents got really good at building software. They can now make many of the decisions developers...
+Worth a read for developers following Containers and AI. Link to article: https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026 
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>Air the Musical</title>
       <link>https://www.dotnetramblings.com/videos/18_12_2026/ec0c8f60fa9f/</link>
@@ -19,6 +87,23 @@
           
             Product team: Promote JetBrains Air. Marketing team: Say no more! Try JetBrains Air in your IDE! https://jb.gg/air_musical
 Worth a watch for developers following General. Link to video: https://www.youtube.com/watch?v=3y8FyhpVes0 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
+      <link>https://www.dotnetramblings.com/post/18_12_2026/7937d54a3be5/</link>
+      <pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/18_12_2026/7937d54a3be5/</guid>
+      <description>
+        
+          
+            OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.
+Worth a read for developers following AI. Link to article: https://openai.com/index/human-oversight-of-ai-research 
           
           
         
@@ -110,6 +195,40 @@ Worth a watch for developers following AI.
     </item>
     
     <item>
+      <title>How we built Intelligent UI in ChatGPT</title>
+      <link>https://www.dotnetramblings.com/post/18_12_2026/d7e1ba763c15/</link>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/18_12_2026/d7e1ba763c15/</guid>
+      <description>
+        
+          
+            Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.
+Worth a read for developers following AI. Link to article: https://openai.com/index/how-we-built-intelligent-ui 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Introducing GPT-Live-1.2 with full-duplex video</title>
+      <link>https://www.dotnetramblings.com/post/18_12_2026/3aeade938fba/</link>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/18_12_2026/3aeade938fba/</guid>
+      <description>
+        
+          
+            GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.
+Worth a read for developers following AI. Link to article: https://openai.com/index/introducing-gpt-live-1-2 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
       <title>Code is abundant, Confidence is Scarce: What 1K Devs Say about Coding with Agents</title>
       <link>https://www.dotnetramblings.com/videos/18_12_2026/eaf64f4dbf29/</link>
       <pubDate>Fri, 18 Dec 2026 07:01:15 +0000</pubDate>
@@ -135,6 +254,23 @@ Worth a watch for developers following AI.
         
           
             AI made Matt faster. It&#39;s made most teams faster. The research says it&#39;s also made them less stable: bigger changes, smaller teams, and review queues that can&#39;t keep up. By day he builds enterprise apps for large clients. On the side he experiments, because the tools seem to change every couple of days. Matt&#39;s latest experiment was an online store for his wife, in a stack he&#39;d never touched, with AI writing most of…
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Market beyond your means</title>
+      <link>https://www.dotnetramblings.com/post/18_12_2026/73dd2a7b8870/</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/18_12_2026/73dd2a7b8870/</guid>
+      <description>
+        
+          
+            Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.
+Worth a read for developers following AI. Link to article: https://openai.com/index/market-beyond-your-means 
           
           
         
