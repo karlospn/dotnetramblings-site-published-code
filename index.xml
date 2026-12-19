@@ -7,7 +7,24 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>.NET Ramblings</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 19:10:24 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>My Coding Workflow With AI Agents</title>
+      <link>https://www.dotnetramblings.com/post/19_12_2026/6903ec7f026a/</link>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/19_12_2026/6903ec7f026a/</guid>
+      <description>
+        
+          
+            You can run parallel Claude Code agents on one repository by giving each agent a small task and a separate git worktree.
+Worth a read for developers following AI. Link to article: https://milanjovanovic.tech/blog/my-coding-workflow-with-ai-agents 
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>Introducing GLM 5.4 on Amazon Bedrock</title>
       <link>https://www.dotnetramblings.com/post/18_12_2026/e8a3a402c6ac/</link>
@@ -53,6 +70,23 @@ Worth a read for developers following AWS and AI. Link to article: https://aws.a
           
             AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and spans, set Amazon CloudWatch cost alarms, and score cost efficiency against task success.
 Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Strengthening security through modernization</title>
+      <link>https://www.dotnetramblings.com/post/18_12_2026/af1e84f07724/</link>
+      <pubDate>Fri, 18 Dec 2026 17:00:25 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/18_12_2026/af1e84f07724/</guid>
+      <description>
+        
+          
+            Microsoft is accelerating transition to post-quantum cryptography (PQC) across our products and services and working with the industry on standards that protect us all.
+Worth a read for developers following Security. Link to article: https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization 
           
           
         
@@ -261,6 +295,40 @@ Worth a read for developers following AI. Link to article: https://openai.com/in
     </item>
     
     <item>
+      <title>From better models to faster inference with Etched</title>
+      <link>https://www.dotnetramblings.com/post/18_12_2026/d89c0cd582d7/</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/18_12_2026/d89c0cd582d7/</guid>
+      <description>
+        
+          
+            OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.
+Worth a read for developers following AI. Link to article: https://openai.com/index/faster-inference-with-etched 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>How a small wealth firm puts ChatGPT, Codex, and dots to work</title>
+      <link>https://www.dotnetramblings.com/post/18_12_2026/82e2ef08ecd1/</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/18_12_2026/82e2ef08ecd1/</guid>
+      <description>
+        
+          
+            Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.
+Worth a read for developers following AI. Link to article: https://openai.com/business/customer-stories/abundance-wealth-counselors 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
       <title>Market beyond your means</title>
       <link>https://www.dotnetramblings.com/post/18_12_2026/73dd2a7b8870/</link>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
@@ -271,6 +339,23 @@ Worth a read for developers following AI. Link to article: https://openai.com/in
           
             Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.
 Worth a read for developers following AI. Link to article: https://openai.com/index/market-beyond-your-means 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Qodo reviews code 1.5x as fast with 50% fewer tokens</title>
+      <link>https://www.dotnetramblings.com/post/18_12_2026/d0c14dbf5a76/</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/18_12_2026/d0c14dbf5a76/</guid>
+      <description>
+        
+          
+            GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.
+Worth a read for developers following AI. Link to article: https://openai.com/business/customer-stories/qodo 
           
           
         
@@ -3037,23 +3122,6 @@ Worth a watch for developers following AWS and Security.
     </item>
     
     <item>
-      <title>Introducing GPT‐6.3 Astra</title>
-      <link>https://www.dotnetramblings.com/post/11_12_2026/a0beaac744c1/</link>
-      <pubDate>Fri, 11 Dec 2026 19:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/11_12_2026/a0beaac744c1/</guid>
-      <description>
-        
-          
-            We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.
-Worth a read for developers following AI. Link to article: https://openai.com/index/introducing-gpt-6-3-astra 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
       <title>TypeScript, WARP &amp; Agents: What Changed</title>
       <link>https://www.dotnetramblings.com/videos/11_12_2026/f722ad3a41e7/</link>
       <pubDate>Fri, 11 Dec 2026 18:19:57 +0000</pubDate>
@@ -3138,40 +3206,6 @@ Worth a watch for developers following AI and AWS. Link to video: https://www.yo
     </item>
     
     <item>
-      <title>Introducing Claude Managed Agents for Amazon Bedrock (preview)</title>
-      <link>https://www.dotnetramblings.com/post/11_12_2026/4763bfe7d1fa/</link>
-      <pubDate>Fri, 11 Dec 2026 16:12:47 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/11_12_2026/4763bfe7d1fa/</guid>
-      <description>
-        
-          
-            Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic&#39;s managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.
-Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>How I Built Syntax Keyboard Configurator for Windows and macOS with .NET MAUI and Blazor</title>
-      <link>https://www.dotnetramblings.com/post/11_12_2026/cc0faaaad12b/</link>
-      <pubDate>Fri, 11 Dec 2026 16:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/11_12_2026/cc0faaaad12b/</guid>
-      <description>
-        
-          
-            I wanted the same key to copy code in VS Code and mute my mic in Teams. So I built a little desktop app for my Syntax macro pad.
-Worth a read for developers following .NET. Link to article: https://montemagno.com/building-syntax-keyboard-configurator-with-dotnet-maui-blazor 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
       <title>Your AI Agent Hates Your Software Architecture</title>
       <link>https://www.dotnetramblings.com/videos/11_12_2026/185a9c70be60/</link>
       <pubDate>Fri, 11 Dec 2026 14:33:59 +0000</pubDate>
@@ -3215,23 +3249,6 @@ Worth a watch for developers following AI and Architecture.
           
             Rara vez aprendemos más de la parte de un proyecto que salió perfectamente. En esta sesión, personas de la comunidad compartirán lo que crearon, lo que les sorprendió, lo que salió mal y lo que harían de otra manera la próxima vez. [eventID:27760]
 Worth a watch for developers following General. Link to video: https://www.youtube.com/watch?v=KWWpexJsWn4 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Rendering HTML to images and PDF with a headless browser written in .NET</title>
-      <link>https://www.dotnetramblings.com/post/11_12_2026/be9b68b4ef0b/</link>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/11_12_2026/be9b68b4ef0b/</guid>
-      <description>
-        
-          
-            In this post, we&#39;ll explore Meziantou.Framework.WebPlatform, Meziantou.Framework.WebPlatform.Imaging, Meziantou.Framework.WebPlatform.PdfRendering, and Meziantou.Framework.WebPlatform.JavaScript. These packages, under MIT license, allow you to load HTML pages in a browser engine written in .NET, compute their layout, take screenshots of the pages and of their elements, print them to PDF, and run their…
-Worth a read for developers following .NET. Link to article: https://www.meziantou.net/exploring-meziantou-framework-rendering-html-to-images-and-pdf-without-a-browser.htm 
           
           
         
@@ -3349,40 +3366,6 @@ Worth a watch for developers following .
         
           
             We’ve spent Data Days making sense of AI, building with it, and testing what works. Now let’s bring it all together. You’ll see real projects, hear honest lessons from the people who built them, and leave with ideas you can use in your own work. 0:00 - Introduction and Housekeeping 0:58 - Speakers Introduction 2:38 - Event Resources and Contest Overview 4:55 - FabCon and SQL Con Announcement 6:24 - Real-World AI…
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Observability in AWS for .NET apps across EC2, ECS, and on-premises</title>
-      <link>https://www.dotnetramblings.com/post/11_12_2026/4460038f4b4c/</link>
-      <pubDate>Fri, 11 Dec 2026 00:01:44 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/11_12_2026/4460038f4b4c/</guid>
-      <description>
-        
-          
-            Teams migrating .NET applications from on-premises Windows Server and IIS to AWS need consistent observability in Amazon CloudWatch, but adding instrumentation code to every service is time-consuming and risky. Running workloads in parallel across on-premises, Amazon Elastic Compute Cloud (EC2), and containers during migration waves make end-to-end troubleshooting even harder. This tutorial shows .NET developers […]
-Worth a read for developers following .NET and AWS. Link to article: https://aws.amazon.com/blogs/dotnet/observability-in-aws-for-net-apps-across-ec2-ecs-and-on-premises 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</title>
-      <link>https://www.dotnetramblings.com/post/11_12_2026/e9e709dd7903/</link>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/11_12_2026/e9e709dd7903/</guid>
-      <description>
-        
-          
-            Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.
-Worth a read for developers following AI and Testing. Link to article: https://openai.com/business/customer-stories/mozilla-firefox-security 
           
           
         

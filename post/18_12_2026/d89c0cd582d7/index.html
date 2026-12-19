@@ -9,7 +9,7 @@
   
   >
   <head>
-<title>Introducing Claude Managed Agents for Amazon Bedrock (preview) | .NET Ramblings</title>
+<title>From better models to faster inference with Etched | .NET Ramblings</title>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -25,15 +25,18 @@
 
 <meta property="og:locale" content="en">
 <meta property="og:type" content="article">
-<meta name="description" content="Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic&amp;#39;s managed agent loop runs as an AWS service: model calls run under an IAM role in your …">
+<meta name="description" content="OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.
+Worth …">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Introducing Claude Managed Agents for Amazon Bedrock (preview)">
-<meta name="twitter:description" content="Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic&amp;#39;s managed agent loop runs as an AWS service: model calls run under an IAM role in your …">
-<meta name="twitter:image" content="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-featured-image-1121x630.png">
-<meta property="og:url" content="https://www.dotnetramblings.com/post/11_12_2026/4763bfe7d1fa/">
-<meta property="og:title" content="Introducing Claude Managed Agents for Amazon Bedrock (preview)">
-<meta property="og:description" content="Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic&amp;#39;s managed agent loop runs as an AWS service: model calls run under an IAM role in your …">
-<meta property="og:image" content="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-featured-image-1121x630.png">
+<meta name="twitter:title" content="From better models to faster inference with Etched">
+<meta name="twitter:description" content="OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.
+Worth …">
+<meta name="twitter:image" content="https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&amp;h=900&amp;fit=fill">
+<meta property="og:url" content="https://www.dotnetramblings.com/post/18_12_2026/d89c0cd582d7/">
+<meta property="og:title" content="From better models to faster inference with Etched">
+<meta property="og:description" content="OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.
+Worth …">
+<meta property="og:image" content="https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&amp;h=900&amp;fit=fill">
 <meta name="keywords" content=".net news,dotnet news,c# news,asp.net core,azure,software architecture,devops,developer videos">
 
 <link rel="apple-touch-icon" sizes="180x180" href="https://www.dotnetramblings.com/icons/apple-touch-icon.png">
@@ -41,7 +44,7 @@
 <link rel="manifest" href="https://www.dotnetramblings.com/icons/site.webmanifest">
 
 <meta name="robots" content="noindex, follow, noarchive">
-<link rel="canonical" href="https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview">
+<link rel="canonical" href="https://openai.com/index/faster-inference-with-etched">
 
 <link rel="preload" href="https://www.dotnetramblings.com/css/styles.42e2c5f6d8cf9c52872666f8d8b2678ad0c426978b9d78aff3c33b7a1e7f6f97f54bcdaf0518a25fb0fe26367d04f8b07c683b3b38b331cb098daadee06b1f3e.css" integrity="sha512-QuLF9tjPnFKHJmb42LJnitDEJpeLnXiv88M7eh5/b5f1S82vBRiiX7D&#43;JjZ9BPiwfGg7OzizMcsJjare4GsfPg==" as="style" crossorigin="anonymous">
 
@@ -146,24 +149,23 @@
   
 <div class="grid-inverse wrap content">
   <article class="post_content">
-    <h1 class="post_title">Introducing Claude Managed Agents for Amazon Bedrock (preview)</h1>
+    <h1 class="post_title">From better models to faster inference with Etched</h1>
   <div class="post_meta">
       <span><svg class="icon">
   <title>calendar</title>
   <use xlink:href="#calendar"></use>
 </svg>
 </span>
-      <span class="post_date">Dec 11, 2026</span>
+      <span class="post_date">Dec 18, 2026</span>
       <span>
-          <a href="https://www.dotnetramblings.com/topics/aws/" title="AWS" class="post_tag button button_translucent">AWS</a>
           <a href="https://www.dotnetramblings.com/topics/ai/" title="AI" class="post_tag button button_translucent">AI</a>
       </span>
   </div>
 
-    <div class="post_body"><p>Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.</p>
+    <div class="post_body"><p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>
 <ul>
-<li>Worth a read for developers following AWS and AI.</li>
-<li>Link to article: <a href="https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview">https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview</a></li>
+<li>Worth a read for developers following AI.</li>
+<li>Link to article: <a href="https://openai.com/index/faster-inference-with-etched">https://openai.com/index/faster-inference-with-etched</a></li>
 </ul>
 
     </div>
