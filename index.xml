@@ -7,7 +7,143 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>.NET Ramblings</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 15:00:23 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 21 Dec 2026 19:58:28 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS</title>
+      <link>https://www.dotnetramblings.com/post/21_12_2026/dd8070af335a/</link>
+      <pubDate>Mon, 21 Dec 2026 19:58:28 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/21_12_2026/dd8070af335a/</guid>
+      <description>
+        
+          
+            Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what&#39;s new in each model, how the two work together, and how to start building with them on Amazon Bedrock.
+Worth a read for developers following AWS. Link to article: https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore</title>
+      <link>https://www.dotnetramblings.com/post/21_12_2026/f3f3be545e96/</link>
+      <pubDate>Mon, 21 Dec 2026 19:48:44 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/21_12_2026/f3f3be545e96/</guid>
+      <description>
+        
+          
+            SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from concept to production without building its own agent infrastructure.
+Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Effect of NTP/NTS traffic on a time server’s clock</title>
+      <link>https://www.dotnetramblings.com/post/21_12_2026/51fc238614a1/</link>
+      <pubDate>Mon, 21 Dec 2026 19:08:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/21_12_2026/51fc238614a1/</guid>
+      <description>
+        
+          
+            While fine-tuning my time server the other day, I started wondering how much all the NTP/NTS traffic affects the clock itself. How tight is it with and without the load? So I ran a small experiment.
+Worth a read for developers following General. Link to article: https://www.tabsoverspaces.com/233985-effect-of-ntp-nts-traffic-on-a-time-servers-clock 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Introducing EFAv5: Nearly a decade of engineering on AWS Nitro</title>
+      <link>https://www.dotnetramblings.com/post/21_12_2026/fd5314a234c7/</link>
+      <pubDate>Mon, 21 Dec 2026 19:01:49 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/21_12_2026/fd5314a234c7/</guid>
+      <description>
+        
+          
+            EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the principles that got us here.
+Worth a read for developers following AWS. Link to article: https://aws.
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift</title>
+      <link>https://www.dotnetramblings.com/post/21_12_2026/fa2c2fbdf20b/</link>
+      <pubDate>Mon, 21 Dec 2026 19:00:09 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/21_12_2026/fa2c2fbdf20b/</guid>
+      <description>
+        
+          
+            To defend every financial transaction during an audit, businesses must link documents that share no common identifier. This post shows a pattern that uses generative AI once to discover linkage rules from sample document bundles, then runs them as deterministic SQL in Amazon Redshift, keeping each linkage decision traceable and cheap to repeat at scale.
+Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Cyber security LLM training and long-context inference at TrendAI</title>
+      <link>https://www.dotnetramblings.com/post/21_12_2026/621fffd28b4c/</link>
+      <pubDate>Mon, 21 Dec 2026 18:57:41 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/21_12_2026/621fffd28b4c/</guid>
+      <description>
+        
+          
+            Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task.
+Worth a read for developers following AI and Security. Link to article: https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Open source local AI for text, speech, and LLMs with memory on macOS</title>
+      <link>https://www.dotnetramblings.com/post/21_12_2026/4b502bee879e/</link>
+      <pubDate>Mon, 21 Dec 2026 18:55:13 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/21_12_2026/4b502bee879e/</guid>
+      <description>
+        
+          
+            cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your writing preferences over time.
+Worth a read for developers following AI and AWS. Link to article: https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>A Mild Reboot of Lamar for .NET IoC</title>
+      <link>https://www.dotnetramblings.com/post/21_12_2026/74e96d0b8b84/</link>
+      <pubDate>Mon, 21 Dec 2026 17:18:39 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/21_12_2026/74e96d0b8b84/</guid>
+      <description>
+        
+          
+            Lamar is named for Lamar, MO, home of the Barton County Fair (my vote for the best small town fair anywhere), birthplace of Harry S. Truman, and one time jurisdiction of Wyatt Earp. Lamar was purpose built to be the successor to StructureMap as a modernized IoC container for .NET and predates the “Critter Stack” …
+Worth a read for developers following .NET and Containers. Link to article: https://jeremydmiller.com/2026/12/21/a-mild-reboot-of-lamar-for-net-ioc 
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>&#34;The GitHub era of open source is over&#34;</title>
       <link>https://www.dotnetramblings.com/videos/21_12_2026/bb91f4545b5b/</link>
@@ -43,6 +179,23 @@ Worth a watch for developers following .NET and Visual Studio. Link to video: ht
     </item>
     
     <item>
+      <title>Introducing OpenAI Voyager</title>
+      <link>https://www.dotnetramblings.com/post/21_12_2026/6c6bf9729b70/</link>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/21_12_2026/6c6bf9729b70/</guid>
+      <description>
+        
+          
+            OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.
+Worth a read for developers following AI. Link to article: https://openai.com/index/voyager 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
       <title>AI Trends 2027: What&#39;s Next for AI Agents &amp; Agentic AI?</title>
       <link>https://www.dotnetramblings.com/videos/21_12_2026/fcb73c931afd/</link>
       <pubDate>Mon, 21 Dec 2026 12:00:04 +0000</pubDate>
@@ -53,6 +206,23 @@ Worth a watch for developers following .NET and Visual Studio. Link to video: ht
           
             Learn more about AI Agents here → https://ibm.biz/~354SS6HyY What&#39;s next for AI in 2027? Martin Keen and Aaron Baughman explore eight AI predictions spanning AI-native architecture, continual learning, long-horizon agents, and autonomous scientific discovery. Learn how these emerging trends could reshape AI systems, software, and human-AI collaboration. 00:00 – Explore the Biggest AI Trends for 2027 00:53 – Organize…
 Worth a watch for developers following AI and Architecture. Link to video: https://www.
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Converting HTML to Markdown</title>
+      <link>https://www.dotnetramblings.com/post/21_12_2026/ae9cd534c229/</link>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/21_12_2026/ae9cd534c229/</guid>
+      <description>
+        
+          
+            In this post, we&#39;ll explore Meziantou.Framework.HtmlToMarkdown. This package, under MIT license, allows you to convert HTML fragments to Markdown, with options to choose the Markdown style. When you need to turn HTML snippets into Markdown, doing it with ad-hoc regular expressions quickly becomes hard to maintain. Typical use cases are: Content migration from an HTML-based system to Markdown files…
+Worth a read for developers following General. Link to article: https://www.meziantou.net/convert-html-to-markdown-in-dotnet-with-meziantou-framework-htmltomarkdown.htm 
           
           
         
@@ -171,6 +341,56 @@ Worth a read for developers following .
           
             This guide explains how to connect an Azure DevOps organization to a GitHub Enterprise Cloud organization that uses Data Residency. The integration enables Azure Pipelines, Azure Boards, and related Azure DevOps services to securely access repositories and collaborate with GitHub Enterprise Cloud. Configuration is performed per organization and requires administrator permissions in both GitHub Enterprise […]
 Worth a read for developers following Azure and DevOps. Link to article: https://damienbod.com/2026/12/21/connect-azure-devops-to-github-enterprise-data-residency 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>GPT-Ada helps physicists make progress on decades-old problems</title>
+      <link>https://www.dotnetramblings.com/post/21_12_2026/161319e6b534/</link>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/21_12_2026/161319e6b534/</guid>
+      <description>
+        
+          
+            In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.
+Worth a read for developers following AI. Link to article: https://openai.com/index/gpt-ada-physics 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>The next generation of game development</title>
+      <link>https://www.dotnetramblings.com/post/21_12_2026/f63c4d8b71c5/</link>
+      <pubDate>Mon, 21 Dec 2026 05:44:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/21_12_2026/f63c4d8b71c5/</guid>
+      <description>
+        
+          
+            OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.
+Worth a read for developers following AI. Link to article: https://openai.com/index/next-generation-game-development 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Can Software Ever Be Finished?</title>
+      <link>https://www.dotnetramblings.com/post/21_12_2026/a29e9f46db25/</link>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/21_12_2026/a29e9f46db25/</guid>
+      <description>
+        
+          
+            With many creative endeavours, such as writing a book, recording a song, or painting a picture, you eventually reach the point of being &amp;quot;done&amp;quot;. It&#39;s probably not perfect, but you&#39;ve decided that it&#39;s &amp;quot;good enough&amp;quot;, and now it&#39;s time to release it. But with software, there seems to be the continual expectation that more features must be added. There are also bugs to be fixed, and the never-ending task of…
           
           
         
