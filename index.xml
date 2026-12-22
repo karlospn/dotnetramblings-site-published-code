@@ -7,7 +7,23 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>.NET Ramblings</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 21:20:55 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Retries Are Not Error Handling</title>
+      <link>https://www.dotnetramblings.com/post/22_12_2026/43e7b0a6f1bb/</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/22_12_2026/43e7b0a6f1bb/</guid>
+      <description>
+        
+          
+            A retry gives a failure another chance. Somebody still has to decide what happens when that chance runs out. If a payment call fails and the retry policy tries again two seconds later, and it works the user never notices, and nothing shows up on any dashboard. That&#39;s the retry doing its job. It&#39;s also the moment the failure disappears. Nobody knows the payment provider needed three attempts today, or that last week…
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation</title>
       <link>https://www.dotnetramblings.com/post/21_12_2026/83d30b4ca2c0/</link>
@@ -240,6 +256,23 @@ Worth a watch for developers following General. Link to video: https://www.youtu
           
             Still working with older ASP.NET applications? Or wondering whether MVC or Razor Pages is the better choice for your next project? In this session from Visual Studio Live!, part of Live! 360 Orlando 2026, Philip Japikse walks through building modern web applications with ASP.NET Core, drawing on real-world experience modernizing enterprise applications. From dependency injection and environment-based configuration to…
 Worth a watch for developers following .NET and Visual Studio. Link to video: https://www.
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust</title>
+      <link>https://www.dotnetramblings.com/post/21_12_2026/d7cda078fcd9/</link>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/21_12_2026/d7cda078fcd9/</guid>
+      <description>
+        
+          
+            OpenAI&#39;s GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers.
+Worth a read for developers following AI. Link to article: https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust 
           
           
         
