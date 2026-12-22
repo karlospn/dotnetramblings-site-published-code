@@ -7,7 +7,58 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>.NET Ramblings</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 19:58:28 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 21 Dec 2026 21:20:55 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation</title>
+      <link>https://www.dotnetramblings.com/post/21_12_2026/83d30b4ca2c0/</link>
+      <pubDate>Mon, 21 Dec 2026 21:20:55 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/21_12_2026/83d30b4ca2c0/</guid>
+      <description>
+        
+          
+            Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent changes are measured against the same standard.
+Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>How to Sandbox Claude Code: Run It Unattended, Safely</title>
+      <link>https://www.dotnetramblings.com/post/21_12_2026/c50278710bbb/</link>
+      <pubDate>Mon, 21 Dec 2026 21:04:02 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/21_12_2026/c50278710bbb/</guid>
+      <description>
+        
+          
+            A Claude Code sandbox lets you turn off permission prompts and step away. Learn what it has to contain and how to set one up in four commands.
+Worth a read for developers following General. Link to article: https://www.docker.com/blog/how-to-sandbox-claude-code 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Docker Sandboxes, Local vs. Cloud: Where Each Agent Task Should Run</title>
+      <link>https://www.dotnetramblings.com/post/21_12_2026/f287b4719c96/</link>
+      <pubDate>Mon, 21 Dec 2026 20:43:27 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/21_12_2026/f287b4719c96/</guid>
+      <description>
+        
+          
+            Docker Sandboxes runs the same microVM on your laptop and in the cloud. Learn which agent tasks belong where, and how to move a sandbox in one command.
+Worth a read for developers following Containers and AI. Link to article: https://www.docker.com/blog/docker-sandboxes-local-vs-cloud 
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS</title>
       <link>https://www.dotnetramblings.com/post/21_12_2026/dd8070af335a/</link>
@@ -121,6 +172,23 @@ Worth a read for developers following AI and Security. Link to article: https://
           
             cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your writing preferences over time.
 Worth a read for developers following AI and AWS. Link to article: https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>QR scanning, photo effects, and live filters in CameraView v9</title>
+      <link>https://www.dotnetramblings.com/post/21_12_2026/95ec041f5395/</link>
+      <pubDate>Mon, 21 Dec 2026 18:05:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/21_12_2026/95ec041f5395/</guid>
+      <description>
+        
+          
+            Scan QR codes, resize captured photos, and filter the live viewfinder with CameraView v9.0.0 for .NET MAUI.
+Worth a read for developers following .NET. Link to article: https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9 
           
           
         
@@ -391,6 +459,40 @@ Worth a read for developers following AI. Link to article: https://openai.com/in
         
           
             With many creative endeavours, such as writing a book, recording a song, or painting a picture, you eventually reach the point of being &amp;quot;done&amp;quot;. It&#39;s probably not perfect, but you&#39;ve decided that it&#39;s &amp;quot;good enough&amp;quot;, and now it&#39;s time to release it. But with software, there seems to be the continual expectation that more features must be added. There are also bugs to be fixed, and the never-ending task of…
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Hebbia gets the right answer in 40% fewer steps with GPT-6.3</title>
+      <link>https://www.dotnetramblings.com/post/21_12_2026/1c9692f31592/</link>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/21_12_2026/1c9692f31592/</guid>
+      <description>
+        
+          
+            With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.
+Worth a read for developers following AI. Link to article: https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Introducing GPT‐6.2 Cyber and cyber-critical models in Daybreak</title>
+      <link>https://www.dotnetramblings.com/post/21_12_2026/996a2b0ffaad/</link>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/21_12_2026/996a2b0ffaad/</guid>
+      <description>
+        
+          
+            Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.
+Worth a read for developers following AI and Security. Link to article: https://openai.com/index/introducing-gpt-6-2-cyber 
           
           
         
@@ -2890,40 +2992,6 @@ Worth a watch for developers following AWS and AI.
     </item>
     
     <item>
-      <title>From pilot to production: What it takes to deploy AWS Quick at enterprise scale</title>
-      <link>https://www.dotnetramblings.com/post/14_12_2026/69939fd402df/</link>
-      <pubDate>Mon, 14 Dec 2026 20:02:11 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/14_12_2026/69939fd402df/</guid>
-      <description>
-        
-          
-            After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern, Integrate, Enable, and Measure.
-Worth a read for developers following AWS and Security. Link to article: https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</title>
-      <link>https://www.dotnetramblings.com/post/14_12_2026/596894ac2d3e/</link>
-      <pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/14_12_2026/596894ac2d3e/</guid>
-      <description>
-        
-          
-            Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.
-Worth a read for developers following AI. Link to article: https://openai.com/index/norad-tracks-santa-2026 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
       <title>Folks are sleeping on GitHub Copilot App with Canvases and Multi-model Reviews plus LOCAL AI</title>
       <link>https://www.dotnetramblings.com/videos/14_12_2026/32b84a61e99b/</link>
       <pubDate>Mon, 14 Dec 2026 19:56:17 +0000</pubDate>
@@ -3024,40 +3092,6 @@ Worth a watch for developers following .NET and AI. Link to video: https://www.y
     </item>
     
     <item>
-      <title>Workload Profiles with Wolverine</title>
-      <link>https://www.dotnetramblings.com/post/14_12_2026/2a07ba54a110/</link>
-      <pubDate>Mon, 14 Dec 2026 18:54:51 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/14_12_2026/2a07ba54a110/</guid>
-      <description>
-        
-          
-            JasperFx Software is ready and able to help your shop scale Critter Stack applications and we’d love to talk to you about what kind of services we can provide. Here’s a cool new feature in our big Wolverine 7.0 release last week that was probably long overdue. Let’s say your system has a busy HTTP …
-Worth a read for developers following .NET. Link to article: https://jeremydmiller.com/2026/12/14/workload-profiles-with-wolverine 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands</title>
-      <link>https://www.dotnetramblings.com/post/14_12_2026/886889efae63/</link>
-      <pubDate>Mon, 14 Dec 2026 18:44:07 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/14_12_2026/886889efae63/</guid>
-      <description>
-        
-          
-            At re:Invent 2026, agents were at the center of the conversation. Learn how new launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands Agents help you control AI costs, govern agent fleets, let agents act in your business systems, and choose where to build and run agents.
-Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
       <title>GitHub Copilot App Hands-On: Canvases and Automations (EU time-zone)</title>
       <link>https://www.dotnetramblings.com/videos/14_12_2026/327c47dedc1b/</link>
       <pubDate>Mon, 14 Dec 2026 18:16:58 +0000</pubDate>
@@ -3085,74 +3119,6 @@ Worth a watch for developers following AI. Link to video: https://www.
           
             In this session, you’ll learn how to customize what GitHub Copilot knows, how it approaches repeatable tasks, and which tools it can use. You’ll compare one-time prompts, repository instructions, skills, custom agents, Model Context Protocol servers, and plugins so you can choose the right option for each workflow. You’ll update and invoke a reusable Book App review skill, then create a read-only custom agent with…
 Worth a watch for developers following AI.
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Why Won’t This HoverBot Follow the Player? Let Rider Set up an AI Agent to Find out</title>
-      <link>https://www.dotnetramblings.com/post/14_12_2026/63a1b9ea5d8f/</link>
-      <pubDate>Mon, 14 Dec 2026 18:00:09 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/14_12_2026/63a1b9ea5d8f/</guid>
-      <description>
-        
-          
-            A Unity bug can live in a script, a prefab, or a scene override. To investigate it, an AI agent may need to inspect the scene in the running Unity Editor instance, understand the project’s code, and check what happens after a change is made. Rider 2026.3.1 brings Unity for agents setup into the IDE. […]
-Worth a read for developers following AI. Link to article: https://blog.jetbrains.com/dotnet/2026/12/14/why-won-t-this-hoverbot-follow-the-player-let-rider-set-up-an-ai-agent-to-find-out 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Gophers, meet Aspire: the Go AppHost</title>
-      <link>https://www.dotnetramblings.com/post/14_12_2026/8838ba12a80e/</link>
-      <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/14_12_2026/8838ba12a80e/</guid>
-      <description>
-        
-          
-            Aspire 17 promotes the Go AppHost to preview. Tour the starter, see why the generated SDK feels like Go, debug the AppHost and API in VS Code, and tell us what still feels un-Go-like.
-Worth a read for developers following .NET. Link to article: https://devblogs.microsoft.com/aspire/aspire-go-apphost 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Is insurance the answer?</title>
-      <link>https://www.dotnetramblings.com/post/14_12_2026/6b47347d51fb/</link>
-      <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/14_12_2026/6b47347d51fb/</guid>
-      <description>
-        
-          
-            Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.
-Worth a read for developers following AI. Link to article: https://openai.com/index/is-insurance-the-answer 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Meet Skydive</title>
-      <link>https://www.dotnetramblings.com/post/14_12_2026/250fe17bbcbb/</link>
-      <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/14_12_2026/250fe17bbcbb/</guid>
-      <description>
-        
-          
-            Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.
-Worth a read for developers following AI. Link to article: https://openai.com/index/meet-skydive 
           
           
         
@@ -3328,40 +3294,6 @@ Worth a watch for developers following AI.
     </item>
     
     <item>
-      <title>Preserving human understanding in the age of superintelligence</title>
-      <link>https://www.dotnetramblings.com/post/14_12_2026/763f7b94f118/</link>
-      <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/14_12_2026/763f7b94f118/</guid>
-      <description>
-        
-          
-            OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.
-Worth a read for developers following AI. Link to article: https://openai.com/index/preserving-human-understanding 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Testing ASP.NET Core and Blazor apps in a headless browser written in .NET</title>
-      <link>https://www.dotnetramblings.com/post/14_12_2026/003ff4424e98/</link>
-      <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/14_12_2026/003ff4424e98/</guid>
-      <description>
-        
-          
-            In this post, we&#39;ll explore Meziantou.AspNetCore.Testing. This package, under MIT license, allows you to test Blazor components and ASP.NET Core applications in a browser engine written in .NET: render the pages in memory, click and type like a user, and compare the DOM, the accessibility tree, and screenshots with the expected ones. There are usually two ways to test a web UI in .NET. A component testing…
-Worth a read for developers following .
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
       <title>Where Claude Code Is Installed</title>
       <link>https://www.dotnetramblings.com/videos/14_12_2026/fdb8214a45de/</link>
       <pubDate>Mon, 14 Dec 2026 11:00:17 +0000</pubDate>
@@ -3440,73 +3372,6 @@ Worth a watch for developers following AI. Link to video: https://www.youtube.co
           
             This presentation was recorded in the Sponsored Solutions Track at QCon San Francisco 2026: https://qconsf.com/ Apache Spark Structured Streaming is a distributed stream processing engine built on Spark SQL and is widely used for ETL-style workloads, where seconds- to minutes-level latency is acceptable. However, millisecond-latency use cases have historically been out of reach. Real-time Mode (RTM) introduces a new…
 Worth a watch for developers following Data. Link to video: https://www.youtube.com/watch?v=6eIomJ5HjKQ 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Learning the wrong lesson from a success</title>
-      <link>https://www.dotnetramblings.com/post/14_12_2026/02ab7841d100/</link>
-      <pubDate>Mon, 14 Dec 2026 06:49:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/14_12_2026/02ab7841d100/</guid>
-      <description>
-        
-          
-            Nothing happened at New Year 2000. I was recently listening to a podcast in which the host and a guest discussed existential risk related to Large Language Models (LLMs). The immediate occasion was a recent event in which an employee had quit one of the LLM companies and made a big stink about it. The specifics aren&#39;t that important, but the general concern is outlined If Anyone Builds It, Everyone Dies .
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>At CodeRabbit, a designer turns ideas into software with Codex</title>
-      <link>https://www.dotnetramblings.com/post/14_12_2026/9c6dcac455d4/</link>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/14_12_2026/9c6dcac455d4/</guid>
-      <description>
-        
-          
-            From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.
-Worth a read for developers following General. Link to article: https://openai.com/business/customer-stories/coderabbit-design-production-codex 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>How teams across MIXI build software with Codex</title>
-      <link>https://www.dotnetramblings.com/post/14_12_2026/b14c2b6f4293/</link>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/14_12_2026/b14c2b6f4293/</guid>
-      <description>
-        
-          
-            MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.
-Worth a read for developers following General. Link to article: https://openai.com/business/customer-stories/mixi-codex 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Ollive AI keeps agents in check with the Decisions API and Codex</title>
-      <link>https://www.dotnetramblings.com/post/14_12_2026/e7d1442e1656/</link>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/14_12_2026/e7d1442e1656/</guid>
-      <description>
-        
-          
-            Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.
-Worth a read for developers following AI. Link to article: https://openai.com/business/customer-stories/ollive-ai-decisions-api 
           
           
         
