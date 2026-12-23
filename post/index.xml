@@ -7,7 +7,75 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>.NET Ramblings</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 23:26:22 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/post/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 23 Dec 2026 16:21:50 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Centralize your dashboards in AWS Quick with agentic BI migration</title>
+      <link>https://www.dotnetramblings.com/post/23_12_2026/9160d05c2d99/</link>
+      <pubDate>Wed, 23 Dec 2026 16:21:50 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/23_12_2026/9160d05c2d99/</guid>
+      <description>
+        
+          
+            BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish.
+Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>My time server knows I left the door open</title>
+      <link>https://www.dotnetramblings.com/post/23_12_2026/9722847c4633/</link>
+      <pubDate>Wed, 23 Dec 2026 12:26:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/23_12_2026/9722847c4633/</guid>
+      <description>
+        
+          
+            When I published the previous post , I realized I had another interesting observation to share. It comes from an experiment I did completely unintentionally.
+Worth a read for developers following General. Link to article: https://www.tabsoverspaces.com/233986-my-time-server-knows-i-left-the-door-open 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Calling Node.js from .NET</title>
+      <link>https://www.dotnetramblings.com/post/23_12_2026/fa63240b1026/</link>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/23_12_2026/fa63240b1026/</guid>
+      <description>
+        
+          
+            The perfect library exists. It has millions of downloads, it is actively maintained… and it&#39;s on npm. Do you rewrite it in C#? Do you deploy a web service just to call it? You can call it directly. Here is Terser, a JavaScript minifier, called from C#: await using var node = await NodeJsHost.StartAsync(); var result = await node.InvokeAsync (&amp;quot;terser&amp;quot;, &amp;quot;minify&amp;quot;, [&amp;quot;function add(first, second) {…
+Worth a read for developers following .
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Animating worlds</title>
+      <link>https://www.dotnetramblings.com/post/23_12_2026/47c8b3394061/</link>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/23_12_2026/47c8b3394061/</guid>
+      <description>
+        
+          
+            A deeper preview of how artists can use AI to create and refine fully editable animations.
+Worth a read for developers following AI. Link to article: https://openai.com/index/animating-worlds 
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI</title>
       <link>https://www.dotnetramblings.com/post/22_12_2026/8426a1b67f6d/</link>
