@@ -9,7 +9,7 @@
   
   >
   <head>
-<title>Microsoft Entra ID in Aspire 17: No secrets, no hard-coded redirect URIs | .NET Ramblings</title>
+<title>Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock | .NET Ramblings</title>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -25,15 +25,15 @@
 
 <meta property="og:locale" content="en">
 <meta property="og:type" content="article">
-<meta name="description" content="Aspire 17 lets you model Microsoft Entra ID app registrations in your AppHost. Sign users in and call Microsoft Graph, locally and in Azure, without client …">
+<meta name="description" content="Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, …">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Microsoft Entra ID in Aspire 17: No secrets, no hard-coded redirect URIs">
-<meta name="twitter:description" content="Aspire 17 lets you model Microsoft Entra ID app registrations in your AppHost. Sign users in and call Microsoft Graph, locally and in Azure, without client …">
-<meta name="twitter:image" content="https://devblogs.microsoft.com/aspire/wp-content/uploads/sites/90/2026/12/featured-image.webp">
-<meta property="og:url" content="https://www.dotnetramblings.com/post/15_12_2026/067000c5897d/">
-<meta property="og:title" content="Microsoft Entra ID in Aspire 17: No secrets, no hard-coded redirect URIs">
-<meta property="og:description" content="Aspire 17 lets you model Microsoft Entra ID app registrations in your AppHost. Sign users in and call Microsoft Graph, locally and in Azure, without client …">
-<meta property="og:image" content="https://devblogs.microsoft.com/aspire/wp-content/uploads/sites/90/2026/12/featured-image.webp">
+<meta name="twitter:title" content="Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock">
+<meta name="twitter:description" content="Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, …">
+<meta name="twitter:image" content="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-21389-featured-image-1121x630.png">
+<meta property="og:url" content="https://www.dotnetramblings.com/post/22_12_2026/ef059b55ee80/">
+<meta property="og:title" content="Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock">
+<meta property="og:description" content="Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, …">
+<meta property="og:image" content="https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-21389-featured-image-1121x630.png">
 <meta name="keywords" content=".net news,dotnet news,c# news,asp.net core,azure,software architecture,devops,developer videos">
 
 <link rel="apple-touch-icon" sizes="180x180" href="https://www.dotnetramblings.com/icons/apple-touch-icon.png">
@@ -41,7 +41,7 @@
 <link rel="manifest" href="https://www.dotnetramblings.com/icons/site.webmanifest">
 
 <meta name="robots" content="noindex, follow, noarchive">
-<link rel="canonical" href="https://devblogs.microsoft.com/aspire/aspire-entra-id-integration">
+<link rel="canonical" href="https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock">
 
 <link rel="preload" href="https://www.dotnetramblings.com/css/styles.42e2c5f6d8cf9c52872666f8d8b2678ad0c426978b9d78aff3c33b7a1e7f6f97f54bcdaf0518a25fb0fe26367d04f8b07c683b3b38b331cb098daadee06b1f3e.css" integrity="sha512-QuLF9tjPnFKHJmb42LJnitDEJpeLnXiv88M7eh5/b5f1S82vBRiiX7D&#43;JjZ9BPiwfGg7OzizMcsJjare4GsfPg==" as="style" crossorigin="anonymous">
 
@@ -146,25 +146,25 @@
   
 <div class="grid-inverse wrap content">
   <article class="post_content">
-    <h1 class="post_title">Microsoft Entra ID in Aspire 17: No secrets, no hard-coded redirect URIs</h1>
+    <h1 class="post_title">Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock</h1>
   <div class="post_meta">
       <span><svg class="icon">
   <title>calendar</title>
   <use xlink:href="#calendar"></use>
 </svg>
 </span>
-      <span class="post_date">Dec 15, 2026</span>
+      <span class="post_date">Dec 22, 2026</span>
       <span>
-          <a href="https://www.dotnetramblings.com/topics/.net/" title=".NET" class="post_tag button button_translucent">.NET</a>
-          <a href="https://www.dotnetramblings.com/topics/security/" title="Security" class="post_tag button button_translucent">Security</a>
-          <a href="https://www.dotnetramblings.com/topics/azure/" title="Azure" class="post_tag button button_translucent">Azure</a>
+          <a href="https://www.dotnetramblings.com/topics/aws/" title="AWS" class="post_tag button button_translucent">AWS</a>
+          <a href="https://www.dotnetramblings.com/topics/ai/" title="AI" class="post_tag button button_translucent">AI</a>
+          <a href="https://www.dotnetramblings.com/topics/data/" title="Data" class="post_tag button button_translucent">Data</a>
       </span>
   </div>
 
-    <div class="post_body"><p>Aspire 17 lets you model Microsoft Entra ID app registrations in your AppHost. Sign users in and call Microsoft Graph, locally and in Azure, without client secrets or hard-coded redirect URIs.</p>
+    <div class="post_body"><p>Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full observability.</p>
 <ul>
-<li>Worth a read for developers following .NET and Security.</li>
-<li>Link to article: <a href="https://devblogs.microsoft.com/aspire/aspire-entra-id-integration">https://devblogs.microsoft.com/aspire/aspire-entra-id-integration</a></li>
+<li>Worth a read for developers following AWS and AI.</li>
+<li>Link to article: <a href="https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock">https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock</a></li>
 </ul>
 
     </div>

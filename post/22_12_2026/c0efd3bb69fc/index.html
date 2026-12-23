@@ -9,7 +9,7 @@
   
   >
   <head>
-<title>Set Timeouts or Watch It Hang | .NET Ramblings</title>
+<title>An update on OpenAI’s approach to safety cases | .NET Ramblings</title>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -25,15 +25,18 @@
 
 <meta property="og:locale" content="en">
 <meta property="og:type" content="article">
-<meta name="description" content="Waiting forever is a liability. HttpClient.Timeout defaults to 100 seconds. Google&amp;#39;s SRE book uses a 100-second deadline as its worked example of how a service …">
+<meta name="description" content="OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.
+Worth a read for …">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Set Timeouts or Watch It Hang">
-<meta name="twitter:description" content="Waiting forever is a liability. HttpClient.Timeout defaults to 100 seconds. Google&amp;#39;s SRE book uses a 100-second deadline as its worked example of how a service …">
-<meta name="twitter:image" content="https://irina.codes/img/posts/2026/four-timeout-types.png">
-<meta property="og:url" content="https://www.dotnetramblings.com/post/15_12_2026/aca87da8fd74/">
-<meta property="og:title" content="Set Timeouts or Watch It Hang">
-<meta property="og:description" content="Waiting forever is a liability. HttpClient.Timeout defaults to 100 seconds. Google&amp;#39;s SRE book uses a 100-second deadline as its worked example of how a service …">
-<meta property="og:image" content="https://irina.codes/img/posts/2026/four-timeout-types.png">
+<meta name="twitter:title" content="An update on OpenAI’s approach to safety cases">
+<meta name="twitter:description" content="OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.
+Worth a read for …">
+<meta name="twitter:image" content="https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&amp;h=900&amp;fit=fill">
+<meta property="og:url" content="https://www.dotnetramblings.com/post/22_12_2026/c0efd3bb69fc/">
+<meta property="og:title" content="An update on OpenAI’s approach to safety cases">
+<meta property="og:description" content="OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.
+Worth a read for …">
+<meta property="og:image" content="https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&amp;h=900&amp;fit=fill">
 <meta name="keywords" content=".net news,dotnet news,c# news,asp.net core,azure,software architecture,devops,developer videos">
 
 <link rel="apple-touch-icon" sizes="180x180" href="https://www.dotnetramblings.com/icons/apple-touch-icon.png">
@@ -41,7 +44,7 @@
 <link rel="manifest" href="https://www.dotnetramblings.com/icons/site.webmanifest">
 
 <meta name="robots" content="noindex, follow, noarchive">
-<link rel="canonical" href="https://irina.codes/set-timeouts-or-watch-it-hang">
+<link rel="canonical" href="https://openai.com/index/openai-safety-cases-update">
 
 <link rel="preload" href="https://www.dotnetramblings.com/css/styles.42e2c5f6d8cf9c52872666f8d8b2678ad0c426978b9d78aff3c33b7a1e7f6f97f54bcdaf0518a25fb0fe26367d04f8b07c683b3b38b331cb098daadee06b1f3e.css" integrity="sha512-QuLF9tjPnFKHJmb42LJnitDEJpeLnXiv88M7eh5/b5f1S82vBRiiX7D&#43;JjZ9BPiwfGg7OzizMcsJjare4GsfPg==" as="style" crossorigin="anonymous">
 
@@ -146,23 +149,23 @@
   
 <div class="grid-inverse wrap content">
   <article class="post_content">
-    <h1 class="post_title">Set Timeouts or Watch It Hang</h1>
+    <h1 class="post_title">An update on OpenAI’s approach to safety cases</h1>
   <div class="post_meta">
       <span><svg class="icon">
   <title>calendar</title>
   <use xlink:href="#calendar"></use>
 </svg>
 </span>
-      <span class="post_date">Dec 15, 2026</span>
+      <span class="post_date">Dec 22, 2026</span>
       <span>
-          <a href="https://www.dotnetramblings.com/topics/general/" title="General" class="post_tag button button_translucent">General</a>
+          <a href="https://www.dotnetramblings.com/topics/ai/" title="AI" class="post_tag button button_translucent">AI</a>
       </span>
   </div>
 
-    <div class="post_body"><p>Waiting forever is a liability. HttpClient.Timeout defaults to 100 seconds. Google's SRE book uses a 100-second deadline as its worked example of how a service kills itself. Ten servers, a hundred worker threads each, and 5% of requests that never finish. Those 5% consume 5,000 threads' worth of capacity out of 1,000 available. The frontend ends up serving 19.6% of requests. A 5% problem becomes an 80.4% error rate .…</p>
+    <div class="post_body"><p>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p>
 <ul>
-<li>Worth a read for developers following General.</li>
-<li>Link to article: <a href="https://irina.codes/set-timeouts-or-watch-it-hang">https://irina.codes/set-timeouts-or-watch-it-hang</a></li>
+<li>Worth a read for developers following AI.</li>
+<li>Link to article: <a href="https://openai.com/index/openai-safety-cases-update">https://openai.com/index/openai-safety-cases-update</a></li>
 </ul>
 
     </div>

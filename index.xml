@@ -7,7 +7,143 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>.NET Ramblings</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 17:00:00 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 22 Dec 2026 23:26:22 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI</title>
+      <link>https://www.dotnetramblings.com/post/22_12_2026/8426a1b67f6d/</link>
+      <pubDate>Tue, 22 Dec 2026 23:26:22 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/22_12_2026/8426a1b67f6d/</guid>
+      <description>
+        
+          
+            Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required.
+Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock</title>
+      <link>https://www.dotnetramblings.com/post/22_12_2026/ea938a8a6c71/</link>
+      <pubDate>Tue, 22 Dec 2026 23:03:22 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/22_12_2026/ea938a8a6c71/</guid>
+      <description>
+        
+          
+            Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it delivered for customers.
+Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock</title>
+      <link>https://www.dotnetramblings.com/post/22_12_2026/ef059b55ee80/</link>
+      <pubDate>Tue, 22 Dec 2026 22:45:37 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/22_12_2026/ef059b55ee80/</guid>
+      <description>
+        
+          
+            Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full observability.
+Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>The Workaround That Outlived the Problem</title>
+      <link>https://www.dotnetramblings.com/post/22_12_2026/3a75191a7d74/</link>
+      <pubDate>Tue, 22 Dec 2026 22:30:52 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/22_12_2026/3a75191a7d74/</guid>
+      <description>
+        
+          
+            Open almost any codebase that has been in production for a few years, and you’ll probably find a comment like this one: // Temporary workaround. Remove once the connection issue is resolved. Nobody remembers who wrote it. Nobody is quite sure whether the connection issue was ever resolved. And nobody wants to be the one […]
+Worth a read for developers following General. Link to article: https://devblogs.microsoft.com/visualstudio/the-workaround-that-outlived-the-problem 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore</title>
+      <link>https://www.dotnetramblings.com/post/22_12_2026/d1de6f71c32c/</link>
+      <pubDate>Tue, 22 Dec 2026 21:40:14 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/22_12_2026/d1de6f71c32c/</guid>
+      <description>
+        
+          
+            The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank&#39;s policy document, which authoring decisions it makes, and how the wording of a rule shapes the policy you get.
+Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge</title>
+      <link>https://www.dotnetramblings.com/post/22_12_2026/ea0a5cfaebe2/</link>
+      <pubDate>Tue, 22 Dec 2026 19:42:53 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/22_12_2026/ea0a5cfaebe2/</guid>
+      <description>
+        
+          
+            Code LLMs do well on languages common in public data and poorly on those that aren&#39;t. This post covers a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a two-stage continued pre-training and supervised fine-tuning recipe, with execution-based evaluation on a live SAP system.
+Worth a read for developers following AWS. Link to article: https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Build agentic workflows for in-house legal teams with AWS Quick and Harvey</title>
+      <link>https://www.dotnetramblings.com/post/22_12_2026/2861dbab71df/</link>
+      <pubDate>Tue, 22 Dec 2026 19:38:45 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/22_12_2026/2861dbab71df/</guid>
+      <description>
+        
+          
+            Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agentic workflows, a cross-border tax memo and a clause review across agreements, then save the process as a reusable Skill.
+Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
+      <link>https://www.dotnetramblings.com/post/22_12_2026/aeb6ccc70b9b/</link>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/22_12_2026/aeb6ccc70b9b/</guid>
+      <description>
+        
+          
+            Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.
+Worth a read for developers following AI. Link to article: https://openai.com/index/chatgpt-financial-services-updates 
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>My 2026 in Agents</title>
       <link>https://www.dotnetramblings.com/post/22_12_2026/6ef4bd405626/</link>
@@ -86,6 +222,23 @@ Worth a watch for developers following AI. Link to video: https://www.
           
             Learn more about Streamhouse here → https://ibm.biz/~qOZEVD2qd ETL isn&#39;t dead, but the way it runs is changing. Michael Dobson explains how streaming ETL combines continuous transformations, Apache Kafka, and Apache Flink to deliver current, governed data to AI agents. Learn why real-time data pipelines can overcome batch delays while preserving familiar ETL practices. 00:00 – See Why AI Agents Need Current Data…
 Worth a watch for developers following DevOps and AI.
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>An update on OpenAI’s approach to safety cases</title>
+      <link>https://www.dotnetramblings.com/post/22_12_2026/c0efd3bb69fc/</link>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/22_12_2026/c0efd3bb69fc/</guid>
+      <description>
+        
+          
+            OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.
+Worth a read for developers following AI. Link to article: https://openai.com/index/openai-safety-cases-update 
           
           
         
@@ -2736,57 +2889,6 @@ Worth a watch for developers following DevOps and AI.
     </item>
     
     <item>
-      <title>How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock</title>
-      <link>https://www.dotnetramblings.com/post/15_12_2026/37677f219d8a/</link>
-      <pubDate>Tue, 15 Dec 2026 20:43:18 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/15_12_2026/37677f219d8a/</guid>
-      <description>
-        
-          
-            Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players.
-Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring</title>
-      <link>https://www.dotnetramblings.com/post/15_12_2026/73c23ddeead2/</link>
-      <pubDate>Tue, 15 Dec 2026 19:38:01 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/15_12_2026/73c23ddeead2/</guid>
-      <description>
-        
-          
-            Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.
-Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer</title>
-      <link>https://www.dotnetramblings.com/post/15_12_2026/5d98f51fd5af/</link>
-      <pubDate>Tue, 15 Dec 2026 19:22:56 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/15_12_2026/5d98f51fd5af/</guid>
-      <description>
-        
-          
-            Amazon SageMaker AI online model monitoring scores your model&#39;s live answers against a quality bar every few minutes, with no ground-truth labels. We set it up end to end through SageMaker AI optimizer to catch a retrieval regression, shadow-test a cheaper model, and fine-tune it to match production quality.
-Worth a read for developers following AI and AWS. Link to article: https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
       <title>Did you know Rider works for GDScript too?</title>
       <link>https://www.dotnetramblings.com/videos/15_12_2026/e34b9b4ab9e8/</link>
       <pubDate>Tue, 15 Dec 2026 19:16:39 +0000</pubDate>
@@ -2797,74 +2899,6 @@ Worth a read for developers following AI and AWS. Link to article: https://aws.a
           
             📢 Godot Gamedevs! 👾 Did you know Rider works with GDScript? 🤯 That’s right, a professional IDE with all the features you need to code and debug your game. 🐞 And it’s free for non-commercial use, so what are you waiting for? ✨ https://jb.gg/rider-gdscript #Godot #GodotEngine #IndieDev #GameDev #GDScript
 Worth a watch for developers following General. Link to video: https://www.youtube.com/watch?v=2fENsTsMhuY 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET</title>
-      <link>https://www.dotnetramblings.com/post/15_12_2026/62e253ceeb2c/</link>
-      <pubDate>Tue, 15 Dec 2026 18:05:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/15_12_2026/62e253ceeb2c/</guid>
-      <description>
-        
-          
-            Meet IDecisionClient, an experimental .NET API for decision models. Ask a model a fixed set of questions and get a probability for each option you give it, from a hosted or local provider.
-Worth a read for developers following .NET and AI. Link to article: https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Microsoft Entra ID in Aspire 17: No secrets, no hard-coded redirect URIs</title>
-      <link>https://www.dotnetramblings.com/post/15_12_2026/067000c5897d/</link>
-      <pubDate>Tue, 15 Dec 2026 18:05:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/15_12_2026/067000c5897d/</guid>
-      <description>
-        
-          
-            Aspire 17 lets you model Microsoft Entra ID app registrations in your AppHost. Sign users in and call Microsoft Graph, locally and in Azure, without client secrets or hard-coded redirect URIs.
-Worth a read for developers following .NET and Security. Link to article: https://devblogs.microsoft.com/aspire/aspire-entra-id-integration 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Dynamic Weird Machine Programming</title>
-      <link>https://www.dotnetramblings.com/post/15_12_2026/4474ad40f155/</link>
-      <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/15_12_2026/4474ad40f155/</guid>
-      <description>
-        
-          
-            OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.
-Worth a read for developers following AI and Security. Link to article: https://openai.com/index/dynamic-weird-machine-programming 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>The judgement bubble</title>
-      <link>https://www.dotnetramblings.com/post/15_12_2026/3234257a61f6/</link>
-      <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/15_12_2026/3234257a61f6/</guid>
-      <description>
-        
-          
-            Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.
-Worth a read for developers following AI. Link to article: https://openai.com/index/the-judgement-bubble 
           
           
         
@@ -2923,40 +2957,6 @@ Worth a watch for developers following AI and Azure. Link to video: https://www.
     </item>
     
     <item>
-      <title>When answering isn’t enough: Moving from Q&amp;A to chat agents in AWS Quick</title>
-      <link>https://www.dotnetramblings.com/post/15_12_2026/a6dff007c9ef/</link>
-      <pubDate>Tue, 15 Dec 2026 16:39:10 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/15_12_2026/a6dff007c9ef/</guid>
-      <description>
-        
-          
-            Most teams start with a Q&amp;amp;A box wired to a knowledge base, until users stop asking and start demanding action. This post is an honest look at moving from knowledge-base Q&amp;amp;A to AWS Quick chat agents: what changes, what carries over, where the engineering effort goes, and how the economics shift.
-Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Harness engineering in practice: moving Deep Insight from development to production</title>
-      <link>https://www.dotnetramblings.com/post/15_12_2026/814537fb5609/</link>
-      <pubDate>Tue, 15 Dec 2026 16:34:45 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/15_12_2026/814537fb5609/</guid>
-      <description>
-        
-          
-            Moving an AI agent from prototype to production raises hard questions: where to run the code it generates, how to keep session state across components, and how to keep sensitive data off the internet. This post shares how Deep Insight answers them with code execution on AWS Fargate, Amazon S3 as a shared data hub, and a layered VPC security design.
-Worth a read for developers following AWS and AI. Link to article: https://aws.
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
       <title>Your application is more than data. #Dreeze</title>
       <link>https://www.dotnetramblings.com/videos/15_12_2026/380e1d2c3c45/</link>
       <pubDate>Tue, 15 Dec 2026 16:34:35 +0000</pubDate>
@@ -2967,23 +2967,6 @@ Worth a read for developers following AWS and AI. Link to article: https://aws.
           
             A recipe won’t make tacos without ingredients, tools, and a kitchen. The same goes for cloud recovery. Your data can be restored while your app is still down. Dreeze provides full application protection of your data and the infrastructure behind it. Sign up for a demo at dreeze.com/get-a-demo
 Worth a watch for developers following General. Link to video: https://www.youtube.com/watch?v=2CW3C--0K6w 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore</title>
-      <link>https://www.dotnetramblings.com/post/15_12_2026/74ce1881f894/</link>
-      <pubDate>Tue, 15 Dec 2026 16:32:34 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/15_12_2026/74ce1881f894/</guid>
-      <description>
-        
-          
-            Amazon Finance Technology built a human-in-the-loop, multi-agent workflow on Amazon Bedrock AgentCore to manage the lifecycle of Amazon&#39;s corporate bank accounts. This post covers the architecture, the event-driven reconciliation loop that coordinates five specialized agents, and the design decisions that keep Treasury in control of every irreversible action.
-Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore 
           
           
         
@@ -3075,23 +3058,6 @@ Worth a watch for developers following AI. Link to video: https://www.
     </item>
     
     <item>
-      <title>Sanitizing untrusted HTML</title>
-      <link>https://www.dotnetramblings.com/post/15_12_2026/d005033323da/</link>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/15_12_2026/d005033323da/</guid>
-      <description>
-        
-          
-            In this post, we&#39;ll explore Meziantou.Framework.HtmlSanitizer. This package, under MIT license, allows you to remove the dangerous parts of an HTML fragment you did not write, such as scripts, event handlers, and javascript: URLs, while keeping its formatting. As soon as you show HTML written by someone else in your pages, you are exposed to cross-site scripting (XSS): a
-Worth a read for developers following General. Link to article: https://www.meziantou.net/exploring-meziantou-framework-sanitizing-untrusted-html.htm 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
       <title>From Demo to Production: Build an AI Helpdesk Agent with Copilot Studio, MCP, Skills and Evaluations</title>
       <link>https://www.dotnetramblings.com/videos/15_12_2026/21a3e00896ea/</link>
       <pubDate>Tue, 15 Dec 2026 11:36:42 +0000</pubDate>
@@ -3143,40 +3109,6 @@ Worth a watch for developers following AI. Link to video: https://www.youtube.co
     </item>
     
     <item>
-      <title>How Meesho lets AI clear low-risk pull requests</title>
-      <link>https://www.dotnetramblings.com/post/15_12_2026/b998739adf02/</link>
-      <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/15_12_2026/b998739adf02/</guid>
-      <description>
-        
-          
-            Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.
-Worth a read for developers following AI. Link to article: https://openai.com/business/customer-stories/meesho-code-review-codex 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>AI use is accelerating. So is the gap between companies.</title>
-      <link>https://www.dotnetramblings.com/post/15_12_2026/6276ecf02783/</link>
-      <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/15_12_2026/6276ecf02783/</guid>
-      <description>
-        
-          
-            Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.
-Worth a read for developers following AI. Link to article: https://openai.com/index/enterprise-ai-in-2027 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
       <title>AWS Innovation Insights: Ultra Commerce | Amazon Web Services</title>
       <link>https://www.dotnetramblings.com/videos/15_12_2026/8f2eefc124bb/</link>
       <pubDate>Tue, 15 Dec 2026 03:39:36 +0000</pubDate>
@@ -3221,22 +3153,6 @@ Worth a watch for developers following AWS. Link to video: https://www.youtube.c
           
             How Gentrack is reshaping the utilities industry with AI on AWS. Learn more: https://go.aws/4D2e2ry Subscribe to AWS: https://go.aws/subscribe Create a free AWS account: https://go.aws/signup Try AWS for free: https://go.aws/free Connect with an expert: https://go.aws/contact Explore more: https://go.aws/more Next steps: Explore on AWS in Analyst Research: https://go.aws/reports Discover, deploy, and manage software…
 Worth a watch for developers following AWS and Security. Link to video: https://www.youtube.com/watch?v=ITEAapRbZQ0 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Set Timeouts or Watch It Hang</title>
-      <link>https://www.dotnetramblings.com/post/15_12_2026/aca87da8fd74/</link>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/15_12_2026/aca87da8fd74/</guid>
-      <description>
-        
-          
-            Waiting forever is a liability. HttpClient.Timeout defaults to 100 seconds. Google&#39;s SRE book uses a 100-second deadline as its worked example of how a service kills itself. Ten servers, a hundred worker threads each, and 5% of requests that never finish. Those 5% consume 5,000 threads&#39; worth of capacity out of 1,000 available. The frontend ends up serving 19.6% of requests. A 5% problem becomes an 80.4% error rate .…
           
           
         
