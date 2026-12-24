@@ -7,7 +7,24 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>.NET Ramblings</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 23:54:25 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/post/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 24 Dec 2026 01:38:04 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore</title>
+      <link>https://www.dotnetramblings.com/post/24_12_2026/387e9364dd0d/</link>
+      <pubDate>Thu, 24 Dec 2026 01:38:04 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/24_12_2026/387e9364dd0d/</guid>
+      <description>
+        
+          
+            Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent&#39;s code.
+Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore 
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick</title>
       <link>https://www.dotnetramblings.com/post/23_12_2026/f893644184d8/</link>
@@ -87,6 +104,23 @@ Worth a read for developers following General. Link to article: https://www.tabs
           
             The perfect library exists. It has millions of downloads, it is actively maintained… and it&#39;s on npm. Do you rewrite it in C#? Do you deploy a web service just to call it? You can call it directly. Here is Terser, a JavaScript minifier, called from C#: await using var node = await NodeJsHost.StartAsync(); var result = await node.InvokeAsync (&amp;quot;terser&amp;quot;, &amp;quot;minify&amp;quot;, [&amp;quot;function add(first, second) {…
 Worth a read for developers following .
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>A Sonnet for Another Machine</title>
+      <link>https://www.dotnetramblings.com/post/23_12_2026/11af01232ac1/</link>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/23_12_2026/11af01232ac1/</guid>
+      <description>
+        
+          
+            OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.
+Worth a read for developers following AI. Link to article: https://openai.com/index/surprising-agent-behavior-in-eim1 
           
           
         
