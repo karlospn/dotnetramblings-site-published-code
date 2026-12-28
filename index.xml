@@ -7,7 +7,41 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>.NET Ramblings</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 16:58:11 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 28 Dec 2026 18:05:17 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore</title>
+      <link>https://www.dotnetramblings.com/post/28_12_2026/27e5dd0797f3/</link>
+      <pubDate>Mon, 28 Dec 2026 18:05:17 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/28_12_2026/27e5dd0797f3/</guid>
+      <description>
+        
+          
+            How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.
+Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Introducing Amazon Bedrock Managed Agents for OpenAI (preview)</title>
+      <link>https://www.dotnetramblings.com/post/28_12_2026/eb2ba05f71bc/</link>
+      <pubDate>Mon, 28 Dec 2026 17:08:11 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/28_12_2026/eb2ba05f71bc/</guid>
+      <description>
+        
+          
+            Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI&#39;s Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.
+Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview 
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>Is Your Capacity Bill Fur Real? | Cloud Report at re:Invent</title>
       <link>https://www.dotnetramblings.com/videos/28_12_2026/74a7c51e15d0/</link>
@@ -35,6 +69,23 @@
           
             You built an AI wedding planner that scores the best honeymoon deals, but itʼs burning through tokens faster than it saves. In this clip from AWS re:Invent 2026, Robbie Belson uses Amazon Bedrock AgentCore to track down exactly where the agentʼs money is going and cuts token costs live. Build your first agent in Strands: https://go.aws/4BdSsz6 Then keep going: CloudWatch Omni: https://go.aws/49HTzes Tune in to watch…
 Worth a watch for developers following AWS and AI.
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock</title>
+      <link>https://www.dotnetramblings.com/post/28_12_2026/f775a3644901/</link>
+      <pubDate>Mon, 28 Dec 2026 16:30:45 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/28_12_2026/f775a3644901/</guid>
+      <description>
+        
+          
+            Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.
+Worth a read for developers following AWS. Link to article: https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock 
           
           
         
@@ -86,6 +137,23 @@ Worth a watch for developers following Visual Studio. Link to video: https://www
           
             Learn more about AI Security here → https://ibm.biz/~JiS4zSkkW What cybersecurity trends could shape 2027? Jeff Crume explores how AI agents may change cyberattacks, zero-day discovery, phishing, and security monitoring. Learn why passkeys, non-human identities, post-quantum cryptography, and crypto agility could become increasingly important for defending modern systems. 00:00 – Review Cybersecurity Predictions from…
 Worth a watch for developers following AI and Security. Link to video: https://www.youtube.com/watch?v=Yw-A3DE1V0w 
+          
+          
+        
+      </description>
+    </item>
+    
+    <item>
+      <title>ReSharper 2026.3.2.1 Is Here!</title>
+      <link>https://www.dotnetramblings.com/post/28_12_2026/944487472b2e/</link>
+      <pubDate>Mon, 28 Dec 2026 11:06:33 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/28_12_2026/944487472b2e/</guid>
+      <description>
+        
+          
+            Is it just us, or does the version number look like a New Year’s countdown? 2026 → 3…2…1 → 2027! 🎉 With the holiday break just around the corner, here’s a closer look at how our last update of 2026 improves stability in Visual Studio 2026 and adds new ways to use AI coding agents […]
+Worth a read for developers following Visual Studio and AI. Link to article: https://blog.jetbrains.com/dotnet/2026/12/28/resharper-2026-3-2-1 
           
           
         
