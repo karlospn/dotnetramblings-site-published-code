@@ -7,7 +7,24 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>.NET Ramblings</copyright>
-    <lastBuildDate>Wed, 30 Dec 2026 19:26:23 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/post/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 30 Dec 2026 23:30:18 +0000</lastBuildDate><atom:link href="https://www.dotnetramblings.com/post/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters</title>
+      <link>https://www.dotnetramblings.com/post/30_12_2026/d7759425874d/</link>
+      <pubDate>Wed, 30 Dec 2026 23:30:18 +0000</pubDate>
+      
+      <guid>https://www.dotnetramblings.com/post/30_12_2026/d7759425874d/</guid>
+      <description>
+        
+          
+            Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one.
+Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters 
+          
+          
+        
+      </description>
+    </item>
+    
     <item>
       <title>How Senpex built a logistics MCP server on Amazon Bedrock AgentCore</title>
       <link>https://www.dotnetramblings.com/post/30_12_2026/58bff79232dc/</link>
@@ -290,125 +307,6 @@ Worth a read for developers following Security. Link to article: https://www.inf
           
             Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent&#39;s code.
 Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick</title>
-      <link>https://www.dotnetramblings.com/post/23_12_2026/f893644184d8/</link>
-      <pubDate>Wed, 23 Dec 2026 23:54:25 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/23_12_2026/f893644184d8/</guid>
-      <description>
-        
-          
-            HPE&#39;s FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.
-Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI</title>
-      <link>https://www.dotnetramblings.com/post/23_12_2026/921e8d36035b/</link>
-      <pubDate>Wed, 23 Dec 2026 21:52:19 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/23_12_2026/921e8d36035b/</guid>
-      <description>
-        
-          
-            A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal &amp;quot;second brain&amp;quot; that runs on your calendar and email and an app built and published in a single session.
-Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Centralize your dashboards in AWS Quick with agentic BI migration</title>
-      <link>https://www.dotnetramblings.com/post/23_12_2026/9160d05c2d99/</link>
-      <pubDate>Wed, 23 Dec 2026 16:21:50 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/23_12_2026/9160d05c2d99/</guid>
-      <description>
-        
-          
-            BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish.
-Worth a read for developers following AWS and AI. Link to article: https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>My time server knows I left the door open</title>
-      <link>https://www.dotnetramblings.com/post/23_12_2026/9722847c4633/</link>
-      <pubDate>Wed, 23 Dec 2026 12:26:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/23_12_2026/9722847c4633/</guid>
-      <description>
-        
-          
-            When I published the previous post , I realized I had another interesting observation to share. It comes from an experiment I did completely unintentionally.
-Worth a read for developers following General. Link to article: https://www.tabsoverspaces.com/233986-my-time-server-knows-i-left-the-door-open 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Calling Node.js from .NET</title>
-      <link>https://www.dotnetramblings.com/post/23_12_2026/fa63240b1026/</link>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/23_12_2026/fa63240b1026/</guid>
-      <description>
-        
-          
-            The perfect library exists. It has millions of downloads, it is actively maintained… and it&#39;s on npm. Do you rewrite it in C#? Do you deploy a web service just to call it? You can call it directly. Here is Terser, a JavaScript minifier, called from C#: await using var node = await NodeJsHost.StartAsync(); var result = await node.InvokeAsync (&amp;quot;terser&amp;quot;, &amp;quot;minify&amp;quot;, [&amp;quot;function add(first, second) {…
-Worth a read for developers following .
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>A Sonnet for Another Machine</title>
-      <link>https://www.dotnetramblings.com/post/23_12_2026/11af01232ac1/</link>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/23_12_2026/11af01232ac1/</guid>
-      <description>
-        
-          
-            OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.
-Worth a read for developers following AI. Link to article: https://openai.com/index/surprising-agent-behavior-in-eim1 
-          
-          
-        
-      </description>
-    </item>
-    
-    <item>
-      <title>Animating worlds</title>
-      <link>https://www.dotnetramblings.com/post/23_12_2026/47c8b3394061/</link>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://www.dotnetramblings.com/post/23_12_2026/47c8b3394061/</guid>
-      <description>
-        
-          
-            A deeper preview of how artists can use AI to create and refine fully editable animations.
-Worth a read for developers following AI. Link to article: https://openai.com/index/animating-worlds 
           
           
         
